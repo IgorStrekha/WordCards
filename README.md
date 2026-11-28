@@ -132,6 +132,14 @@ WordCards/
 Идеи и pull request-ы приветствуются: новые слова и исправления переводов, темы оформления, озвучка слов,
 повторение по интервалам.
 
+## Поддержать автора
+
+WordCards бесплатный и останется таким. Если программа вам помогла и хочется сказать спасибо, можно угостить меня кофе ☕
+
+<a href="https://www.buymeacoffee.com/banger_win"><img src="https://img.shields.io/badge/Buy%20me%20a%20coffee-%E2%98%95-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy me a coffee"></a>
+
+Звёздочка ⭐ на GitHub и рассказ друзьям о проекте помогают не меньше.
+
 ## Лицензия
 
 [MIT](LICENSE)
@@ -148,5 +156,7 @@ with checkboxes, import your own word lists (tens of thousands are fine), tweak 
 and opacity, and enable autostart with Windows. It ships with 7000+ words (~1000 per level).
 
 Build: install the .NET 8 SDK, then `dotnet run -c Release`.
+
+Free and open source. If it helps you, you can [buy me a coffee](https://www.buymeacoffee.com/banger_win) ☕
 
 </details>
