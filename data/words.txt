@@ -1,0 +1,7309 @@
+one	один	A1
+two	два	A1
+three	три	A1
+four	четыре	A1
+five	пять	A1
+six	шесть	A1
+seven	семь	A1
+eight	восемь	A1
+nine	девять	A1
+ten	десять	A1
+eleven	одиннадцать	A1
+twelve	двенадцать	A1
+thirteen	тринадцать	A1
+fourteen	четырнадцать	A1
+fifteen	пятнадцать	A1
+sixteen	шестнадцать	A1
+seventeen	семнадцать	A1
+eighteen	восемнадцать	A1
+nineteen	девятнадцать	A1
+twenty	двадцать	A1
+thirty	тридцать	A1
+forty	сорок	A1
+fifty	пятьдесят	A1
+sixty	шестьдесят	A1
+seventy	семьдесят	A1
+eighty	восемьдесят	A1
+ninety	девяносто	A1
+hundred	сто	A1
+thousand	тысяча	A1
+million	миллион	A1
+zero	ноль	A1
+first	первый	A1
+second	второй	A1
+third	третий	A1
+red	красный	A1
+blue	синий	A1
+green	зелёный	A1
+yellow	жёлтый	A1
+black	чёрный	A1
+white	белый	A1
+orange	оранжевый	A1
+pink	розовый	A1
+brown	коричневый	A1
+grey	серый	A1
+purple	фиолетовый	A1
+colour	цвет	A1
+mother	мама, мать	A1
+father	папа, отец	A1
+mum	мама	A1
+dad	папа	A1
+parent	родитель	A1
+son	сын	A1
+daughter	дочь	A1
+brother	брат	A1
+sister	сестра	A1
+grandmother	бабушка	A1
+grandfather	дедушка	A1
+grandparent	бабушка или дедушка	A1
+aunt	тётя	A1
+uncle	дядя	A1
+cousin	двоюродный брат	A1
+husband	муж	A1
+wife	жена	A1
+child	ребёнок	A1
+children	дети	A1
+baby	малыш	A1
+boy	мальчик	A1
+girl	девочка	A1
+man	мужчина	A1
+woman	женщина	A1
+people	люди	A1
+person	человек	A1
+friend	друг	A1
+family	семья	A1
+name	имя	A1
+age	возраст	A1
+head	голова	A1
+face	лицо	A1
+eye	глаз	A1
+ear	ухо	A1
+nose	нос	A1
+mouth	рот	A1
+tooth	зуб	A1
+hair	волосы	A1
+neck	шея	A1
+shoulder	плечо	A1
+arm	рука	A1
+hand	кисть, рука	A1
+finger	палец	A1
+leg	нога	A1
+foot	ступня	A1
+knee	колено	A1
+back	спина	A1
+stomach	живот	A1
+body	тело	A1
+heart	сердце	A1
+skin	кожа	A1
+lip	губа	A1
+food	еда	A1
+breakfast	завтрак	A1
+lunch	обед	A1
+dinner	ужин	A1
+meal	приём пищи	A1
+bread	хлеб	A1
+butter	сливочное масло	A1
+cheese	сыр	A1
+egg	яйцо	A1
+milk	молоко	A1
+meat	мясо	A1
+chicken	курица	A1
+beef	говядина	A1
+pork	свинина	A1
+fish	рыба	A1
+rice	рис	A1
+pasta	макароны	A1
+soup	суп	A1
+salad	салат	A1
+sandwich	бутерброд	A1
+pizza	пицца	A1
+burger	бургер	A1
+chips	картофель фри	A1
+sugar	сахар	A1
+salt	соль	A1
+pepper	перец	A1
+oil	растительное масло	A1
+honey	мёд	A1
+jam	джем	A1
+cake	торт	A1
+biscuit	печенье	A1
+chocolate	шоколад	A1
+ice cream	мороженое	A1
+sweet	конфета	A1
+fruit	фрукт	A1
+apple	яблоко	A1
+banana	банан	A1
+lemon	лимон	A1
+grape	виноград	A1
+strawberry	клубника	A1
+pear	груша	A1
+peach	персик	A1
+cherry	вишня	A1
+melon	дыня	A1
+vegetable	овощ	A1
+potato	картофель	A1
+tomato	помидор	A1
+carrot	морковь	A1
+onion	лук	A1
+cucumber	огурец	A1
+cabbage	капуста	A1
+mushroom	гриб	A1
+bean	фасоль	A1
+nut	орех	A1
+water	вода	A1
+juice	сок	A1
+coffee	кофе	A1
+tea	чай	A1
+beer	пиво	A1
+wine	вино	A1
+drink	напиток	A1
+cup	чашка	A1
+glass	стакан	A1
+bottle	бутылка	A1
+plate	тарелка	A1
+bowl	миска	A1
+knife	нож	A1
+fork	вилка	A1
+spoon	ложка	A1
+pan	сковорода	A1
+bag	сумка	A1
+box	коробка	A1
+menu	меню	A1
+restaurant	ресторан	A1
+cafe	кафе	A1
+bar	бар	A1
+bakery	пекарня	A1
+kitchen	кухня	A1
+oven	духовка	A1
+fridge	холодильник	A1
+dish	блюдо	A1
+snack	закуска	A1
+cream	сливки	A1
+yoghurt	йогурт	A1
+flour	мука	A1
+sauce	соус	A1
+sausage	колбаса	A1
+ham	ветчина	A1
+bacon	бекон	A1
+lamb	баранина	A1
+steak	стейк	A1
+hungry	голодный	A1
+thirsty	испытывающий жажду	A1
+delicious	вкусный	A1
+fresh	свежий	A1
+hot	горячий	A1
+cold	холодный	A1
+warm	тёплый	A1
+cool	прохладный	A1
+sour	кислый	A1
+bitter	горький	A1
+spicy	острый	A1
+house	дом	A1
+home	дом	A1
+flat	квартира	A1
+apartment	квартира	A1
+room	комната	A1
+bedroom	спальня	A1
+bathroom	ванная	A1
+living room	гостиная	A1
+garden	сад	A1
+door	дверь	A1
+window	окно	A1
+wall	стена	A1
+floor	пол	A1
+roof	крыша	A1
+stairs	лестница	A1
+lift	лифт	A1
+table	стол	A1
+chair	стул	A1
+bed	кровать	A1
+sofa	диван	A1
+armchair	кресло	A1
+desk	письменный стол	A1
+shelf	полка	A1
+cupboard	шкаф	A1
+wardrobe	платяной шкаф	A1
+lamp	лампа	A1
+light	свет	A1
+clock	часы	A1
+mirror	зеркало	A1
+carpet	ковёр	A1
+curtain	штора	A1
+picture	картина	A1
+television	телевизор	A1
+radio	радио	A1
+computer	компьютер	A1
+laptop	ноутбук	A1
+phone	телефон	A1
+mobile	мобильный телефон	A1
+camera	фотоаппарат	A1
+key	ключ	A1
+toilet	туалет	A1
+shower	душ	A1
+bath	ванна	A1
+towel	полотенце	A1
+soap	мыло	A1
+toothbrush	зубная щётка	A1
+toothpaste	зубная паста	A1
+blanket	одеяло	A1
+pillow	подушка	A1
+sheet	простыня	A1
+furniture	мебель	A1
+fan	вентилятор	A1
+heater	обогреватель	A1
+cooker	плита	A1
+washing machine	стиральная машина	A1
+bin	мусорное ведро	A1
+street	улица	A1
+road	дорога	A1
+city	город	A1
+town	городок	A1
+village	деревня	A1
+country	страна	A1
+building	здание	A1
+shop	магазин	A1
+supermarket	супермаркет	A1
+market	рынок	A1
+bank	банк	A1
+post office	почта	A1
+hospital	больница	A1
+school	школа	A1
+university	университет	A1
+college	колледж	A1
+library	библиотека	A1
+museum	музей	A1
+cinema	кинотеатр	A1
+theatre	театр	A1
+park	парк	A1
+zoo	зоопарк	A1
+church	церковь	A1
+hotel	гостиница	A1
+station	станция	A1
+airport	аэропорт	A1
+office	офис	A1
+factory	фабрика	A1
+farm	ферма	A1
+beach	пляж	A1
+sea	море	A1
+river	река	A1
+lake	озеро	A1
+mountain	гора	A1
+hill	холм	A1
+forest	лес	A1
+field	поле	A1
+island	остров	A1
+bridge	мост	A1
+corner	угол	A1
+square	площадь	A1
+swimming pool	бассейн	A1
+pharmacy	аптека	A1
+police station	полицейский участок	A1
+car park	парковка	A1
+bus stop	автобусная остановка	A1
+bus	автобус	A1
+car	машина	A1
+taxi	такси	A1
+train	поезд	A1
+plane	самолёт	A1
+boat	лодка	A1
+ship	корабль	A1
+bike	велосипед	A1
+bicycle	велосипед	A1
+motorbike	мотоцикл	A1
+lorry	грузовик	A1
+ticket	билет	A1
+map	карта	A1
+trip	поездка	A1
+journey	путешествие	A1
+holiday	отпуск	A1
+travel	путешествовать	A1
+passport	паспорт	A1
+luggage	багаж	A1
+suitcase	чемодан	A1
+north	север	A1
+south	юг	A1
+east	восток	A1
+west	запад	A1
+left	левый, налево	A1
+right	правый, направо	A1
+straight	прямо	A1
+near	рядом	A1
+far	далеко	A1
+here	здесь	A1
+there	там	A1
+in	в	A1
+on	на	A1
+at	в, у	A1
+under	под	A1
+over	над	A1
+behind	за	A1
+between	между	A1
+next to	рядом с	A1
+opposite	напротив	A1
+in front of	перед	A1
+above	над	A1
+below	ниже	A1
+inside	внутри	A1
+outside	снаружи	A1
+up	вверх	A1
+down	вниз	A1
+into	в	A1
+out of	из	A1
+from	от, из	A1
+to	к, в	A1
+with	с	A1
+without	без	A1
+for	для	A1
+of	из	A1
+about	о	A1
+by	у, на	A1
+after	после	A1
+before	до	A1
+during	во время	A1
+until	до	A1
+since	с	A1
+through	через	A1
+across	через	A1
+along	вдоль	A1
+around	вокруг	A1
+towards	к	A1
+off	от	A1
+and	и	A1
+or	или	A1
+but	но	A1
+because	потому что	A1
+so	так	A1
+if	если	A1
+when	когда	A1
+while	пока	A1
+then	потом	A1
+than	чем	A1
+as	как	A1
+the	определённый артикль	A1
+a	неопределённый артикль	A1
+this	этот	A1
+that	тот	A1
+these	эти	A1
+those	те	A1
+I	я	A1
+you	ты, вы	A1
+he	он	A1
+she	она	A1
+it	оно	A1
+we	мы	A1
+they	они	A1
+me	меня, мне	A1
+him	его, ему	A1
+her	её, ей	A1
+us	нас, нам	A1
+them	их, им	A1
+my	мой	A1
+your	твой, ваш	A1
+his	его	A1
+its	его, её	A1
+our	наш	A1
+their	их	A1
+mine	мой	A1
+yours	твой, ваш	A1
+who	кто	A1
+what	что	A1
+where	где	A1
+why	почему	A1
+how	как	A1
+which	который	A1
+whose	чей	A1
+someone	кто-то	A1
+something	что-то	A1
+anything	что-нибудь	A1
+nothing	ничего	A1
+everything	всё	A1
+everyone	все	A1
+nobody	никто	A1
+somewhere	где-то	A1
+everywhere	везде	A1
+anywhere	где угодно	A1
+all	все	A1
+some	несколько	A1
+any	любой	A1
+many	много	A1
+much	много	A1
+more	больше	A1
+most	больше всего	A1
+few	мало	A1
+little	маленький, мало	A1
+lot	множество	A1
+every	каждый	A1
+each	каждый	A1
+both	оба	A1
+other	другой	A1
+another	ещё один	A1
+same	одинаковый	A1
+different	другой	A1
+only	только	A1
+also	тоже	A1
+too	тоже, слишком	A1
+very	очень	A1
+really	действительно	A1
+quite	довольно	A1
+just	только что	A1
+still	всё ещё	A1
+already	уже	A1
+yet	ещё	A1
+again	снова	A1
+always	всегда	A1
+usually	обычно	A1
+often	часто	A1
+sometimes	иногда	A1
+never	никогда	A1
+ever	когда-либо	A1
+soon	скоро	A1
+now	сейчас	A1
+today	сегодня	A1
+tomorrow	завтра	A1
+yesterday	вчера	A1
+tonight	сегодня вечером	A1
+early	рано	A1
+late	поздно	A1
+well	хорошо	A1
+time	время	A1
+minute	минута	A1
+hour	час	A1
+day	день	A1
+week	неделя	A1
+month	месяц	A1
+year	год	A1
+morning	утро	A1
+afternoon	день	A1
+evening	вечер	A1
+night	ночь	A1
+noon	полдень	A1
+midnight	полночь	A1
+weekend	выходные	A1
+date	дата	A1
+birthday	день рождения	A1
+Monday	понедельник	A1
+Tuesday	вторник	A1
+Wednesday	среда	A1
+Thursday	четверг	A1
+Friday	пятница	A1
+Saturday	суббота	A1
+Sunday	воскресенье	A1
+January	январь	A1
+February	февраль	A1
+March	март	A1
+April	апрель	A1
+May	май	A1
+June	июнь	A1
+July	июль	A1
+August	август	A1
+September	сентябрь	A1
+October	октябрь	A1
+November	ноябрь	A1
+December	декабрь	A1
+spring	весна	A1
+summer	лето	A1
+autumn	осень	A1
+winter	зима	A1
+season	время года	A1
+weather	погода	A1
+sun	солнце	A1
+moon	луна	A1
+star	звезда	A1
+sky	небо	A1
+cloud	облако	A1
+rain	дождь	A1
+snow	снег	A1
+wind	ветер	A1
+storm	буря	A1
+fog	туман	A1
+ice	лёд	A1
+sunny	солнечный	A1
+cloudy	облачный	A1
+rainy	дождливый	A1
+windy	ветреный	A1
+snowy	снежный	A1
+temperature	температура	A1
+degree	градус	A1
+be	быть	A1
+have	иметь	A1
+do	делать	A1
+say	говорить	A1
+go	идти, ехать	A1
+get	получать	A1
+make	делать	A1
+know	знать	A1
+think	думать	A1
+take	брать	A1
+see	видеть	A1
+come	приходить	A1
+want	хотеть	A1
+look	смотреть	A1
+use	использовать	A1
+find	находить	A1
+give	давать	A1
+tell	рассказывать	A1
+work	работать	A1
+call	звонить	A1
+try	пытаться	A1
+ask	спрашивать	A1
+need	нуждаться	A1
+feel	чувствовать	A1
+become	становиться	A1
+leave	уходить	A1
+put	класть	A1
+mean	значить	A1
+keep	держать	A1
+let	позволять	A1
+begin	начинать	A1
+start	начинать	A1
+seem	казаться	A1
+help	помогать	A1
+show	показывать	A1
+hear	слышать	A1
+play	играть	A1
+run	бежать	A1
+move	двигаться	A1
+live	жить	A1
+believe	верить	A1
+bring	приносить	A1
+happen	случаться	A1
+write	писать	A1
+sit	сидеть	A1
+stand	стоять	A1
+lose	терять	A1
+pay	платить	A1
+meet	встречать	A1
+include	включать	A1
+continue	продолжать	A1
+set	ставить	A1
+learn	учить	A1
+change	менять	A1
+lead	вести	A1
+understand	понимать	A1
+watch	смотреть	A1
+follow	следовать	A1
+stop	останавливать	A1
+create	создавать	A1
+speak	говорить	A1
+read	читать	A1
+allow	позволять	A1
+add	добавлять	A1
+spend	тратить	A1
+grow	расти	A1
+open	открывать	A1
+walk	ходить	A1
+win	выигрывать	A1
+offer	предлагать	A1
+remember	помнить	A1
+love	любить	A1
+like	нравиться	A1
+consider	считать	A1
+buy	покупать	A1
+wait	ждать	A1
+serve	обслуживать	A1
+die	умирать	A1
+send	отправлять	A1
+expect	ожидать	A1
+build	строить	A1
+stay	оставаться	A1
+fall	падать	A1
+cut	резать	A1
+reach	достигать	A1
+kill	убивать	A1
+remain	оставаться	A1
+suggest	предлагать	A1
+raise	поднимать	A1
+pass	проходить	A1
+sell	продавать	A1
+require	требовать	A1
+decide	решать	A1
+pull	тянуть	A1
+eat	есть	A1
+sleep	спать	A1
+wake up	просыпаться	A1
+get up	вставать	A1
+wash	мыть	A1
+clean	убирать	A1
+cook	готовить	A1
+drive	водить	A1
+ride	ездить верхом	A1
+fly	летать	A1
+swim	плавать	A1
+jump	прыгать	A1
+dance	танцевать	A1
+sing	петь	A1
+draw	рисовать	A1
+paint	красить	A1
+listen	слушать	A1
+talk	разговаривать	A1
+answer	отвечать	A1
+shout	кричать	A1
+laugh	смеяться	A1
+smile	улыбаться	A1
+cry	плакать	A1
+sleepy	сонный	A1
+hold	держать	A1
+carry	нести	A1
+throw	бросать	A1
+catch	ловить	A1
+push	толкать	A1
+touch	трогать	A1
+turn	поворачивать	A1
+close	закрывать	A1
+break	ломать	A1
+fix	чинить	A1
+cover	покрывать	A1
+fill	наполнять	A1
+join	присоединяться	A1
+visit	посещать	A1
+invite	приглашать	A1
+marry	жениться	A1
+born	рождённый	A1
+wear	носить	A1
+try on	примерять	A1
+choose	выбирать	A1
+check	проверять	A1
+agree	соглашаться	A1
+enjoy	наслаждаться	A1
+hope	надеяться	A1
+wish	желать	A1
+thank	благодарить	A1
+sorry	извините	A1
+please	пожалуйста	A1
+hello	здравствуйте	A1
+hi	привет	A1
+goodbye	до свидания	A1
+bye	пока	A1
+yes	да	A1
+no	нет	A1
+thanks	спасибо	A1
+welcome	добро пожаловать	A1
+excuse	извинять	A1
+good	хороший	A1
+bad	плохой	A1
+big	большой	A1
+small	маленький	A1
+large	крупный	A1
+long	длинный	A1
+short	короткий	A1
+tall	высокий	A1
+high	высокий	A1
+low	низкий	A1
+new	новый	A1
+old	старый	A1
+young	молодой	A1
+fast	быстрый	A1
+slow	медленный	A1
+easy	лёгкий	A1
+difficult	трудный	A1
+hard	твёрдый, трудный	A1
+soft	мягкий	A1
+heavy	тяжёлый	A1
+happy	счастливый	A1
+sad	грустный	A1
+angry	сердитый	A1
+tired	уставший	A1
+ill	больной	A1
+sick	больной	A1
+healthy	здоровый	A1
+fat	толстый	A1
+thin	тонкий	A1
+strong	сильный	A1
+weak	слабый	A1
+beautiful	красивый	A1
+pretty	симпатичный	A1
+ugly	уродливый	A1
+nice	приятный	A1
+kind	добрый	A1
+friendly	дружелюбный	A1
+funny	смешной	A1
+clever	умный	A1
+stupid	глупый	A1
+quiet	тихий	A1
+loud	громкий	A1
+busy	занятый	A1
+free	свободный	A1
+rich	богатый	A1
+poor	бедный	A1
+cheap	дешёвый	A1
+expensive	дорогой	A1
+dear	дорогой	A1
+full	полный	A1
+empty	пустой	A1
+dirty	грязный	A1
+wet	мокрый	A1
+dry	сухой	A1
+safe	безопасный	A1
+dangerous	опасный	A1
+wrong	неправильный	A1
+true	верный	A1
+false	ложный	A1
+real	настоящий	A1
+ready	готовый	A1
+sure	уверенный	A1
+important	важный	A1
+interesting	интересный	A1
+boring	скучный	A1
+famous	известный	A1
+special	особенный	A1
+favourite	любимый	A1
+lovely	прекрасный	A1
+great	отличный	A1
+wonderful	замечательный	A1
+terrible	ужасный	A1
+excellent	превосходный	A1
+fine	хороший	A1
+OK	хорошо	A1
+perfect	идеальный	A1
+closed	закрытый	A1
+married	женатый	A1
+single	одинокий	A1
+alone	один	A1
+together	вместе	A1
+awake	бодрствующий	A1
+asleep	спящий	A1
+afraid	испуганный	A1
+worried	обеспокоенный	A1
+excited	взволнованный	A1
+surprised	удивлённый	A1
+clothes	одежда	A1
+shirt	рубашка	A1
+t-shirt	футболка	A1
+trousers	брюки	A1
+jeans	джинсы	A1
+skirt	юбка	A1
+dress	платье	A1
+coat	пальто	A1
+jacket	куртка	A1
+jumper	свитер	A1
+sweater	свитер	A1
+hat	шапка, шляпа	A1
+cap	кепка	A1
+scarf	шарф	A1
+glove	перчатка	A1
+sock	носок	A1
+shoe	туфля	A1
+boot	ботинок	A1
+sandal	сандалия	A1
+pocket	карман	A1
+button	пуговица	A1
+uniform	форма	A1
+swimsuit	купальник	A1
+pyjamas	пижама	A1
+belt	ремень	A1
+umbrella	зонт	A1
+glasses	очки	A1
+ring	кольцо	A1
+size	размер	A1
+teacher	учитель	A1
+student	студент	A1
+pupil	ученик	A1
+class	класс	A1
+classroom	класс, аудитория	A1
+lesson	урок	A1
+homework	домашнее задание	A1
+exam	экзамен	A1
+test	тест	A1
+question	вопрос	A1
+word	слово	A1
+sentence	предложение	A1
+letter	письмо, буква	A1
+number	число, номер	A1
+page	страница	A1
+book	книга	A1
+notebook	тетрадь	A1
+pen	ручка	A1
+pencil	карандаш	A1
+paper	бумага	A1
+board	доска	A1
+dictionary	словарь	A1
+language	язык	A1
+English	английский	A1
+story	рассказ	A1
+poem	стихотворение	A1
+song	песня	A1
+music	музыка	A1
+game	игра	A1
+sport	спорт	A1
+football	футбол	A1
+tennis	теннис	A1
+basketball	баскетбол	A1
+golf	гольф	A1
+team	команда	A1
+ball	мяч	A1
+film	фильм	A1
+movie	фильм	A1
+photo	фотография	A1
+hobby	хобби	A1
+guitar	гитара	A1
+piano	пианино	A1
+party	вечеринка	A1
+present	подарок	A1
+card	открытка, карта	A1
+magazine	журнал	A1
+newspaper	газета	A1
+internet	интернет	A1
+email	электронная почта	A1
+website	веб-сайт	A1
+message	сообщение	A1
+job	работа	A1
+doctor	врач	A1
+nurse	медсестра	A1
+dentist	стоматолог	A1
+driver	водитель	A1
+pilot	пилот	A1
+farmer	фермер	A1
+waiter	официант	A1
+policeman	полицейский	A1
+soldier	солдат	A1
+singer	певец	A1
+actor	актёр	A1
+artist	художник	A1
+writer	писатель	A1
+engineer	инженер	A1
+manager	менеджер	A1
+secretary	секретарь	A1
+worker	рабочий	A1
+money	деньги	A1
+price	цена	A1
+cost	стоить	A1
+pound	фунт	A1
+dollar	доллар	A1
+euro	евро	A1
+coin	монета	A1
+cash	наличные	A1
+sale	распродажа	A1
+customer	клиент	A1
+animal	животное	A1
+dog	собака	A1
+cat	кошка	A1
+horse	лошадь	A1
+cow	корова	A1
+pig	свинья	A1
+sheep	овца	A1
+goat	коза	A1
+rabbit	кролик	A1
+mouse	мышь	A1
+bird	птица	A1
+duck	утка	A1
+monkey	обезьяна	A1
+elephant	слон	A1
+lion	лев	A1
+tiger	тигр	A1
+bear	медведь	A1
+wolf	волк	A1
+snake	змея	A1
+frog	лягушка	A1
+insect	насекомое	A1
+spider	паук	A1
+butterfly	бабочка	A1
+pet	домашнее животное	A1
+tree	дерево	A1
+flower	цветок	A1
+grass	трава	A1
+leaf	лист	A1
+plant	растение	A1
+rose	роза	A1
+wood	древесина	A1
+stone	камень	A1
+sand	песок	A1
+fire	огонь	A1
+earth	земля	A1
+world	мир	A1
+air	воздух	A1
+health	здоровье	A1
+headache	головная боль	A1
+fever	жар	A1
+pain	боль	A1
+medicine	лекарство	A1
+tablet	таблетка	A1
+appointment	приём, встреча	A1
+accident	несчастный случай	A1
+life	жизнь	A1
+death	смерть	A1
+thing	вещь	A1
+way	путь, способ	A1
+place	место	A1
+part	часть	A1
+end	конец	A1
+side	сторона	A1
+top	верх	A1
+bottom	низ	A1
+middle	середина	A1
+line	линия	A1
+group	группа	A1
+problem	проблема	A1
+idea	идея	A1
+news	новости	A1
+fact	факт	A1
+reason	причина	A1
+example	пример	A1
+piece	кусок	A1
+bit	кусочек	A1
+point	точка	A1
+exit	выход	A1
+entrance	вход	A1
+shape	форма	A1
+circle	круг	A1
+rule	правило	A1
+mistake	ошибка	A1
+dream	мечта, сон	A1
+noise	шум	A1
+sound	звук	A1
+voice	голос	A1
+smell	запах	A1
+fun	веселье	A1
+luck	удача	A1
+trouble	беда	A1
+club	клуб	A1
+tent	палатка	A1
+picnic	пикник	A1
+adventure	приключение	A1
+queue	очередь	A1
+address	адрес	A1
+form	бланк	A1
+gift	подарок	A1
+wedding	свадьба	A1
+festival	праздник	A1
+Christmas	Рождество	A1
+Easter	Пасха	A1
+New Year	Новый год	A1
+British	британский	A1
+American	американский	A1
+Russian	русский	A1
+French	французский	A1
+German	немецкий	A1
+Spanish	испанский	A1
+Italian	итальянский	A1
+Chinese	китайский	A1
+Japanese	японский	A1
+England	Англия	A1
+Britain	Британия	A1
+London	Лондон	A1
+Russia	Россия	A1
+America	Америка	A1
+France	Франция	A1
+Germany	Германия	A1
+Spain	Испания	A1
+Italy	Италия	A1
+China	Китай	A1
+Japan	Япония	A1
+India	Индия	A1
+Europe	Европа	A1
+Asia	Азия	A1
+Africa	Африка	A1
+enough	достаточно	A1
+last	последний	A1
+next	следующий	A1
+bright	яркий	A1
+dark	тёмный	A1
+round	круглый	A1
+receipt	чек, квитанция	A2
+pleased	довольный	A2
+cashier	кассир	A2
+basket	корзина	A2
+fitting	примерка	A2
+fashionable	модный	A2
+stripe	полоса	A2
+spotted	в горошек	A2
+leather	кожа	A2
+cotton	хлопок	A2
+wool	шерсть	A2
+silk	шёлк	A2
+gloves	перчатки	A2
+sandals	сандалии	A2
+sneakers	кроссовки	A2
+slippers	тапочки	A2
+wallet	бумажник	A2
+purse	кошелёк	A2
+handbag	сумочка	A2
+necklace	ожерелье	A2
+bracelet	браслет	A2
+earring	серьга	A2
+perfume	духи	A2
+lipstick	помада	A2
+shampoo	шампунь	A2
+razor	бритва	A2
+comb	расчёска	A2
+drawer	ящик	A2
+sink	раковина	A2
+bathtub	ванна	A2
+microwave	микроволновка	A2
+kettle	чайник	A2
+saucepan	кастрюля	A2
+frying	жарка	A2
+napkin	салфетка	A2
+tray	поднос	A2
+jar	банка	A2
+tin	консервная банка	A2
+packet	пачка	A2
+slice	ломтик	A2
+pinch	щепотка	A2
+yogurt	йогурт	A2
+turkey	индейка	A2
+salmon	лосось	A2
+tuna	тунец	A2
+prawn	креветка	A2
+lobster	омар	A2
+noodles	лапша	A2
+pancake	блин	A2
+waffle	вафля	A2
+cookie	печенье	A2
+pie	пирог	A2
+pudding	пудинг	A2
+candy	конфета	A2
+toast	тост	A2
+cereal	хлопья	A2
+omelette	омлет	A2
+peanut	арахис	A2
+walnut	грецкий орех	A2
+almond	миндаль	A2
+raisin	изюм	A2
+raspberry	малина	A2
+blueberry	черника	A2
+plum	слива	A2
+watermelon	арбуз	A2
+pineapple	ананас	A2
+coconut	кокос	A2
+lime	лайм	A2
+mango	манго	A2
+apricot	абрикос	A2
+lettuce	салат-латук	A2
+pumpkin	тыква	A2
+spinach	шпинат	A2
+garlic	чеснок	A2
+pea	горох	A2
+corn	кукуруза	A2
+whisky	виски	A2
+lemonade	лимонад	A2
+cocktail	коктейль	A2
+espresso	эспрессо	A2
+cappuccino	капучино	A2
+vegetarian	вегетарианец	A2
+tasty	вкусный	A2
+salty	солёный	A2
+rotten	гнилой	A2
+raw	сырой	A2
+boiled	варёный	A2
+fried	жареный	A2
+roast	жареный в духовке	A2
+baked	запечённый	A2
+grilled	приготовленный на гриле	A2
+chop	рубить, нарезать	A2
+stir	помешивать	A2
+pour	наливать	A2
+bake	печь	A2
+fry	жарить	A2
+peel	чистить	A2
+order	заказывать	A2
+waitress	официантка	A2
+chef	шеф-повар	A2
+canteen	столовая	A2
+butcher	мясник	A2
+greengrocer	зеленщик	A2
+mall	торговый центр	A2
+boutique	бутик	A2
+florist	флорист	A2
+chemist	аптекарь	A2
+barber	парикмахер	A2
+hairdresser	парикмахер	A2
+salon	салон	A2
+laundry	прачечная	A2
+pajamas	пижама	A2
+cupcake	кекс	A2
+sundae	мороженое с сиропом	A2
+marmalade	джем из цитрусовых	A2
+mustard	горчица	A2
+ketchup	кетчуп	A2
+vinegar	уксус	A2
+cinnamon	корица	A2
+ginger	имбирь	A2
+vanilla	ваниль	A2
+caramel	карамель	A2
+muffin	маффин	A2
+doughnut	пончик	A2
+crisps	чипсы	A2
+popcorn	попкорн	A2
+pretzel	крендель	A2
+dessert	десерт	A2
+starter	закуска	A2
+brunch	поздний завтрак	A2
+supper	ужин	A2
+barbecue	барбекю	A2
+buffet	шведский стол	A2
+takeaway	еда на вынос	A2
+cafeteria	кафетерий	A2
+tavern	таверна	A2
+nightclub	ночной клуб	A2
+casino	казино	A2
+bowling	боулинг	A2
+karaoke	караоке	A2
+sauna	сауна	A2
+gym	спортзал	A2
+spa	спа	A2
+massage	массаж	A2
+yoga	йога	A2
+backpack	рюкзак	A2
+visa	виза	A2
+customs	таможня	A2
+departure	отправление	A2
+arrival	прибытие	A2
+carriage	вагон	A2
+timetable	расписание	A2
+runway	взлётная полоса	A2
+seatbelt	ремень безопасности	A2
+aisle	проход	A2
+cabin	каюта	A2
+deck	палуба	A2
+port	порт	A2
+ferry	паром	A2
+cruise	круиз	A2
+yacht	яхта	A2
+sailing	парусный спорт	A2
+anchor	якорь	A2
+lighthouse	маяк	A2
+campsite	кемпинг	A2
+caravan	автофургон	A2
+hostel	хостел	A2
+elevator	лифт	A2
+escalator	эскалатор	A2
+staircase	лестница	A2
+balcony	балкон	A2
+terrace	терраса	A2
+gate	ворота	A2
+chimney	дымоход	A2
+attic	чердак	A2
+basement	подвал	A2
+doorbell	дверной звонок	A2
+keyhole	замочная скважина	A2
+lock	замок	A2
+landlord	домовладелец	A2
+rent	арендная плата	A2
+mortgage	ипотека	A2
+coast	побережье	A2
+cave	пещера	A2
+valley	долина	A2
+volcano	вулкан	A2
+desert	пустыня	A2
+jungle	джунгли	A2
+meadow	луг	A2
+tractor	трактор	A2
+barn	амбар	A2
+cattle	скот	A2
+donkey	осёл	A2
+hen	курица	A2
+rooster	петух	A2
+goose	гусь	A2
+squirrel	белка	A2
+fox	лиса	A2
+deer	олень	A2
+giraffe	жираф	A2
+zebra	зебра	A2
+crocodile	крокодил	A2
+turtle	черепаха	A2
+dolphin	дельфин	A2
+whale	кит	A2
+shark	акула	A2
+octopus	осьминог	A2
+crab	краб	A2
+bee	пчела	A2
+ant	муравей	A2
+mosquito	комар	A2
+worm	червь	A2
+eagle	орёл	A2
+owl	сова	A2
+parrot	попугай	A2
+pigeon	голубь	A2
+swan	лебедь	A2
+feather	перо	A2
+wing	крыло	A2
+tail	хвост	A2
+paw	лапа	A2
+fur	мех	A2
+claw	коготь	A2
+beak	клюв	A2
+nest	гнездо	A2
+cage	клетка	A2
+leash	поводок	A2
+puppy	щенок	A2
+kitten	котёнок	A2
+tulip	тюльпан	A2
+daisy	ромашка	A2
+sunflower	подсолнух	A2
+trunk	ствол	A2
+seed	семя	A2
+bush	куст	A2
+palm	пальма	A2
+oak	дуб	A2
+pine	сосна	A2
+petal	лепесток	A2
+soil	почва	A2
+mud	грязь	A2
+rock	скала	A2
+pebble	галька	A2
+wave	волна	A2
+tide	прилив	A2
+shore	берег	A2
+pond	пруд	A2
+waterfall	водопад	A2
+trail	тропа	A2
+roadside	обочина	A2
+pavement	тротуар	A2
+crossing	переход	A2
+roundabout	круговое движение	A2
+highway	шоссе	A2
+motorway	автомагистраль	A2
+petrol	бензин	A2
+brake	тормоз	A2
+wheel	колесо	A2
+tyre	шина	A2
+steering	рулевое управление	A2
+bonnet	капот	A2
+bumper	бампер	A2
+windscreen	лобовое стекло	A2
+horn	гудок	A2
+puncture	прокол	A2
+scooter	скутер	A2
+motorcycle	мотоцикл	A2
+tram	трамвай	A2
+subway	метро	A2
+coach	туристический автобус	A2
+van	фургон	A2
+ambulance	скорая помощь	A2
+trolley	тележка	A2
+rocket	ракета	A2
+spaceship	космический корабль	A2
+galaxy	галактика	A2
+telescope	телескоп	A2
+astronaut	астронавт	A2
+cough	кашель	A2
+sneeze	чихать	A2
+flu	грипп	A2
+sore	больной, воспалённый	A2
+throat	горло	A2
+stomachache	боль в животе	A2
+toothache	зубная боль	A2
+backache	боль в спине	A2
+earache	боль в ухе	A2
+bruise	синяк	A2
+sprain	растяжение	A2
+fracture	перелом	A2
+wound	рана	A2
+bandage	бинт	A2
+plaster	пластырь	A2
+injection	укол	A2
+vaccine	вакцина	A2
+pill	пилюля	A2
+ointment	мазь	A2
+syrup	сироп	A2
+prescription	рецепт врача	A2
+allergy	аллергия	A2
+germ	микроб	A2
+recovery	выздоровление	A2
+surgery	операция	A2
+optician	оптик	A2
+therapist	терапевт	A2
+clinic	клиника	A2
+ward	палата	A2
+stretcher	носилки	A2
+crutch	костыль	A2
+wheelchair	инвалидная коляска	A2
+pulse	пульс	A2
+blood	кровь	A2
+bone	кость	A2
+lung	лёгкое	A2
+brain	мозг	A2
+liver	печень	A2
+kidney	почка	A2
+tongue	язык	A2
+chin	подбородок	A2
+cheek	щека	A2
+forehead	лоб	A2
+eyebrow	бровь	A2
+eyelash	ресница	A2
+nostril	ноздря	A2
+jaw	челюсть	A2
+elbow	локоть	A2
+wrist	запястье	A2
+thumb	большой палец	A2
+fist	кулак	A2
+chest	грудь	A2
+waist	талия	A2
+hip	бедро	A2
+ankle	лодыжка	A2
+heel	пятка	A2
+toe	палец ноги	A2
+spine	позвоночник	A2
+beard	борода	A2
+moustache	усы	A2
+bald	лысый	A2
+curly	кудрявый	A2
+blond	белокурый	A2
+slim	стройный	A2
+skinny	худой	A2
+plump	пухлый	A2
+overweight	с избыточным весом	A2
+muscular	мускулистый	A2
+gorgeous	великолепный	A2
+handsome	красивый	A2
+teenager	подросток	A2
+toddler	малыш	A2
+infant	младенец	A2
+twin	близнец	A2
+widow	вдова	A2
+fiancé	жених	A2
+bride	невеста	A2
+groom	жених на свадьбе	A2
+engaged	помолвленный	A2
+divorce	развод	A2
+funeral	похороны	A2
+anniversary	годовщина	A2
+guest	гость	A2
+invitation	приглашение	A2
+celebration	празднование	A2
+fireworks	фейерверк	A2
+balloon	воздушный шар	A2
+candle	свеча	A2
+greeting	приветствие	A2
+cheers	ваше здоровье	A2
+carnival	карнавал	A2
+parade	парад	A2
+ceremony	церемония	A2
+mosque	мечеть	A2
+priest	священник	A2
+prayer	молитва	A2
+angel	ангел	A2
+ghost	привидение	A2
+witch	ведьма	A2
+giant	великан	A2
+dragon	дракон	A2
+fairy	фея	A2
+magic	магия	A2
+wizard	волшебник	A2
+spell	заклинание	A2
+treasure	сокровище	A2
+pirate	пират	A2
+knight	рыцарь	A2
+castle	замок	A2
+king	король	A2
+queen	королева	A2
+prince	принц	A2
+princess	принцесса	A2
+crown	корона	A2
+throne	трон	A2
+palace	дворец	A2
+empire	империя	A2
+army	армия	A2
+weapon	оружие	A2
+gun	пистолет	A2
+sword	меч	A2
+arrow	стрела	A2
+shield	щит	A2
+battle	битва	A2
+war	война	A2
+peace	мир	A2
+hero	герой	A2
+brave	храбрый	A2
+cowardly	трусливый	A2
+coward	трус	A2
+frightened	испуганный	A2
+terrified	в ужасе	A2
+scared	напуганный	A2
+ashamed	пристыженный	A2
+shy	застенчивый	A2
+thrilled	в восторге	A2
+delighted	обрадованный	A2
+cheerful	весёлый	A2
+relieved	облегчённый	A2
+disappointed	разочарованный	A2
+annoyed	раздражённый	A2
+irritated	раздражённый	A2
+bored	скучающий	A2
+nightmare	кошмар	A2
+snore	храпеть	A2
+yawn	зевать	A2
+bedtime	время сна	A2
+drizzle	моросить	A2
+thunder	гром	A2
+lightning	молния	A2
+hurricane	ураган	A2
+tornado	торнадо	A2
+earthquake	землетрясение	A2
+mist	дымка	A2
+frost	мороз	A2
+snowflake	снежинка	A2
+snowman	снеговик	A2
+icy	ледяной	A2
+freezing	очень холодный	A2
+chilly	прохладный	A2
+mild	мягкий	A2
+humid	влажный	A2
+damp	сырой	A2
+breeze	лёгкий ветер	A2
+gale	штормовой ветер	A2
+rainbow	радуга	A2
+foggy	туманный	A2
+stormy	бурный	A2
+sunshine	солнечный свет	A2
+sunrise	восход	A2
+sunset	закат	A2
+dusk	сумерки	A2
+twilight	сумерки	A2
+weekday	будний день	A2
+fortnight	две недели	A2
+millennium	тысячелетие	A2
+moment	момент	A2
+past	прошлое	A2
+future	будущее	A2
+nowadays	в наши дни	A2
+recently	недавно	A2
+suddenly	внезапно	A2
+eventually	в конце концов	A2
+meanwhile	тем временем	A2
+afterwards	потом	A2
+beforehand	заранее	A2
+rarely	редко	A2
+occasionally	время от времени	A2
+constantly	постоянно	A2
+forever	навсегда	A2
+overtime	сверхурочные	A2
+meeting	встреча, собрание	A2
+presentation	презентация	A2
+folder	папка	A2
+envelope	конверт	A2
+stamp	марка	A2
+parcel	посылка	A2
+postcard	открытка	A2
+postman	почтальон	A2
+mailbox	почтовый ящик	A2
+signature	подпись	A2
+employee	сотрудник	A2
+receptionist	администратор	A2
+accountant	бухгалтер	A2
+lawyer	юрист	A2
+police	полиция	A2
+detective	детектив	A2
+thief	вор	A2
+burglar	взломщик	A2
+rob	грабить	A2
+firefighter	пожарный	A2
+smoke	дым	A2
+ash	пепел	A2
+danger	опасность	A2
+risk	риск	A2
+warning	предупреждение	A2
+beware	остерегаться	A2
+careless	беспечный	A2
+reckless	безрассудный	A2
+electrician	электрик	A2
+plumber	сантехник	A2
+carpenter	плотник	A2
+builder	строитель	A2
+painter	художник, маляр	A2
+fisherman	рыбак	A2
+sailor	моряк	A2
+miner	шахтёр	A2
+cleaner	уборщик	A2
+researcher	исследователь	A2
+inventor	изобретатель	A2
+architect	архитектор	A2
+designer	дизайнер	A2
+reporter	репортёр	A2
+novelist	романист	A2
+translator	переводчик	A2
+interpreter	устный переводчик	A2
+actress	актриса	A2
+dancer	танцор	A2
+musician	музыкант	A2
+composer	композитор	A2
+conductor	дирижёр	A2
+photographer	фотограф	A2
+sculptor	скульптор	A2
+baker	пекарь	A2
+shopkeeper	лавочник	A2
+salesman	продавец	A2
+assistant	помощник	A2
+apprentice	ученик	A2
+tourist	турист	A2
+traveller	путешественник	A2
+explorer	исследователь	A2
+semester	семестр	A2
+term	учебная четверть	A2
+quiz	викторина	A2
+diploma	диплом	A2
+certificate	сертификат	A2
+campus	кампус	A2
+dormitory	общежитие	A2
+classmate	одноклассник	A2
+headmaster	директор школы	A2
+lecturer	лектор	A2
+seminar	семинар	A2
+subject	предмет	A2
+chemistry	химия	A2
+physics	физика	A2
+biology	биология	A2
+geography	география	A2
+history	история	A2
+maths	математика	A2
+algebra	алгебра	A2
+geometry	геометрия	A2
+grammar	грамматика	A2
+spelling	правописание	A2
+pronunciation	произношение	A2
+accent	акцент	A2
+textbook	учебник	A2
+notepad	блокнот	A2
+rubber	ластик	A2
+ruler	линейка	A2
+sharpener	точилка	A2
+scissors	ножницы	A2
+glue	клей	A2
+tape	скотч	A2
+stapler	степлер	A2
+marker	маркер	A2
+chalk	мел	A2
+blackboard	доска	A2
+whiteboard	белая доска	A2
+locker	шкафчик	A2
+recess	перемена	A2
+playground	детская площадка	A2
+librarian	библиотекарь	A2
+bookshop	книжный магазин	A2
+bookcase	книжный шкаф	A2
+comic	комикс	A2
+advert	реклама	A2
+poster	плакат	A2
+brochure	брошюра	A2
+catalogue	каталог	A2
+chapter	глава	A2
+paragraph	абзац	A2
+phrase	фраза	A2
+comma	запятая	A2
+colon	двоеточие	A2
+bracket	скобка	A2
+quotation	цитата	A2
+pronounce	произносить	A2
+advise	советовать	A2
+praise	хвалить	A2
+scream	визжать	A2
+mumble	бормотать	A2
+sigh	вздыхать	A2
+giggle	хихикать	A2
+frown	хмуриться	A2
+weep	рыдать	A2
+blush	краснеть	A2
+tremble	дрожать	A2
+shiver	дрожать от холода	A2
+hiccup	икать	A2
+faint	падать в обморок	A2
+wake	просыпаться	A2
+rise	вставать	A2
+bend	наклоняться	A2
+kneel	стоять на коленях	A2
+crawl	ползти	A2
+creep	красться	A2
+hop	прыгать на одной ноге	A2
+skip	скакать	A2
+leap	скакать	A2
+climb	лазить	A2
+slide	скользить	A2
+drop	ронять	A2
+kick	пинать	A2
+punch	бить кулаком	A2
+hit	ударять	A2
+grab	хватать	A2
+tap	постукивать	A2
+knock	стучать	A2
+rub	тереть	A2
+wipe	вытирать	A2
+sweep	подметать	A2
+scrub	тереть щёткой	A2
+dust	вытирать пыль	A2
+polish	полировать	A2
+hang	вешать	A2
+tie	завязывать	A2
+zip	застёгивать молнию	A2
+undress	раздеваться	A2
+stadium	стадион	A2
+referee	судья	A2
+champion	чемпион	A2
+trophy	кубок	A2
+medal	медаль	A2
+goalkeeper	вратарь	A2
+marathon	марафон	A2
+sprint	спринт	A2
+relay	эстафета	A2
+athletics	лёгкая атлетика	A2
+gymnastics	гимнастика	A2
+wrestling	борьба	A2
+boxing	бокс	A2
+karate	карате	A2
+judo	дзюдо	A2
+fencing	фехтование	A2
+archery	стрельба из лука	A2
+rowing	гребля	A2
+surfing	сёрфинг	A2
+skiing	катание на лыжах	A2
+skating	катание на коньках	A2
+snowboard	сноуборд	A2
+sledge	санки	A2
+diving	ныряние	A2
+swimming	плавание	A2
+cycling	велоспорт	A2
+jogging	бег трусцой	A2
+hiking	пешие походы	A2
+climbing	скалолазание	A2
+fishing	рыбалка	A2
+hunting	охота	A2
+camping	кемпинг	A2
+gardening	садоводство	A2
+knitting	вязание	A2
+sewing	шитьё	A2
+embroidery	вышивание	A2
+pottery	гончарное дело	A2
+painting	живопись	A2
+drawing	рисование	A2
+sketch	набросок	A2
+canvas	холст	A2
+brush	кисть	A2
+jigsaw	пазл	A2
+chess	шахматы	A2
+cards	карты	A2
+dice	игральные кости	A2
+checkers	шашки	A2
+domino	домино	A2
+toy	игрушка	A2
+doll	кукла	A2
+teddy	плюшевый мишка	A2
+kite	воздушный змей	A2
+skateboard	скейтборд	A2
+roller	ролик	A2
+swing	качели	A2
+sandpit	песочница	A2
+trampoline	батут	A2
+riddle	загадка	A2
+prank	розыгрыш	A2
+magician	фокусник	A2
+clown	клоун	A2
+circus	цирк	A2
+aquarium	аквариум	A2
+concert	концерт	A2
+opera	опера	A2
+ballet	балет	A2
+musical	мюзикл	A2
+choir	хор	A2
+band	группа	A2
+violin	скрипка	A2
+drum	барабан	A2
+trumpet	труба	A2
+flute	флейта	A2
+saxophone	саксофон	A2
+harp	арфа	A2
+accordion	аккордеон	A2
+microphone	микрофон	A2
+speaker	динамик	A2
+headphones	наушники	A2
+tune	мелодия	A2
+melody	мелодия	A2
+lyrics	слова песни	A2
+chorus	припев	A2
+beat	ритм, такт	A2
+rehearsal	репетиция	A2
+mask	маска	A2
+scene	сцена	A2
+plot	сюжет	A2
+episode	серия	A2
+cartoon	мультфильм	A2
+documentary	документальный фильм	A2
+drama	драма	A2
+thriller	триллер	A2
+romance	романтика	A2
+fantasy	фэнтези	A2
+channel	канал	A2
+screen	экран	A2
+programme	программа	A2
+podcast	подкаст	A2
+keyboard	клавиатура	A2
+printer	принтер	A2
+scanner	сканер	A2
+tripod	штатив	A2
+battery	батарея	A2
+charger	зарядное устройство	A2
+cable	кабель	A2
+plug	вилка	A2
+socket	розетка	A2
+switch	выключатель	A2
+bulb	лампочка	A2
+torch	фонарик	A2
+radiator	батарея отопления	A2
+vacuum	пылесос	A2
+dishwasher	посудомоечная машина	A2
+toaster	тостер	A2
+blender	блендер	A2
+webpage	веб-страница	A2
+browser	браузер	A2
+download	скачивать	A2
+upload	загружать	A2
+delete	удалять	A2
+save	сохранять	A2
+paste	вставлять	A2
+scroll	прокручивать	A2
+click	щёлкать	A2
+type	печатать на клавиатуре	A2
+password	пароль	A2
+username	имя пользователя	A2
+inbox	входящие	A2
+attachment	вложение	A2
+spam	спам	A2
+chat	чат	A2
+emoji	смайлик	A2
+selfie	селфи	A2
+blog	блог	A2
+online	онлайн	A2
+offline	офлайн	A2
+wireless	беспроводной	A2
+connection	соединение	A2
+app	приложение	A2
+update	обновление	A2
+database	база данных	A2
+screenshot	снимок экрана	A2
+savings	сбережения	A2
+banknote	банкнота	A2
+cheque	чек	A2
+expense	расход	A2
+lend	одалживать	A2
+wealthy	состоятельный	A2
+greedy	жадный	A2
+stingy	скаредный	A2
+worthless	бесполезный	A2
+shade	оттенок	A2
+needle	иголка	A2
+zipper	молния	A2
+collar	воротник	A2
+sleeve	рукав	A2
+hood	капюшон	A2
+suit	костюм	A2
+raincoat	плащ	A2
+cardigan	кардиган	A2
+hoodie	толстовка	A2
+shorts	шорты	A2
+blouse	блузка	A2
+vest	майка	A2
+underwear	нижнее бельё	A2
+socks	носки	A2
+tights	колготки	A2
+bikini	бикини	A2
+trainers	кроссовки	A2
+boots	ботинки	A2
+heels	каблуки	A2
+laces	шнурки	A2
+sole	подошва	A2
+sunglasses	солнцезащитные очки	A2
+badge	значок	A2
+bunch	связка	A2
+bundle	пучок	A2
+pile	стопка	A2
+stack	штабель	A2
+pair	пара	A2
+dozen	дюжина	A2
+half	половина	A2
+triple	тройной	A2
+several	несколько	A2
+plenty	множество	A2
+tiny	крошечный	A2
+sharp	острый	A2
+blunt	тупой	A2
+rough	грубый	A2
+thick	толстый	A2
+crowded	людный	A2
+noisy	шумный	A2
+pale	бледный	A2
+shiny	блестящий	A2
+tidy	аккуратный	A2
+messy	неряшливый	A2
+sticky	липкий	A2
+slippery	скользкий	A2
+gas	газ	A2
+metal	металл	A2
+steel	сталь	A2
+copper	медь	A2
+gold	золото	A2
+silver	серебро	A2
+cardboard	картон	A2
+brick	кирпич	A2
+concrete	бетон	A2
+cement	цемент	A2
+tile	плитка	A2
+wire	проволока	A2
+rope	верёвка	A2
+chain	цепь	A2
+nail	гвоздь	A2
+screw	винт	A2
+hammer	молоток	A2
+saw	пила	A2
+drill	дрель	A2
+spanner	гаечный ключ	A2
+ladder	лестница-стремянка	A2
+bucket	ведро	A2
+broom	метла	A2
+sponge	губка	A2
+recycle	перерабатывать	A2
+wildlife	дикая природа	A2
+electricity	электричество	A2
+solar	солнечный	A2
+coal	уголь	A2
+curve	изгиб	A2
+triangle	треугольник	A2
+rectangle	прямоугольник	A2
+dot	точка	A2
+cross	крест	A2
+mile	миля	A2
+kilometre	километр	A2
+metre	метр	A2
+centimetre	сантиметр	A2
+inch	дюйм	A2
+gram	грамм	A2
+kilogram	килограмм	A2
+litre	литр	A2
+width	ширина	A2
+weight	вес	A2
+speed	скорость	A2
+percent	процент	A2
+fraction	дробь	A2
+success	успех	A2
+purpose	цель	A2
+plan	план	A2
+responsibility	ответственность	A2
+skill	навык	A2
+ability	способность	A2
+wisdom	мудрость	A2
+imagination	воображение	A2
+thought	мысль	A2
+feeling	чувство	A2
+pleasure	удовольствие	A2
+joy	радость	A2
+happiness	счастье	A2
+honesty	честность	A2
+politeness	вежливость	A2
+respect	уважение	A2
+relationship	отношения	A2
+affair	дело	A2
+rumour	слух	A2
+gossip	сплетни	A2
+taste	вкус	A2
+echo	эхо	A2
+sight	зрение	A2
+stare	пристально смотреть	A2
+peek	подглядывать	A2
+wink	подмигивать	A2
+blink	моргать	A2
+gaze	пристальный взгляд	A2
+sniff	нюхать	A2
+lick	лизать	A2
+bite	кусать	A2
+chew	жевать	A2
+swallow	глотать	A2
+spit	плевать	A2
+whistle	свистеть	A2
+hum	напевать	A2
+chatty	разговорчивый	A2
+talkative	болтливый	A2
+rude	грубый	A2
+silly	глупый	A2
+wise	мудрый	A2
+foolish	глупый	A2
+hardworking	трудолюбивый	A2
+fussy	привередливый	A2
+bossy	властный	A2
+selfish	эгоистичный	A2
+helpful	отзывчивый	A2
+thoughtful	внимательный	A2
+gentle	нежный	A2
+mad	сумасшедший	A2
+crazy	безумный	A2
+odd	необычный	A2
+usual	обычный	A2
+unusual	необычный	A2
+useful	полезный	A2
+useless	бесполезный	A2
+possible	возможный	A2
+impossible	невозможный	A2
+obvious	очевидный	A2
+simple	простой	A2
+uncomfortable	неудобный	A2
+cosy	уютный	A2
+spacious	просторный	A2
+traditional	традиционный	A2
+public	общественный	A2
+personal	личный	A2
+automatic	автоматический	A2
+gently	нежно	A2
+carefully	осторожно	A2
+quickly	быстро	A2
+slowly	медленно	A2
+loudly	громко	A2
+quietly	тихо	A2
+badly	плохо	A2
+properly	правильно	A2
+nearly	почти	A2
+almost	почти	A2
+hardly	едва	A2
+completely	полностью	A2
+extremely	крайне	A2
+rather	скорее	A2
+slightly	слегка	A2
+totally	совершенно	A2
+mostly	в основном	A2
+especially	особенно	A2
+certainly	конечно	A2
+probably	вероятно	A2
+maybe	может быть	A2
+unfortunately	к сожалению	A2
+luckily	к счастью	A2
+fortunately	к счастью	A2
+honestly	честно	A2
+actually	на самом деле	A2
+basically	в основном	A2
+obviously	очевидно	A2
+anyway	в любом случае	A2
+however	однако	A2
+therefore	поэтому	A2
+besides	кроме того	A2
+although	хотя	A2
+unless	если не	A2
+whether	ли	A2
+whenever	всякий раз, когда	A2
+wherever	где бы ни	A2
+whoever	кто бы ни	A2
+nowhere	нигде	A2
+somebody	кто-нибудь	A2
+anybody	кто угодно	A2
+everybody	все	A2
+upstairs	наверху	A2
+downstairs	внизу	A2
+indoors	в помещении	A2
+outdoors	на открытом воздухе	A2
+abroad	за границей	A2
+nearby	поблизости	A2
+ahead	впереди	A2
+backwards	назад	A2
+forwards	вперёд	A2
+sideways	боком	A2
+upwards	вверх	A2
+downwards	вниз	A2
+beneath	под	A2
+beside	рядом с	A2
+beyond	за пределами	A2
+throughout	по всему	A2
+within	в пределах	A2
+despite	несмотря на	A2
+except	кроме	A2
+achieve	достигать	B1
+advice	совет	B1
+amazing	потрясающий	B1
+anyone	кто-нибудь	B1
+appear	появляться	B1
+arrive	прибывать	B1
+attention	внимание	B1
+available	доступный	B1
+average	средний	B1
+avoid	избегать	B1
+borrow	занимать (брать в долг)	B1
+career	карьера	B1
+careful	осторожный	B1
+century	век	B1
+chance	шанс	B1
+choice	выбор	B1
+climate	климат	B1
+comfortable	удобный	B1
+common	общий	B1
+compare	сравнивать	B1
+connect	соединять	B1
+contain	содержать	B1
+control	контроль	B1
+couple	пара	B1
+crowd	толпа	B1
+delay	задержка	B1
+describe	описывать	B1
+develop	развивать	B1
+differ	отличаться	B1
+discover	открывать	B1
+discuss	обсуждать	B1
+double	двойной	B1
+doubt	сомнение	B1
+earn	зарабатывать	B1
+education	образование	B1
+effort	усилие	B1
+encourage	поощрять	B1
+environment	окружающая среда	B1
+equal	равный	B1
+escape	убегать	B1
+exactly	точно	B1
+exchange	обмен	B1
+experience	опыт	B1
+explain	объяснять	B1
+familiar	знакомый	B1
+fashion	мода	B1
+fear	страх	B1
+feature	особенность	B1
+final	окончательный	B1
+foreign	иностранный	B1
+forget	забывать	B1
+forgive	прощать	B1
+freedom	свобода	B1
+frequently	часто	B1
+guess	догадываться	B1
+habit	привычка	B1
+huge	огромный	B1
+imagine	представлять	B1
+improve	улучшать	B1
+increase	увеличивать	B1
+information	информация	B1
+knowledge	знание	B1
+lazy	ленивый	B1
+manage	справляться, управлять	B1
+modern	современный	B1
+necessary	необходимый	B1
+neighbour	сосед	B1
+opinion	мнение	B1
+patient	терпеливый	B1
+perhaps	возможно	B1
+prefer	предпочитать	B1
+promise	обещание	B1
+absolute	абсолютный	B1
+absence	отсутствие	B1
+abstract	абстрактный	B1
+academic	академический	B1
+access	доступ	B1
+account	счёт	B1
+accurate	точный	B1
+achievement	достижение	B1
+acquire	приобретать	B1
+active	активный	B1
+actual	фактический	B1
+addition	дополнение	B1
+adequate	достаточный	B1
+admire	восхищаться	B1
+admit	признавать	B1
+adult	взрослый	B1
+advanced	продвинутый	B1
+advertise	рекламировать	B1
+afford	позволить себе	B1
+agency	агентство	B1
+aggressive	агрессивный	B1
+aim	цель	B1
+alcohol	алкоголь	B1
+alive	живой	B1
+ambition	амбиция	B1
+amount	количество	B1
+ancient	древний	B1
+announce	объявлять	B1
+annual	ежегодный	B1
+anxious	тревожный	B1
+apologise	извиняться	B1
+apparent	очевидный	B1
+application	заявление	B1
+approach	подход	B1
+appropriate	подходящий	B1
+approximately	приблизительно	B1
+architecture	архитектура	B1
+argument	аргумент	B1
+arrange	организовывать	B1
+article	статья	B1
+artificial	искусственный	B1
+assess	оценивать	B1
+assignment	задание	B1
+associate	ассоциировать	B1
+assume	предполагать	B1
+attach	прикреплять	B1
+attack	атака	B1
+attitude	отношение	B1
+attract	привлекать	B1
+author	автор	B1
+authority	власть	B1
+aware	осведомлённый	B1
+background	фон	B1
+ban	запрет	B1
+bargain	выгодная покупка	B1
+base	основа	B1
+basic	основной	B1
+behave	вести себя	B1
+belief	вера	B1
+belong	принадлежать	B1
+bill	счёт	B1
+bind	связывать	B1
+birth	рождение	B1
+blank	пустой	B1
+bless	благословлять	B1
+block	блок	B1
+blow	дуть	B1
+boil	кипеть	B1
+bold	смелый	B1
+bond	связь	B1
+boom	бум	B1
+bore	наскучить	B1
+boss	начальник	B1
+bounce	подпрыгивать	B1
+branch	ветка	B1
+brand	бренд	B1
+breath	дыхание	B1
+breathe	дышать	B1
+brief	краткий	B1
+broadcast	трансляция	B1
+bullet	пуля	B1
+burden	бремя	B1
+bury	хоронить	B1
+business	бизнес	B1
+calculate	вычислять	B1
+calm	спокойный	B1
+cancel	отменять	B1
+cancer	рак	B1
+capable	способный	B1
+capacity	вместимость	B1
+captain	капитан	B1
+capture	захватывать	B1
+cast	бросать	B1
+casual	повседневный	B1
+cease	прекращать	B1
+celebrate	праздновать	B1
+certain	определённый	B1
+challenge	вызов	B1
+chaos	хаос	B1
+character	характер	B1
+charity	благотворительность	B1
+chart	диаграмма	B1
+chemical	химический	B1
+chief	главный	B1
+citizen	гражданин	B1
+civil	гражданский	B1
+classic	классический	B1
+clause	пункт	B1
+clerk	клерк	B1
+cliff	утёс	B1
+clue	улика	B1
+code	код	B1
+collapse	рухнуть	B1
+collect	собирать	B1
+collection	коллекция	B1
+comedy	комедия	B1
+command	команда	B1
+commercial	коммерческий	B1
+commit	совершать	B1
+communicate	общаться	B1
+community	сообщество	B1
+competition	соревнование	B1
+complain	жаловаться	B1
+complete	завершать	B1
+complex	сложный	B1
+concentrate	сосредоточиться	B1
+concept	концепция	B1
+conclude	заключать	B1
+conclusion	вывод	B1
+conduct	проводить	B1
+conference	конференция	B1
+confidence	уверенность	B1
+confident	уверенный	B1
+conflict	конфликт	B1
+confuse	путать	B1
+congratulate	поздравлять	B1
+consequence	последствие	B1
+consist	состоять	B1
+constant	постоянный	B1
+consume	потреблять	B1
+contact	контакт	B1
+content	содержание	B1
+contest	конкурс	B1
+continent	континент	B1
+contract	контракт	B1
+contribute	вносить вклад	B1
+convenient	удобный	B1
+convince	убеждать	B1
+cooperate	сотрудничать	B1
+copy	копия	B1
+corporate	корпоративный	B1
+corruption	коррупция	B1
+cottage	коттедж	B1
+count	считать	B1
+countryside	сельская местность	B1
+court	суд	B1
+creative	творческий	B1
+credit	кредит	B1
+crew	экипаж	B1
+criminal	преступник	B1
+crisis	кризис	B1
+criticise	критиковать	B1
+crop	урожай	B1
+cultural	культурный	B1
+cure	лечить	B1
+currency	валюта	B1
+current	текущий	B1
+custom	обычай	B1
+cycle	цикл	B1
+dare	осмеливаться	B1
+data	данные	B1
+deal	сделка	B1
+debate	дебаты	B1
+decade	десятилетие	B1
+declare	объявлять	B1
+decorate	украшать	B1
+decrease	уменьшаться	B1
+defeat	поражение	B1
+defend	защищать	B1
+definite	определённый	B1
+delight	восторг	B1
+deliver	доставлять	B1
+democracy	демократия	B1
+demonstrate	демонстрировать	B1
+department	отдел	B1
+depend	зависеть	B1
+depress	угнетать	B1
+depth	глубина	B1
+design	дизайн	B1
+desire	желание	B1
+destroy	уничтожать	B1
+detail	деталь	B1
+determine	определять	B1
+device	устройство	B1
+dialogue	диалог	B1
+diet	диета	B1
+difference	разница	B1
+digital	цифровой	B1
+dimension	измерение	B1
+direct	прямой	B1
+director	директор	B1
+disability	инвалидность	B1
+disappear	исчезать	B1
+disappoint	разочаровывать	B1
+discipline	дисциплина	B1
+discount	скидка	B1
+disease	болезнь	B1
+disgusting	отвратительный	B1
+display	показывать	B1
+distance	расстояние	B1
+distinct	отчётливый	B1
+distract	отвлекать	B1
+district	район	B1
+disturb	беспокоить	B1
+divide	делить	B1
+division	деление	B1
+domestic	домашний	B1
+dominate	доминировать	B1
+draft	черновик	B1
+drag	тащить	B1
+dramatic	драматичный	B1
+drown	тонуть	B1
+drug	лекарство	B1
+dull	скучный	B1
+duty	долг	B1
+economic	экономический	B1
+economy	экономика	B1
+edit	редактировать	B1
+editor	редактор	B1
+efficient	эффективный	B1
+elderly	пожилой	B1
+election	выборы	B1
+electric	электрический	B1
+eliminate	устранять	B1
+embarrass	смущать	B1
+emergency	чрезвычайная ситуация	B1
+emotion	эмоция	B1
+emphasis	акцент	B1
+employ	нанимать	B1
+employer	работодатель	B1
+enable	позволять	B1
+enemy	враг	B1
+energy	энергия	B1
+engine	двигатель	B1
+ensure	обеспечивать	B1
+enter	входить	B1
+entertainment	развлечение	B1
+enthusiasm	энтузиазм	B1
+entry	вход	B1
+equipment	оборудование	B1
+era	эпоха	B1
+essay	эссе	B1
+essential	необходимый	B1
+estate	имение	B1
+estimate	оценка	B1
+evaluate	оценивать	B1
+event	событие	B1
+evidence	доказательство	B1
+evil	зло	B1
+examine	осматривать	B1
+exception	исключение	B1
+exclude	исключать	B1
+exercise	упражнение	B1
+exhausted	измотанный	B1
+exhibition	выставка	B1
+exist	существовать	B1
+expand	расширять	B1
+expansion	расширение	B1
+expose	разоблачать	B1
+express	выражать	B1
+extend	продлевать	B1
+extent	степень	B1
+extra	дополнительный	B1
+extreme	крайний	B1
+facility	сооружение	B1
+factor	фактор	B1
+fail	терпеть неудачу	B1
+failure	неудача	B1
+faith	вера	B1
+fake	поддельный	B1
+fancy	причудливый	B1
+fare	стоимость проезда	B1
+fate	судьба	B1
+fault	вина	B1
+federal	федеральный	B1
+fee	плата	B1
+fellow	товарищ	B1
+female	женский	B1
+fiction	художественная литература	B1
+fierce	свирепый	B1
+fighting	драка	B1
+file	файл	B1
+finance	финансы	B1
+firm	фирма	B1
+fit	подходить	B1
+flame	пламя	B1
+flash	вспышка	B1
+flight	рейс	B1
+float	плавать	B1
+flow	поток	B1
+fluent	беглый	B1
+fold	складывать	B1
+forecast	прогноз	B1
+formal	формальный	B1
+former	бывший	B1
+forward	вперёд	B1
+foundation	основание	B1
+frank	откровенный	B1
+fraud	мошенничество	B1
+frighten	пугать	B1
+fuel	топливо	B1
+fulfil	выполнять	B1
+fund	фонд	B1
+fundamental	основополагающий	B1
+furthermore	кроме того	B1
+gain	получать	B1
+gallery	галерея	B1
+garage	гараж	B1
+gather	собираться	B1
+general	общий	B1
+generate	порождать	B1
+generous	щедрый	B1
+genius	гений	B1
+genuine	подлинный	B1
+gesture	жест	B1
+glad	рад	B1
+glance	взгляд	B1
+goal	цель	B1
+govern	управлять	B1
+grade	оценка	B1
+gradual	постепенный	B1
+grain	зерно	B1
+grand	великий	B1
+grateful	благодарный	B1
+grave	могила	B1
+grief	горе	B1
+grocery	бакалея	B1
+growth	рост	B1
+guarantee	гарантия	B1
+guide	гид	B1
+guilty	виновный	B1
+handy	удобный	B1
+harbour	гавань	B1
+harm	вред	B1
+harmful	вредный	B1
+hatred	ненависть	B1
+headline	заголовок	B1
+heal	исцелять	B1
+heap	куча	B1
+height	высота	B1
+helmet	шлем	B1
+hence	следовательно	B1
+heritage	наследие	B1
+hesitate	колебаться	B1
+hide	прятать	B1
+hint	намёк	B1
+hire	нанимать	B1
+honest	честный	B1
+honour	честь	B1
+hopeful	обнадёженный	B1
+horizon	горизонт	B1
+hospitality	гостеприимство	B1
+host	хозяин	B1
+housing	жильё	B1
+human	человеческий	B1
+hunger	голод	B1
+hurry	торопиться	B1
+hypothesis	гипотеза	B1
+ideal	идеальный	B1
+identity	личность	B1
+ignore	игнорировать	B1
+illness	болезнь	B1
+illustrate	иллюстрировать	B1
+immediate	немедленный	B1
+immigrant	иммигрант	B1
+implication	последствие	B1
+imply	подразумевать	B1
+impose	навязывать	B1
+impress	впечатлять	B1
+impressive	впечатляющий	B1
+incident	происшествие	B1
+incorrect	неверный	B1
+indeed	действительно	B1
+independent	независимый	B1
+indicate	указывать	B1
+individual	индивидуальный	B1
+industrial	промышленный	B1
+inequality	неравенство	B1
+infection	инфекция	B1
+inform	информировать	B1
+ingredient	ингредиент	B1
+initial	начальный	B1
+initiative	инициатива	B1
+injury	травма	B1
+inner	внутренний	B1
+insist	настаивать	B1
+inspire	вдохновлять	B1
+install	устанавливать	B1
+instant	мгновенный	B1
+instead	вместо	B1
+institution	учреждение	B1
+instruct	инструктировать	B1
+instrument	инструмент	B1
+insurance	страхование	B1
+intelligence	интеллект	B1
+intend	намереваться	B1
+intention	намерение	B1
+interaction	взаимодействие	B1
+internal	внутренний	B1
+interpret	толковать	B1
+interval	интервал	B1
+interview	собеседование	B1
+invade	вторгаться	B1
+invent	изобретать	B1
+invest	инвестировать	B1
+investigate	расследовать	B1
+involve	вовлекать	B1
+iron	железо	B1
+isolate	изолировать	B1
+issue	вопрос	B1
+jail	тюрьма	B1
+jealous	ревнивый	B1
+journal	журнал	B1
+journalist	журналист	B1
+judge	судья	B1
+judgement	суждение	B1
+jury	присяжные	B1
+justice	справедливость	B1
+keen	увлечённый	B1
+kidnap	похищать	B1
+kingdom	королевство	B1
+label	этикетка	B1
+lack	нехватка	B1
+landscape	пейзаж	B1
+laser	лазер	B1
+latter	последний	B1
+launch	запускать	B1
+law	закон	B1
+layer	слой	B1
+leadership	руководство	B1
+leaflet	листовка	B1
+leak	утечка	B1
+lecture	лекция	B1
+legend	легенда	B1
+leisure	досуг	B1
+length	длина	B1
+licence	лицензия	B1
+lifestyle	образ жизни	B1
+limit	предел	B1
+link	связь	B1
+literature	литература	B1
+litter	мусор	B1
+loan	заём	B1
+local	местный	B1
+logic	логика	B1
+lonely	одинокий	B1
+lord	лорд	B1
+loss	потеря	B1
+loyal	верный	B1
+machinery	оборудование	B1
+mainly	главным образом	B1
+maintain	поддерживать	B1
+majority	большинство	B1
+male	мужской	B1
+manner	манера	B1
+manufacture	производить	B1
+mark	отметка	B1
+mass	масса	B1
+massive	массивный	B1
+match	матч	B1
+mate	приятель	B1
+matter	вопрос	B1
+maximum	максимум	B1
+meaning	значение	B1
+means	средство	B1
+mechanic	механик	B1
+media	СМИ	B1
+medium	средний	B1
+memorial	памятник	B1
+memory	память	B1
+mention	упоминать	B1
+mercy	милосердие	B1
+merely	просто	B1
+mess	беспорядок	B1
+method	метод	B1
+military	военный	B1
+mind	разум	B1
+minimum	минимум	B1
+minister	министр	B1
+minority	меньшинство	B1
+miracle	чудо	B1
+mix	смешивать	B1
+mixture	смесь	B1
+mood	настроение	B1
+moral	моральный	B1
+motivate	мотивировать	B1
+motive	мотив	B1
+movement	движение	B1
+murder	убийство	B1
+muscle	мышца	B1
+mystery	тайна	B1
+myth	миф	B1
+nation	нация	B1
+national	национальный	B1
+nature	природа	B1
+navy	флот	B1
+neglect	пренебрегать	B1
+negotiate	вести переговоры	B1
+nervous	нервный	B1
+network	сеть	B1
+nevertheless	тем не менее	B1
+noble	благородный	B1
+nod	кивать	B1
+normal	нормальный	B1
+notice	замечать	B1
+novel	роман	B1
+nuclear	ядерный	B1
+nursery	детский сад	B1
+obey	подчиняться	B1
+objective	цель	B1
+obligation	обязательство	B1
+obstacle	препятствие	B1
+obtain	получать	B1
+occasion	случай	B1
+occupation	занятие	B1
+occur	происходить	B1
+offence	правонарушение	B1
+official	официальный	B1
+operation	операция	B1
+opponent	противник	B1
+oppose	возражать	B1
+oral	устный	B1
+orchestra	оркестр	B1
+ordinary	обычный	B1
+organ	орган	B1
+organisation	организация	B1
+origin	происхождение	B1
+otherwise	иначе	B1
+outcome	результат	B1
+output	выпуск	B1
+overall	общий	B1
+owe	быть должным	B1
+owner	владелец	B1
+pace	темп	B1
+pack	упаковывать	B1
+painful	болезненный	B1
+panel	панель	B1
+panic	паника	B1
+parliament	парламент	B1
+participate	участвовать	B1
+passenger	пассажир	B1
+passion	страсть	B1
+pastry	выпечка	B1
+path	тропа	B1
+pause	пауза	B1
+payment	платёж	B1
+peak	вершина	B1
+peasant	крестьянин	B1
+pension	пенсия	B1
+percentage	процент	B1
+performance	выступление	B1
+period	период	B1
+permission	разрешение	B1
+permit	разрешать	B1
+personality	личность	B1
+persuade	убеждать	B1
+phenomenon	явление	B1
+philosophy	философия	B1
+pioneer	первопроходец	B1
+plain	простой	B1
+planet	планета	B1
+plastic	пластик	B1
+platform	платформа	B1
+poet	поэт	B1
+poetry	поэзия	B1
+polite	вежливый	B1
+policy	политика	B1
+politician	политик	B1
+politics	политика	B1
+pollution	загрязнение	B1
+popular	популярный	B1
+portion	порция	B1
+portrait	портрет	B1
+positive	положительный	B1
+possess	обладать	B1
+possibility	возможность	B1
+poverty	бедность	B1
+powerful	мощный	B1
+practical	практичный	B1
+precise	точный	B1
+predict	предсказывать	B1
+preparation	подготовка	B1
+presence	присутствие	B1
+preserve	сохранять	B1
+president	президент	B1
+pressure	давление	B1
+pretend	притворяться	B1
+previous	предыдущий	B1
+pride	гордость	B1
+primary	первичный	B1
+prime	главный	B1
+principle	принцип	B1
+print	печатать	B1
+prison	тюрьма	B1
+prisoner	заключённый	B1
+private	частный	B1
+privilege	привилегия	B1
+probable	вероятный	B1
+procedure	процедура	B1
+process	процесс	B1
+produce	производить	B1
+production	производство	B1
+profession	профессия	B1
+professor	профессор	B1
+profit	прибыль	B1
+progress	прогресс	B1
+project	проект	B1
+proof	доказательство	B1
+proper	надлежащий	B1
+proportion	пропорция	B1
+proposal	предложение	B1
+prospect	перспектива	B1
+protect	защищать	B1
+proud	гордый	B1
+prove	доказывать	B1
+province	провинция	B1
+psychology	психология	B1
+publish	публиковать	B1
+punish	наказывать	B1
+purchase	покупка	B1
+pure	чистый	B1
+pursue	преследовать	B1
+puzzle	головоломка	B1
+qualify	получать квалификацию	B1
+quality	качество	B1
+quarrel	ссора	B1
+quarter	четверть	B1
+quest	поиски	B1
+questionnaire	анкета	B1
+race	гонка	B1
+racial	расовый	B1
+radiation	излучение	B1
+rage	ярость	B1
+range	диапазон	B1
+rank	ранг	B1
+rare	редкий	B1
+rate	ставка	B1
+ratio	соотношение	B1
+rational	рациональный	B1
+react	реагировать	B1
+realise	осознавать	B1
+reality	реальность	B1
+rebel	бунтарь	B1
+recall	вспоминать	B1
+reception	приём	B1
+recipe	рецепт	B1
+recommend	рекомендовать	B1
+record	запись	B1
+recruit	нанимать	B1
+reduce	сокращать	B1
+reflect	отражать	B1
+reform	реформа	B1
+refugee	беженец	B1
+refuse	отказываться	B1
+region	регион	B1
+register	регистрироваться	B1
+regular	регулярный	B1
+regulation	правило	B1
+relate	относиться	B1
+relation	отношение	B1
+relative	родственник	B1
+release	освобождать	B1
+reliable	надёжный	B1
+relief	облегчение	B1
+religion	религия	B1
+religious	религиозный	B1
+rely	полагаться	B1
+remarkable	замечательный	B1
+remedy	средство	B1
+remote	отдалённый	B1
+remove	удалять	B1
+repair	ремонтировать	B1
+repeat	повторять	B1
+reply	отвечать	B1
+report	отчёт	B1
+representative	представитель	B1
+reputation	репутация	B1
+requirement	требование	B1
+research	исследование	B1
+resemble	напоминать	B1
+resident	житель	B1
+resist	сопротивляться	B1
+resort	курорт	B1
+resource	ресурс	B1
+respond	отвечать	B1
+response	ответ	B1
+restore	восстанавливать	B1
+restrict	ограничивать	B1
+retire	уходить на пенсию	B1
+reveal	раскрывать	B1
+reverse	обратный	B1
+review	обзор	B1
+reward	награда	B1
+rhythm	ритм	B1
+ridiculous	нелепый	B1
+rights	права	B1
+ritual	ритуал	B1
+rival	соперник	B1
+romantic	романтичный	B1
+root	корень	B1
+route	маршрут	B1
+routine	рутина	B1
+rubbish	мусор	B1
+ruin	разрушать	B1
+rural	сельский	B1
+rush	спешить	B1
+safety	безопасность	B1
+sake	ради	B1
+sample	образец	B1
+sanction	санкция	B1
+satisfy	удовлетворять	B1
+scale	масштаб	B1
+scarce	скудный	B1
+scare	пугать	B1
+scenery	пейзаж	B1
+schedule	расписание	B1
+scholar	учёный	B1
+scholarship	стипендия	B1
+scientific	научный	B1
+scientist	учёный	B1
+score	счёт	B1
+scratch	царапать	B1
+script	сценарий	B1
+search	поиск	B1
+secondary	вторичный	B1
+secret	секрет	B1
+section	раздел	B1
+sector	сектор	B1
+security	безопасность	B1
+seek	искать	B1
+selection	выбор	B1
+senior	старший	B1
+sensible	разумный	B1
+sensitive	чувствительный	B1
+separate	отдельный	B1
+sequence	последовательность	B1
+serious	серьёзный	B1
+servant	слуга	B1
+settle	поселяться	B1
+severe	суровый	B1
+shadow	тень	B1
+shallow	мелкий	B1
+share	делиться	B1
+shelter	укрытие	B1
+shift	смена	B1
+shock	шок	B1
+shoot	стрелять	B1
+shot	выстрел	B1
+sign	знак	B1
+signal	сигнал	B1
+silence	тишина	B1
+similar	похожий	B1
+sincere	искренний	B1
+situation	ситуация	B1
+skilled	умелый	B1
+slight	лёгкий	B1
+slip	поскользнуться	B1
+smart	умный	B1
+smooth	гладкий	B1
+society	общество	B1
+software	программное обеспечение	B1
+solid	твёрдый	B1
+solve	решать	B1
+somehow	как-то	B1
+sorrow	печаль	B1
+sort	вид	B1
+source	источник	B1
+sovereign	суверенный	B1
+spark	искра	B1
+specific	конкретный	B1
+speculate	размышлять	B1
+speech	речь	B1
+spirit	дух	B1
+spiritual	духовный	B1
+spoil	портить	B1
+sponsor	спонсор	B1
+squeeze	сжимать	B1
+stable	стабильный	B1
+stage	этап	B1
+stair	ступенька	B1
+standard	стандарт	B1
+state	состояние	B1
+statistics	статистика	B1
+status	статус	B1
+steal	красть	B1
+steep	крутой	B1
+stem	стебель	B1
+stereotype	стереотип	B1
+stiff	жёсткий	B1
+stimulate	стимулировать	B1
+stock	запас	B1
+strain	напряжение	B1
+strange	странный	B1
+stream	поток	B1
+strength	сила	B1
+stretch	растягивать	B1
+strict	строгий	B1
+string	верёвка	B1
+strip	полоса	B1
+struggle	бороться	B1
+studio	студия	B1
+style	стиль	B1
+submit	подавать	B1
+substance	вещество	B1
+suburb	пригород	B1
+succeed	преуспевать	B1
+successful	успешный	B1
+sudden	внезапный	B1
+sufficient	достаточный	B1
+suicide	самоубийство	B1
+suitable	подходящий	B1
+summary	резюме	B1
+superior	превосходящий	B1
+support	поддержка	B1
+suppose	полагать	B1
+surface	поверхность	B1
+surgeon	хирург	B1
+surplus	излишек	B1
+surprise	удивление	B1
+survey	опрос	B1
+survive	выживать	B1
+suspicious	подозрительный	B1
+sustain	поддерживать	B1
+sweat	пот	B1
+swear	ругаться	B1
+symbol	символ	B1
+symptom	симптом	B1
+tackle	решать	B1
+talent	талант	B1
+task	задача	B1
+tax	налог	B1
+technique	техника	B1
+technology	технология	B1
+temper	нрав	B1
+temporary	временный	B1
+tendency	тенденция	B1
+tension	напряжение	B1
+territory	территория	B1
+text	текст	B1
+theory	теория	B1
+therapy	терапия	B1
+threat	угроза	B1
+threaten	угрожать	B1
+tight	тугой	B1
+timber	древесина	B1
+tip	совет	B1
+tolerate	терпеть	B1
+tool	инструмент	B1
+total	общий	B1
+tough	жёсткий	B1
+tournament	турнир	B1
+trace	след	B1
+trade	торговля	B1
+tradition	традиция	B1
+traffic	движение	B1
+tragedy	трагедия	B1
+trait	черта	B1
+transform	преобразовывать	B1
+translate	переводить	B1
+transport	транспорт	B1
+trap	ловушка	B1
+treat	обращаться	B1
+treatment	лечение	B1
+tremendous	огромный	B1
+trend	тенденция	B1
+tribe	племя	B1
+trick	трюк	B1
+triumph	триумф	B1
+troop	войска	B1
+trust	доверие	B1
+truth	правда	B1
+tunnel	туннель	B1
+twist	крутить	B1
+ultimate	окончательный	B1
+unable	неспособный	B1
+unemployment	безработица	B1
+unfair	несправедливый	B1
+union	союз	B1
+unite	объединять	B1
+unity	единство	B1
+unknown	неизвестный	B1
+unlike	в отличие от	B1
+upper	верхний	B1
+upset	расстроенный	B1
+urge	побуждать	B1
+urgent	срочный	B1
+utility	коммунальная услуга	B1
+vacancy	вакансия	B1
+valid	действительный	B1
+valuable	ценный	B1
+variable	переменная	B1
+variety	разнообразие	B1
+vast	обширный	B1
+vehicle	транспортное средство	B1
+verb	глагол	B1
+version	версия	B1
+victory	победа	B1
+view	взгляд	B1
+violence	насилие	B1
+violent	жестокий	B1
+virtue	добродетель	B1
+virus	вирус	B1
+vision	зрение	B1
+visual	визуальный	B1
+vocabulary	словарный запас	B1
+voluntary	добровольный	B1
+vote	голосовать	B1
+vulnerable	уязвимый	B1
+wander	бродить	B1
+warn	предупреждать	B1
+waste	отходы	B1
+wealth	богатство	B1
+weigh	взвешивать	B1
+weird	странный	B1
+whatever	что бы ни	B1
+whereas	тогда как	B1
+whisper	шептать	B1
+whole	целый	B1
+absolutely	абсолютно	B2
+absorb	поглощать	B2
+abuse	злоупотребление	B2
+accept	принимать	B2
+accomplish	совершать, достигать	B2
+accuse	обвинять	B2
+adapt	приспосабливаться	B2
+adjust	подстраивать	B2
+adopt	принимать (закон, ребёнка)	B2
+advantage	преимущество	B2
+affect	влиять	B2
+agenda	повестка дня	B2
+alarm	тревога	B2
+alternative	альтернатива	B2
+annoy	раздражать	B2
+apparently	по-видимому	B2
+appeal	привлекать, обращение	B2
+appreciate	ценить	B2
+approve	одобрять	B2
+argue	спорить	B2
+arrest	арестовывать	B2
+aspect	аспект	B2
+assist	помогать	B2
+atmosphere	атмосфера	B2
+attempt	попытка	B2
+audience	аудитория	B2
+awful	ужасный	B2
+balance	баланс	B2
+barely	едва	B2
+barrier	барьер	B2
+behaviour	поведение	B2
+benefit	выгода	B2
+blame	винить	B2
+blind	слепой	B2
+bother	беспокоить	B2
+broad	широкий	B2
+budget	бюджет	B2
+burn	гореть	B2
+capital	столица, капитал	B2
+case	случай	B2
+cause	причина	B2
+cell	клетка	B2
+championship	чемпионат	B2
+charge	плата, обвинение	B2
+cheat	обманывать	B2
+circumstance	обстоятельство	B2
+claim	утверждать	B2
+clear	ясный	B2
+client	клиент	B2
+colleague	коллега	B2
+combine	объединять	B2
+comment	комментарий	B2
+company	компания	B2
+concern	беспокойство	B2
+condition	условие	B2
+confirm	подтверждать	B2
+context	контекст	B2
+contrast	контраст	B2
+conversation	разговор	B2
+correct	правильный	B2
+costume	костюм	B2
+courage	смелость	B2
+course	курс	B2
+crash	авария	B2
+creature	существо	B2
+crime	преступление	B2
+critic	критик	B2
+crucial	решающий	B2
+curious	любопытный	B2
+damage	ущерб	B2
+dealer	торговец	B2
+debt	долг	B2
+decline	упадок	B2
+deeply	глубоко	B2
+define	определять	B2
+definitely	определённо	B2
+demand	требование, спрос	B2
+deny	отрицать	B2
+depressed	подавленный	B2
+desperate	отчаянный	B2
+detect	обнаруживать	B2
+direction	направление	B2
+disabled	с ограниченными возможностями	B2
+disagree	не соглашаться	B2
+disaster	катастрофа	B2
+dislike	не любить	B2
+distant	далёкий	B2
+document	документ	B2
+donate	жертвовать	B2
+downtown	центр города	B2
+drawback	недостаток	B2
+eager	жаждущий	B2
+edge	край	B2
+effect	эффект	B2
+elect	выбирать	B2
+element	элемент	B2
+embarrassed	смущённый	B2
+emerge	появляться	B2
+encounter	столкновение	B2
+engage	вовлекать	B2
+enormous	огромный	B2
+entertain	развлекать	B2
+entire	весь	B2
+error	ошибка	B2
+establish	основывать	B2
+ethnic	этнический	B2
+exact	точный	B2
+excess	избыток	B2
+exhaust	истощать	B2
+exhibit	выставка	B2
+expert	эксперт	B2
+fair	справедливый	B2
+fame	слава	B2
+favour	одолжение	B2
+feed	кормить	B2
+fence	забор	B2
+figure	цифра, фигура	B2
+finding	находка, вывод	B2
+flavour	вкус	B2
+flexible	гибкий	B2
+flood	наводнение	B2
+focus	сосредоточиться	B2
+force	сила	B2
+foreigner	иностранец	B2
+fortune	удача, состояние	B2
+frame	рамка	B2
+freeze	замерзать	B2
+friendship	дружба	B2
+frustrated	разочарованный	B2
+function	функция	B2
+gap	пробел	B2
+garbage	мусор	B2
+generation	поколение	B2
+global	глобальный	B2
+greet	приветствовать	B2
+guard	охранник	B2
+handle	справляться	B2
+hate	ненавидеть	B2
+hidden	скрытый	B2
+highlight	выделять	B2
+historic	исторический	B2
+horror	ужас	B2
+household	домашнее хозяйство	B2
+humble	скромный	B2
+humour	юмор	B2
+identify	определять	B2
+illegal	незаконный	B2
+image	изображение	B2
+immediately	немедленно	B2
+impact	влияние	B2
+impatient	нетерпеливый	B2
+import	импорт	B2
+income	доход	B2
+industry	промышленность	B2
+inevitable	неизбежный	B2
+influence	влияние	B2
+innocent	невиновный	B2
+instance	пример	B2
+instruction	инструкция	B2
+intelligent	умный	B2
+interest	интерес	B2
+interrupt	прерывать	B2
+introduce	представлять	B2
+item	предмет	B2
+joke	шутка	B2
+kindness	доброта	B2
+labour	труд	B2
+leader	лидер	B2
+league	лига	B2
+legal	законный	B2
+level	уровень	B2
+liberty	свобода	B2
+license	лицензия	B2
+likely	вероятный	B2
+liquid	жидкость	B2
+locate	находить	B2
+logical	логичный	B2
+loose	свободный	B2
+luxury	роскошь	B2
+machine	машина	B2
+major	главный	B2
+margin	поле, запас	B2
+marriage	брак	B2
+master	мастер	B2
+material	материал	B2
+mature	зрелый	B2
+measure	измерять	B2
+medical	медицинский	B2
+melt	таять	B2
+mental	умственный	B2
+merchant	торговец	B2
+mere	простой, всего лишь	B2
+minor	незначительный	B2
+mission	миссия	B2
+abandon	покидать, бросать	B2
+accessible	доступный	B2
+accumulate	накапливать	B2
+acknowledge	признавать	B2
+addiction	зависимость	B2
+adolescent	подросток	B2
+advocate	отстаивать, защитник	B2
+alarming	тревожный	B2
+alert	бдительный	B2
+allocate	распределять, выделять	B2
+alliance	союз	B2
+alter	изменять	B2
+ambiguous	двусмысленный	B2
+amateur	любитель	B2
+analyse	анализировать	B2
+ancestor	предок	B2
+anticipate	предвидеть, ожидать	B2
+anxiety	тревога	B2
+applicant	кандидат, заявитель	B2
+appoint	назначать	B2
+arise	возникать	B2
+arrogant	высокомерный	B2
+assemble	собирать	B2
+assert	утверждать	B2
+asset	ценный ресурс, актив	B2
+assure	заверять	B2
+attain	достигать	B2
+attribute	приписывать, свойство	B2
+authentic	подлинный	B2
+awareness	осведомлённость	B2
+awkward	неловкий	B2
+backup	резервная копия	B2
+bias	предвзятость	B2
+blend	смешивать	B2
+boost	повышать, стимулировать	B2
+border	граница	B2
+brilliant	блестящий	B2
+bully	задирать, хулиган	B2
+bureaucracy	бюрократия	B2
+campaign	кампания	B2
+candidate	кандидат	B2
+catastrophe	катастрофа	B2
+cautious	осторожный	B2
+celebrity	знаменитость	B2
+characteristic	характерная черта	B2
+cite	цитировать	B2
+clarify	прояснять	B2
+clash	столкновение	B2
+coincidence	совпадение	B2
+collaborate	сотрудничать	B2
+collective	коллективный	B2
+combat	бороться	B2
+commission	комиссия, поручение	B2
+compensate	компенсировать	B2
+compile	составлять	B2
+complement	дополнять	B2
+component	компонент	B2
+compose	сочинять, составлять	B2
+comprehensive	всесторонний	B2
+compromise	компромисс	B2
+conceal	скрывать	B2
+conceive	задумывать	B2
+confess	признаваться	B2
+confidential	конфиденциальный	B2
+confine	ограничивать	B2
+conform	соответствовать	B2
+confront	противостоять	B2
+conscious	сознательный	B2
+consensus	консенсус	B2
+consent	согласие	B2
+conserve	сохранять	B2
+considerable	значительный	B2
+conspiracy	заговор	B2
+constitute	составлять	B2
+constraint	ограничение	B2
+construct	строить	B2
+consult	консультироваться	B2
+contemporary	современный	B2
+contempt	презрение	B2
+contend	утверждать, бороться	B2
+contradict	противоречить	B2
+contrary	противоположный	B2
+controversy	спор, полемика	B2
+convenience	удобство	B2
+convention	условность, конвенция	B2
+cope	справляться	B2
+core	ядро, суть	B2
+correspond	соответствовать	B2
+corrupt	продажный	B2
+costly	дорогостоящий	B2
+craft	ремесло	B2
+criterion	критерий	B2
+cruel	жестокий	B2
+cultivate	выращивать, развивать	B2
+curriculum	учебная программа	B2
+deadline	крайний срок	B2
+deceive	обманывать	B2
+dedicate	посвящать	B2
+defect	дефект	B2
+deliberate	преднамеренный	B2
+delicate	деликатный, хрупкий	B2
+denounce	осуждать	B2
+deposit	вклад, депозит	B2
+derive	получать, происходить	B2
+deserve	заслуживать	B2
+despair	отчаяние	B2
+destiny	судьба	B2
+destructive	разрушительный	B2
+deteriorate	ухудшаться	B2
+devastate	опустошать	B2
+devote	посвящать	B2
+dilemma	дилемма	B2
+diminish	уменьшать	B2
+diplomatic	дипломатичный	B2
+disadvantage	недостаток	B2
+disclose	раскрывать	B2
+discourage	отговаривать	B2
+discrimination	дискриминация	B2
+dismiss	увольнять, отвергать	B2
+disorder	беспорядок, расстройство	B2
+dispute	спор	B2
+distort	искажать	B2
+distribute	распределять	B2
+diverse	разнообразный	B2
+drastic	радикальный	B2
+dynamic	динамичный	B2
+effective	эффективный	B2
+elaborate	тщательно разработанный	B2
+elegant	элегантный	B2
+embrace	обнимать, принимать	B2
+emotional	эмоциональный	B2
+enclose	прилагать, огораживать	B2
+endure	выносить, терпеть	B2
+enforce	обеспечивать соблюдение	B2
+enhance	улучшать	B2
+enquiry	запрос	B2
+enrol	записываться	B2
+entitle	давать право	B2
+entity	сущность	B2
+entrepreneur	предприниматель	B2
+envy	зависть	B2
+epidemic	эпидемия	B2
+equip	оснащать	B2
+equivalent	эквивалент	B2
+erode	разрушать, размывать	B2
+essence	суть	B2
+ethical	этичный	B2
+evolve	развиваться, эволюционировать	B2
+exaggerate	преувеличивать	B2
+exceed	превышать	B2
+execute	выполнять, казнить	B2
+exile	изгнание	B2
+exotic	экзотический	B2
+expedition	экспедиция	B2
+expenditure	расходы	B2
+experiment	эксперимент	B2
+expertise	компетентность, экспертиза	B2
+explicit	явный, чёткий	B2
+exploit	эксплуатировать	B2
+explore	исследовать	B2
+export	экспорт	B2
+extensive	обширный	B2
+external	внешний	B2
+extract	извлекать	B2
+fabric	ткань	B2
+facilitate	облегчать, содействовать	B2
+faculty	способность, факультет	B2
+fade	блёкнуть	B2
+fairly	довольно, справедливо	B2
+fascinate	очаровывать	B2
+fatal	смертельный, роковой	B2
+feasible	осуществимый	B2
+fortunate	удачливый	B2
+foster	поощрять, воспитывать	B2
+found	основывать	B2
+fragile	хрупкий	B2
+fundraising	сбор средств	B2
+furious	разъярённый	B2
+gender	пол	B2
+glimpse	мимолётный взгляд	B2
+globe	земной шар	B2
+glory	слава	B2
+grant	грант, предоставлять	B2
+gratitude	признательность	B2
+grip	хватка	B2
+guilt	вина	B2
+harassment	домогательство	B2
+hardship	трудности	B2
+harsh	суровый	B2
+hazard	опасность	B2
+hierarchy	иерархия	B2
+homeless	бездомный	B2
+hostile	враждебный	B2
+identical	идентичный	B2
+ideology	идеология	B2
+ignorance	невежество	B2
+illusion	иллюзия	B2
+imaginary	воображаемый	B2
+immune	невосприимчивый	B2
+implement	внедрять	B2
+incentive	стимул	B2
+incorporate	включать	B2
+incredible	невероятный	B2
+indifferent	равнодушный	B2
+indulge	потакать	B2
+infinite	бесконечный	B2
+inflation	инфляция	B2
+infrastructure	инфраструктура	B2
+inherit	наследовать	B2
+inhibit	сдерживать	B2
+injustice	несправедливость	B2
+innovation	нововведение	B2
+input	вклад, ввод	B2
+inquiry	расследование	B2
+insight	проницательность	B2
+inspect	осматривать, проверять	B2
+instinct	инстинкт	B2
+insult	оскорблять	B2
+integrate	интегрировать	B2
+integrity	честность, целостность	B2
+intellectual	интеллектуальный	B2
+intense	интенсивный	B2
+interact	взаимодействовать	B2
+interfere	вмешиваться	B2
+intermediate	промежуточный	B2
+intervene	вмешиваться	B2
+intimate	близкий, интимный	B2
+intricate	запутанный, сложный	B2
+irony	ирония	B2
+irritate	раздражать	B2
+junction	перекрёсток	B2
+justify	оправдывать	B2
+kindergarten	детский сад	B2
+laboratory	лаборатория	B2
+lately	в последнее время	B2
+lawsuit	судебный иск	B2
+legacy	наследие	B2
+legislation	законодательство	B2
+legitimate	законный	B2
+lengthy	длительный	B2
+liable	ответственный	B2
+liberal	либеральный	B2
+likelihood	вероятность	B2
+likewise	аналогично	B2
+limitation	ограничение	B2
+linger	задерживаться	B2
+literacy	грамотность	B2
+literally	буквально	B2
+lively	оживлённый	B2
+lobby	лоббировать	B2
+lucrative	прибыльный	B2
+magnitude	масштаб	B2
+manipulate	манипулировать	B2
+manual	ручной	B2
+marginal	незначительный	B2
+mechanism	механизм	B2
+mediate	посредничать	B2
+medieval	средневековый	B2
+merge	сливаться	B2
+merit	достоинство	B2
+migrate	мигрировать	B2
+minimal	минимальный	B2
+miserable	несчастный	B2
+misleading	вводящий в заблуждение	B2
+mislead	вводить в заблуждение	B2
+moderate	умеренный	B2
+modest	скромный	B2
+modify	изменять	B2
+monitor	следить, монитор	B2
+monopoly	монополия	B2
+multiple	многочисленный	B2
+mutual	взаимный	B2
+narrative	повествование	B2
+narrow	узкий	B2
+negative	отрицательный	B2
+neighbourhood	район	B2
+nerve	нерв	B2
+neutral	нейтральный	B2
+nonsense	чепуха	B2
+norm	норма	B2
+notable	заметный	B2
+notion	представление	B2
+obedient	послушный	B2
+oblige	обязывать	B2
+observe	наблюдать	B2
+obsess	преследовать мыслью	B2
+occupy	занимать	B2
+offend	обижать	B2
+offensive	оскорбительный	B2
+operate	управлять, действовать	B2
+opportunity	возможность	B2
+oppress	угнетать	B2
+optimistic	оптимистичный	B2
+option	вариант	B2
+orbit	орбита	B2
+orient	ориентировать	B2
+outline	набросок, обрисовывать	B2
+outstanding	выдающийся	B2
+overcrowded	переполненный	B2
+overdue	просроченный	B2
+overlook	упускать из виду	B2
+overseas	зарубежный	B2
+oversee	наблюдать, контролировать	B2
+overtake	обгонять	B2
+overwhelm	ошеломлять	B2
+ownership	право собственности	B2
+parallel	параллельный	B2
+partnership	партнёрство	B2
+patent	патент	B2
+patience	терпение	B2
+patrol	патрулировать	B2
+pattern	образец, узор	B2
+peculiar	странный, своеобразный	B2
+penalty	штраф, наказание	B2
+perceive	воспринимать	B2
+perception	восприятие	B2
+perform	выполнять, выступать	B2
+permanent	постоянный	B2
+persist	упорствовать	B2
+personnel	персонал	B2
+perspective	перспектива	B2
+pessimistic	пессимистичный	B2
+phase	этап	B2
+physical	физический	B2
+plunge	погружаться	B2
+portray	изображать	B2
+postpone	откладывать	B2
+potential	потенциал	B2
+prejudice	предубеждение	B2
+preliminary	предварительный	B2
+premise	предпосылка	B2
+prescribe	прописывать	B2
+prestige	престиж	B2
+presume	предполагать	B2
+prevail	преобладать	B2
+prevent	предотвращать	B2
+principal	главный	B2
+priority	приоритет	B2
+privacy	неприкосновенность частной жизни	B2
+proceed	продолжать	B2
+proclaim	провозглашать	B2
+productive	продуктивный	B2
+proficient	опытный, искусный	B2
+profound	глубокий	B2
+prohibit	запрещать	B2
+prominent	выдающийся	B2
+promote	продвигать	B2
+prompt	быстрый, побуждать	B2
+property	собственность	B2
+prosecute	преследовать по суду	B2
+prosper	процветать	B2
+protest	протест	B2
+provision	обеспечение, положение	B2
+provoke	провоцировать	B2
+publicity	реклама, известность	B2
+punctual	пунктуальный	B2
+qualification	квалификация	B2
+quantity	количество	B2
+query	запрос	B2
+quit	бросать	B2
+quota	квота	B2
+quote	цитировать	B2
+radical	радикальный	B2
+reaction	реакция	B2
+realistic	реалистичный	B2
+reasonable	разумный	B2
+reassure	успокаивать	B2
+recession	спад	B2
+reckon	считать, полагать	B2
+recognise	узнавать, признавать	B2
+reconsider	пересмотреть	B2
+recover	восстанавливаться	B2
+redundant	лишний	B2
+refer	ссылаться	B2
+refine	совершенствовать	B2
+refuge	убежище	B2
+refund	возврат денег	B2
+regard	считать, отношение	B2
+regime	режим	B2
+regret	сожалеть	B2
+regulate	регулировать	B2
+reinforce	укреплять	B2
+reject	отвергать	B2
+relevant	уместный	B2
+reluctant	неохотный	B2
+remark	замечание	B2
+remind	напоминать	B2
+removal	удаление	B2
+render	делать, предоставлять	B2
+renew	возобновлять	B2
+replace	заменять	B2
+represent	представлять	B2
+request	просьба	B2
+rescue	спасать	B2
+resent	возмущаться	B2
+reserve	резерв, бронировать	B2
+reside	проживать	B2
+resign	уходить в отставку	B2
+resolve	решать, разрешать	B2
+responsible	ответственный	B2
+restrain	сдерживать	B2
+result	результат	B2
+resume	возобновлять	B2
+retain	сохранять	B2
+retreat	отступать	B2
+revenue	доход	B2
+revise	пересматривать	B2
+revolution	революция	B2
+role	роль	B2
+sacrifice	жертва, жертвовать	B2
+safeguard	защита, оберегать	B2
+salary	зарплата	B2
+scandal	скандал	B2
+scenario	сценарий	B2
+scheme	схема, план	B2
+scope	охват, сфера	B2
+scrutiny	тщательное изучение	B2
+seal	печать, запечатывать	B2
+secure	безопасный, обеспечивать	B2
+segment	сегмент	B2
+seize	схватить, захватить	B2
+select	выбирать	B2
+series	серия	B2
+shortage	нехватка	B2
+shrink	сокращаться	B2
+sibling	брат или сестра	B2
+significant	значительный	B2
+simulate	имитировать	B2
+site	место, участок	B2
+skeptical	скептический	B2
+slender	стройный	B2
+sociable	общительный	B2
+solitary	одинокий	B2
+solution	решение	B2
+sophisticated	изощрённый, сложный	B2
+span	промежуток	B2
+spare	запасной, щадить	B2
+spatial	пространственный	B2
+species	вид	B2
+spectacular	захватывающий	B2
+sphere	сфера	B2
+split	раскол, делить	B2
+spontaneous	спонтанный	B2
+spot	пятно, замечать	B2
+spread	распространять	B2
+staff	персонал	B2
+stagger	шататься, потрясать	B2
+stake	ставка, доля	B2
+stale	несвежий, затхлый	B2
+statement	заявление	B2
+steady	устойчивый	B2
+strategy	стратегия	B2
+stress	стресс, подчёркивать	B2
+strike	забастовка, ударять	B2
+striking	поразительный	B2
+structure	структура	B2
+stubborn	упрямый	B2
+subsequent	последующий	B2
+subsidy	субсидия	B2
+substantial	существенный	B2
+substitute	заменитель, заменять	B2
+subtle	тонкий, едва уловимый	B2
+successor	преемник	B2
+sum	сумма	B2
+summarise	резюмировать	B2
+supervise	надзирать	B2
+supplement	дополнение	B2
+supply	поставка, снабжать	B2
+suppress	подавлять	B2
+supreme	верховный	B2
+surge	всплеск	B2
+surrender	сдаваться	B2
+surround	окружать	B2
+suspect	подозревать	B2
+suspend	приостанавливать	B2
+suspicion	подозрение	B2
+sustainable	устойчивый, экологичный	B2
+swift	быстрый	B2
+sympathy	сочувствие	B2
+syndrome	синдром	B2
+tactic	тактика	B2
+tag	бирка, метка	B2
+tailor	портной, подгонять	B2
+tangible	осязаемый	B2
+target	цель	B2
+tariff	тариф, пошлина	B2
+temple	храм	B2
+tend	иметь склонность	B2
+tentative	предварительный, неуверенный	B2
+terminate	прекращать	B2
+terrain	местность	B2
+terrify	ужасать	B2
+testimony	показания	B2
+texture	текстура	B2
+theme	тема	B2
+thorough	тщательный	B2
+thread	нить	B2
+thrive	процветать	B2
+toll	плата за проезд	B2
+torture	пытка	B2
+toxic	токсичный	B2
+transaction	сделка, транзакция	B2
+transfer	переводить, перенос	B2
+transition	переход	B2
+transmit	передавать	B2
+transparent	прозрачный	B2
+trauma	травма	B2
+treaty	договор	B2
+trial	суд, испытание	B2
+tribute	дань уважения	B2
+trigger	вызывать, спусковой крючок	B2
+trivial	тривиальный	B2
+tropical	тропический	B2
+trustworthy	заслуживающий доверия	B2
+tuition	обучение, плата за учёбу	B2
+turnover	оборот	B2
+tutor	репетитор	B2
+typical	типичный	B2
+unanimous	единодушный	B2
+uncover	раскрывать	B2
+undergo	претерпевать	B2
+underline	подчёркивать	B2
+undermine	подрывать	B2
+undertake	предпринимать	B2
+unify	объединять	B2
+unique	уникальный	B2
+universal	универсальный	B2
+universe	вселенная	B2
+unlikely	маловероятный	B2
+unprecedented	беспрецедентный	B2
+unrest	беспорядки	B2
+upcoming	предстоящий	B2
+upgrade	модернизировать	B2
+uphold	поддерживать, отстаивать	B2
+utilise	использовать	B2
+vacant	свободный, незанятый	B2
+vague	расплывчатый	B2
+variation	вариация	B2
+venture	рискованное предприятие	B2
+verbal	словесный	B2
+verdict	вердикт	B2
+verify	проверять	B2
+veteran	ветеран	B2
+vicious	злобный, порочный	B2
+victim	жертва	B2
+viewpoint	точка зрения	B2
+vigorous	энергичный	B2
+violate	нарушать	B2
+virtual	виртуальный	B2
+visible	видимый	B2
+vital	жизненно важный	B2
+vivid	яркий	B2
+vocation	призвание	B2
+volume	объём, том	B2
+volunteer	волонтёр	B2
+wage	заработная плата	B2
+warrant	оправдывать, ордер	B2
+welfare	благосостояние	B2
+widespread	широко распространённый	B2
+wilderness	дикая местность	B2
+willing	готовый	B2
+withdraw	снимать, отзывать	B2
+withstand	выдерживать	B2
+witness	свидетель	B2
+workforce	рабочая сила	B2
+workload	рабочая нагрузка	B2
+worship	поклоняться	B2
+worthwhile	стоящий	B2
+worthy	достойный	B2
+wreck	крушение	B2
+yearn	тосковать	B2
+yield	приносить, уступать	B2
+youth	молодость	B2
+zeal	рвение	B2
+zone	зона	B2
+accelerate	ускорять	B2
+adhere	придерживаться, прилипать	B2
+analogy	аналогия	B2
+ascend	подниматься	B2
+assumption	предположение	B2
+audit	аудит, проверка	B2
+autonomy	автономия	B2
+backlog	задолженность, отставание	B2
+brink	грань, край	B2
+bulk	основная масса, объём	B2
+calibrate	калибровать	B2
+censor	цензурировать	B2
+circulate	циркулировать	B2
+cluster	группа, скопление	B2
+coincide	совпадать	B2
+commence	начинать	B2
+comprise	включать в себя	B2
+conspicuous	заметный	B2
+contemplate	размышлять	B2
+convene	созывать	B2
+convey	передавать	B2
+correlate	соотноситься	B2
+credibility	достоверность	B2
+curtail	сокращать	B2
+dash	бросаться, рывок	B2
+deem	считать, полагать	B2
+defy	бросать вызов	B2
+delegate	делегат, делегировать	B2
+demolish	сносить, разрушать	B2
+deprive	лишать	B2
+designate	обозначать, назначать	B2
+detach	отделять	B2
+discard	выбрасывать, отбрасывать	B2
+discourse	рассуждение, дискурс	B2
+dismantle	демонтировать	B2
+displace	вытеснять	B2
+distress	горе, страдание	B2
+duration	продолжительность	B2
+dwell	обитать, останавливаться	B2
+embark	приступать, садиться	B2
+encompass	охватывать	B2
+endorse	одобрять, поддерживать	B2
+enquire	справляться, расспрашивать	B2
+ensue	следовать, происходить	B2
+equate	приравнивать	B2
+evoke	вызывать, пробуждать	B2
+famine	голод	B2
+forge	подделывать, ковать	B2
+formulate	формулировать	B2
+framework	структура, основа	B2
+frustrate	разочаровывать	B2
+gauge	измерять, оценивать	B2
+grind	молоть, шлифовать	B2
+halt	остановка, останавливать	B2
+immense	огромный	B2
+impulse	импульс, порыв	B2
+incline	склоняться	B2
+influx	приток	B2
+inherent	присущий	B2
+intrinsic	внутренне присущий	B2
+irrelevant	неуместный	B2
+jeopardise	подвергать опасности	B2
+levy	налог, сбор	B2
+lure	заманивать, приманка	B2
+momentum	импульс, инерция	B2
+obsolete	устаревший	B2
+offset	компенсировать	B2
+ongoing	продолжающийся	B2
+outweigh	перевешивать	B2
+overcome	преодолевать	B2
+paradox	парадокс	B2
+parameter	параметр	B2
+partial	частичный	B2
+plea	мольба, просьба	B2
+pose	создавать, представлять	B2
+predecessor	предшественник	B2
+propel	двигать вперёд	B2
+reconcile	примирять	B2
+strive	стремиться	B2
+abrupt	резкий, внезапный	B2
+accomplice	сообщник	B2
+acquaint	знакомить	B2
+admonish	упрекать, предостерегать	B2
+affiliate	филиал, присоединять	B2
+affluent	состоятельный	B2
+aftermath	последствия	B2
+ally	союзник	B2
+altitude	высота	B2
+animate	оживлять	B2
+antique	антиквариат	B2
+apt	склонный, подходящий	B2
+arena	арена	B2
+aspire	стремиться	B2
+assault	нападение	B2
+astonish	изумлять	B2
+atrocity	зверство	B2
+attest	свидетельствовать	B2
+audacity	дерзость	B2
+avert	предотвращать	B2
+backdrop	фон, задний план	B2
+bait	приманка	B2
+beneficiary	получатель выгоды	B2
+blur	размывать	B2
+bounty	щедрость, награда	B2
+brisk	бодрый, оживлённый	B2
+broaden	расширять	B2
+cabinet	кабинет министров	B2
+casualty	жертва, потери	B2
+caution	осторожность	B2
+chronic	хронический	B2
+cling	цепляться	B2
+clumsy	неуклюжий	B2
+coax	уговаривать	B2
+concession	уступка	B2
+confer	совещаться, присваивать	B2
+conscientious	добросовестный	B2
+contagious	заразный	B2
+contrive	изобретать, ухитряться	B2
+cramped	тесный	B2
+cripple	калечить, парализовать	B2
+cunning	хитрость, хитрый	B2
+dazzle	ослеплять	B2
+debris	обломки	B2
+decent	порядочный, приличный	B2
+delude	вводить в заблуждение	B2
+deplete	истощать	B2
+deprivation	лишение	B2
+descent	спуск, происхождение	B2
+desolate	заброшенный, безлюдный	B2
+detain	задерживать	B2
+diligent	прилежный	B2
+disarray	беспорядок	B2
+disparity	несоответствие, неравенство	B2
+distinguished	выдающийся	B2
+doctrine	доктрина	B2
+eloquent	красноречивый	B2
+enduring	прочный, длительный	B2
+enlightened	просвещённый	B2
+enrage	приводить в ярость	B2
+espionage	шпионаж	B2
+ethos	дух, этос	B2
+evade	уклоняться	B2
+exquisite	изысканный	B2
+extinct	вымерший	B2
+extravagant	расточительный	B2
+feign	притворяться	B2
+ferocious	свирепый	B2
+flair	чутьё, талант	B2
+fleeting	мимолётный	B2
+flimsy	хлипкий	B2
+fury	ярость	B2
+gallant	галантный	B2
+garrison	гарнизон	B2
+gloomy	мрачный	B2
+graceful	грациозный	B2
+gruesome	жуткий	B2
+haphazard	беспорядочный	B2
+hearty	сердечный, плотный	B2
+heed	внимание, учитывать	B2
+hoax	обман, розыгрыш	B2
+hybrid	гибрид	B2
+hysteria	истерия	B2
+idle	праздный, бездельничающий	B2
+immerse	погружать	B2
+impasse	тупик	B2
+inadequate	недостаточный	B2
+infamous	бесславный	B2
+ingenious	изобретательный	B2
+inquisitive	любознательный	B2
+insolent	наглый	B2
+instil	внушать	B2
+inverse	обратный	B2
+jealousy	ревность	B2
+jubilant	ликующий	B2
+lethal	смертельный	B2
+loyalty	верность	B2
+lunatic	безумец	B2
+majestic	величественный	B2
+malice	злоба	B2
+mandatory	обязательный	B2
+meddle	вмешиваться	B2
+menace	угроза	B2
+mingle	смешиваться	B2
+mock	высмеивать	B2
+monotonous	монотонный	B2
+mourn	скорбеть	B2
+murmur	шёпот, бормотать	B2
+mystify	озадачивать	B2
+nuisance	досада, помеха	B2
+omit	пропускать	B2
+outrage	возмущение	B2
+pamper	баловать	B2
+pardon	прощение, помилование	B2
+parody	пародия	B2
+patron	покровитель	B2
+pledge	обещание, обязательство	B2
+poise	самообладание	B2
+precarious	шаткий	B2
+pristine	первозданный	B2
+prodigy	вундеркинд	B2
+rebuke	упрёк	B2
+rehearse	репетировать	B2
+relish	наслаждаться	B2
+repel	отталкивать	B2
+repulsive	отталкивающий	B2
+revive	возрождать	B2
+ridicule	насмешка	B2
+rivalry	соперничество	B2
+rugged	суровый, неровный	B2
+savage	дикий	B2
+scorn	презрение	B2
+seclude	уединять	B2
+stern	строгий	B2
+taboo	табу	B2
+tame	ручной, приручать	B2
+tamper	вмешиваться, подделывать	B2
+thrifty	бережливый	B2
+tickle	щекотать	B2
+turmoil	смятение	B2
+uproar	шум, смятение	B2
+valiant	доблестный	B2
+vow	клятва	B2
+weary	усталый	B2
+wicked	злой	B2
+acorn	жёлудь	B2
+apron	фартук	B2
+archive	архив	B2
+armour	доспехи, броня	B2
+auction	аукцион	B2
+avalanche	лавина	B2
+banner	знамя, баннер	B2
+abate	утихать, ослабевать	C1
+aberration	отклонение, аномалия	C1
+abide	соблюдать, придерживаться	C1
+abolish	отменять, упразднять	C1
+abridge	сокращать	C1
+absolve	освобождать от вины	C1
+abstain	воздерживаться	C1
+absurd	абсурдный	C1
+abyss	бездна	C1
+accentuate	подчёркивать	C1
+accommodate	вмещать, приспосабливать	C1
+accord	согласие	C1
+accountable	подотчётный	C1
+acquit	оправдывать	C1
+acumen	проницательность	C1
+acute	острый	C1
+adept	искусный	C1
+adjacent	соседний, смежный	C1
+adjourn	откладывать, прерывать заседание	C1
+adversary	противник	C1
+aesthetic	эстетический	C1
+affinity	сродство, влечение	C1
+aggravate	усугублять	C1
+aggregate	совокупность	C1
+agitate	волновать, агитировать	C1
+allegation	утверждение, обвинение	C1
+alleviate	облегчать	C1
+alluring	заманчивый	C1
+aloof	отстранённый	C1
+altercation	перепалка	C1
+amalgamate	объединять, сливать	C1
+ambivalent	двойственный	C1
+amenable	податливый, сговорчивый	C1
+amend	вносить поправки	C1
+ample	обширный, достаточный	C1
+anecdote	анекдот, случай	C1
+anguish	мучение, страдание	C1
+annex	присоединять, аннексировать	C1
+anomaly	аномалия	C1
+anthology	антология	C1
+antiquated	устаревший	C1
+appalling	ужасающий	C1
+apparatus	аппарат, оборудование	C1
+appease	умиротворять	C1
+applaud	аплодировать, одобрять	C1
+appraisal	оценка	C1
+apprehensive	опасающийся, встревоженный	C1
+approximate	приблизительный	C1
+arbitrary	произвольный	C1
+arbitrate	выступать арбитром	C1
+ardent	пылкий	C1
+arguably	возможно, пожалуй	C1
+arid	засушливый	C1
+aristocracy	аристократия	C1
+articulate	чётко выражать	C1
+ascertain	выяснять	C1
+ascribe	приписывать	C1
+assail	нападать	C1
+assertive	напористый, уверенный	C1
+assiduous	усердный	C1
+assuage	смягчать, утолять	C1
+assurance	заверение, уверенность	C1
+astute	проницательный	C1
+atone	искупать вину	C1
+audacious	дерзкий, смелый	C1
+auspicious	благоприятный	C1
+avarice	жадность	C1
+aversion	отвращение	C1
+avid	страстный, жадный	C1
+awe	благоговейный страх	C1
+baffle	озадачивать	C1
+bankrupt	банкрот	C1
+barren	бесплодный	C1
+bask	греться, наслаждаться	C1
+beckon	манить	C1
+bedrock	основа	C1
+belated	запоздалый	C1
+beneficial	полезный	C1
+benign	доброкачественный, добрый	C1
+bequeath	завещать	C1
+beset	осаждать, одолевать	C1
+bestow	даровать	C1
+betray	предавать	C1
+blatant	вопиющий, явный	C1
+blight	бедствие, поражение	C1
+blunder	грубая ошибка	C1
+bolster	поддерживать, укреплять	C1
+bombard	бомбардировать, засыпать	C1
+booster	усилитель, стимулятор	C1
+breach	нарушение, брешь	C1
+brevity	краткость	C1
+bribe	взятка	C1
+brittle	хрупкий	C1
+brutal	жестокий	C1
+buffer	буфер	C1
+bustle	суета	C1
+bypass	обходить	C1
+calamity	бедствие	C1
+callous	чёрствый	C1
+candid	искренний	C1
+candidacy	кандидатура	C1
+capitulate	капитулировать	C1
+captivate	пленять	C1
+carnage	кровавая бойня	C1
+caste	каста	C1
+catastrophic	катастрофический	C1
+cede	уступать	C1
+censure	порицание	C1
+characterise	характеризовать	C1
+charitable	благотворительный	C1
+chronicle	хроника	C1
+circumvent	обходить	C1
+cliché	клише	C1
+clinch	закрепить, заключить	C1
+coalition	коалиция	C1
+coerce	принуждать	C1
+coherent	связный	C1
+cohesion	сплочённость	C1
+collateral	залог, побочный	C1
+collide	сталкиваться	C1
+collude	вступать в сговор	C1
+commend	хвалить	C1
+commodity	товар	C1
+commonplace	обыденный	C1
+compassion	сострадание	C1
+compel	вынуждать	C1
+compelling	убедительный, неотразимый	C1
+competent	компетентный	C1
+complacent	самодовольный	C1
+compliance	соблюдение, соответствие	C1
+complicit	причастный, соучастный	C1
+compulsory	обязательный	C1
+concede	уступать, признавать	C1
+concise	краткий	C1
+concur	соглашаться	C1
+condemn	осуждать	C1
+conducive	способствующий	C1
+confide	доверять тайну	C1
+configuration	конфигурация	C1
+congenial	приятный, подходящий	C1
+connotation	коннотация	C1
+consecutive	последовательный, подряд	C1
+consequently	следовательно	C1
+consolidate	укреплять, объединять	C1
+conspire	составлять заговор	C1
+constrain	сдерживать, ограничивать	C1
+construe	истолковывать	C1
+contentious	спорный	C1
+contingency	непредвиденный случай	C1
+controversial	противоречивый	C1
+conventional	традиционный	C1
+converge	сходиться	C1
+convict	осуждать, осуждённый	C1
+copious	обильный	C1
+cordial	сердечный	C1
+corroborate	подтверждать	C1
+counterpart	аналог, коллега	C1
+covert	скрытый	C1
+crave	жаждать	C1
+credulous	легковерный	C1
+creed	кредо	C1
+crude	грубый, сырой	C1
+cumulative	совокупный	C1
+curb	обуздывать	C1
+cynical	циничный	C1
+daunting	пугающий	C1
+dawn	рассвет, зарождение	C1
+dearth	нехватка	C1
+debilitating	изнурительный	C1
+decay	гниение, упадок	C1
+decisive	решающий	C1
+decree	указ, постановление	C1
+deduce	делать вывод	C1
+default	по умолчанию, неуплата	C1
+deference	почтение	C1
+defiance	неповиновение	C1
+deficit	дефицит	C1
+degenerate	вырождаться	C1
+degrade	унижать, ухудшать	C1
+delineate	очерчивать, описывать	C1
+delinquent	правонарушитель	C1
+deluge	потоп, лавина	C1
+demise	кончина, крах	C1
+depict	изображать	C1
+deplore	сожалеть, порицать	C1
+deploy	развёртывать	C1
+depose	свергать	C1
+deride	высмеивать	C1
+derogatory	уничижительный	C1
+descend	спускаться	C1
+despise	презирать	C1
+despondent	удручённый	C1
+destitute	нуждающийся, нищий	C1
+deter	удерживать, отпугивать	C1
+detest	ненавидеть	C1
+detrimental	вредный	C1
+deviate	отклоняться	C1
+devise	разрабатывать, придумывать	C1
+devolve	передавать, переходить	C1
+devout	набожный	C1
+diagnose	ставить диагноз	C1
+dialect	диалект	C1
+dictate	диктовать	C1
+diffuse	рассеивать	C1
+digress	отклоняться от темы	C1
+dilute	разбавлять	C1
+din	шум, гам	C1
+dire	ужасный, крайний	C1
+disastrous	катастрофический	C1
+discharge	выписывать, увольнять	C1
+discreet	осмотрительный	C1
+discrete	обособленный	C1
+discretion	усмотрение, благоразумие	C1
+disdain	презрение	C1
+disguise	маскировать	C1
+dismal	унылый	C1
+dismay	тревога, смятение	C1
+disparage	унижать, принижать	C1
+dispatch	отправлять	C1
+dispel	рассеивать	C1
+disperse	рассеивать	C1
+disposal	утилизация	C1
+disposition	нрав, склонность	C1
+disrupt	нарушать, срывать	C1
+dissent	несогласие	C1
+dissolve	растворять, распускать	C1
+distil	перегонять, извлекать суть	C1
+divert	отвлекать, перенаправлять	C1
+divine	божественный	C1
+docile	послушный	C1
+dominant	доминирующий	C1
+dormant	спящий, бездействующий	C1
+downfall	падение, крах	C1
+downplay	преуменьшать	C1
+dread	страх	C1
+drought	засуха	C1
+dubious	сомнительный	C1
+dwindle	сокращаться	C1
+earnest	серьёзный, искренний	C1
+eccentric	эксцентричный	C1
+ecstasy	экстаз	C1
+edifice	здание	C1
+efface	стирать	C1
+efficacy	эффективность	C1
+elapse	проходить	C1
+elicit	вызывать, добиваться	C1
+eligible	имеющий право	C1
+elite	элита	C1
+elongate	удлинять	C1
+elusive	неуловимый	C1
+emanate	исходить	C1
+embargo	эмбарго	C1
+embed	встраивать	C1
+embellish	приукрашивать	C1
+embody	воплощать	C1
+emit	испускать	C1
+empathy	сочувствие, эмпатия	C1
+empirical	эмпирический	C1
+enact	принимать закон	C1
+enchant	очаровывать	C1
+encroach	посягать	C1
+endeavour	стараться, усилие	C1
+endow	наделять	C1
+endurance	выносливость	C1
+engender	порождать	C1
+enigma	загадка	C1
+enlighten	просвещать	C1
+enormity	чудовищность	C1
+entail	влечь за собой	C1
+entice	заманивать	C1
+envisage	предвидеть, представлять	C1
+ephemeral	мимолётный	C1
+epitome	воплощение	C1
+equilibrium	равновесие	C1
+eradicate	искоренять	C1
+erratic	неустойчивый	C1
+erroneous	ошибочный	C1
+escalate	обостряться, нарастать	C1
+espouse	поддерживать идею	C1
+eternal	вечный	C1
+euphemism	эвфемизм	C1
+evasive	уклончивый	C1
+exacting	требовательный	C1
+exalt	возвышать, превозносить	C1
+excerpt	отрывок	C1
+exclusive	эксклюзивный, исключительный	C1
+exempt	освобождать от	C1
+exert	прилагать, оказывать	C1
+exhilarating	захватывающий	C1
+exodus	массовый отъезд	C1
+exorbitant	непомерный	C1
+expedient	целесообразный	C1
+expel	исключать, изгонять	C1
+exponent	сторонник, показатель	C1
+extant	сохранившийся	C1
+extol	превозносить	C1
+extort	вымогать	C1
+extraneous	посторонний	C1
+extrovert	экстраверт	C1
+exuberant	жизнерадостный, буйный	C1
+facade	фасад	C1
+fallacy	заблуждение	C1
+falter	запинаться, слабеть	C1
+fanatic	фанатик	C1
+fatigue	усталость	C1
+fatuous	глупый, бессмысленный	C1
+feeble	слабый	C1
+fertile	плодородный	C1
+fervent	пылкий	C1
+fiasco	фиаско	C1
+fidelity	верность	C1
+finite	конечный	C1
+flagrant	вопиющий	C1
+flaw	изъян	C1
+flourish	процветать	C1
+fluctuate	колебаться	C1
+flux	поток, изменчивость	C1
+foment	разжигать	C1
+forbid	запрещать	C1
+foresee	предвидеть	C1
+forfeit	утрачивать, лишаться	C1
+formidable	грозный, внушительный	C1
+forsake	покидать	C1
+fortify	укреплять	C1
+fortuitous	случайный	C1
+fragment	фрагмент	C1
+frenzy	безумие, исступление	C1
+frivolous	легкомысленный	C1
+fruition	осуществление	C1
+futile	тщетный	C1
+galvanise	подстёгивать	C1
+garner	собирать, накапливать	C1
+genial	радушный	C1
+genocide	геноцид	C1
+germane	уместный	C1
+glaring	бросающийся в глаза	C1
+glitch	сбой	C1
+glossy	глянцевый	C1
+grandeur	величие	C1
+grasp	постигать, схватывать	C1
+gratuitous	беспричинный, безвозмездный	C1
+grim	мрачный	C1
+gruelling	изнурительный	C1
+gullible	доверчивый	C1
+hail	приветствовать, град	C1
+hallmark	отличительный признак	C1
+hamper	затруднять	C1
+harmonious	гармоничный	C1
+harness	использовать, обуздывать	C1
+havoc	разрушение, хаос	C1
+hazardous	опасный	C1
+hegemony	гегемония	C1
+heinous	отвратительный, гнусный	C1
+heresy	ересь	C1
+heterogeneous	разнородный	C1
+hinder	препятствовать	C1
+hindsight	запоздалое понимание	C1
+humane	гуманный	C1
+hurdle	препятствие	C1
+hypocrisy	лицемерие	C1
+idealistic	идеалистичный	C1
+idiosyncrasy	причуда, особенность	C1
+ignite	воспламенять	C1
+illuminate	освещать, разъяснять	C1
+imbalance	дисбаланс	C1
+immaculate	безупречный	C1
+impair	ухудшать, ослаблять	C1
+impartial	беспристрастный	C1
+impeccable	безупречный	C1
+impede	препятствовать	C1
+imperative	необходимый, веление	C1
+impetus	импульс, стимул	C1
+implicit	подразумеваемый	C1
+implore	умолять	C1
+impoverish	доводить до нищеты	C1
+impromptu	импровизированный	C1
+impulsive	импульсивный	C1
+inaugurate	открывать, вводить в должность	C1
+incessant	непрерывный	C1
+incidence	распространённость	C1
+incite	подстрекать	C1
+incoherent	бессвязный	C1
+incompatible	несовместимый	C1
+indelible	неизгладимый	C1
+indict	обвинять	C1
+indignant	возмущённый	C1
+induce	вызывать, побуждать	C1
+inertia	инерция	C1
+inexorable	неумолимый	C1
+infer	делать вывод	C1
+infest	кишеть, наводнять	C1
+inflict	наносить, причинять	C1
+infringe	нарушать	C1
+infuriate	приводить в ярость	C1
+ingenuity	изобретательность	C1
+inhabit	населять	C1
+initiate	инициировать	C1
+innate	врождённый	C1
+innovative	новаторский	C1
+inordinate	чрезмерный	C1
+insatiable	ненасытный	C1
+insidious	коварный	C1
+instigate	провоцировать	C1
+insulate	изолировать	C1
+intact	нетронутый	C1
+integral	неотъемлемый	C1
+intensify	усиливать	C1
+intercept	перехватывать	C1
+interject	вставлять реплику	C1
+intimidate	запугивать	C1
+intrigue	интриговать, интрига	C1
+introspective	склонный к самоанализу	C1
+intrude	вторгаться	C1
+inundate	затоплять, заваливать	C1
+invariably	неизменно	C1
+inventory	инвентарь, опись	C1
+invoke	ссылаться, призывать	C1
+irate	разгневанный	C1
+irreparable	непоправимый	C1
+irrevocable	безотзывный, бесповоротный	C1
+jargon	жаргон	C1
+jeopardy	опасность	C1
+jolt	толчок, встряхнуть	C1
+judicious	разумный	C1
+jurisdiction	юрисдикция	C1
+kinship	родство	C1
+labyrinth	лабиринт	C1
+lacklustre	безжизненный, тусклый	C1
+lament	оплакивать	C1
+lapse	промах, упущение	C1
+latent	скрытый	C1
+leaning	склонность	C1
+legislate	издавать законы	C1
+lenient	снисходительный	C1
+lethargic	вялый	C1
+leverage	рычаг влияния	C1
+liability	ответственность, обязательство	C1
+libel	клевета	C1
+limelight	центр внимания	C1
+lofty	возвышенный	C1
+loophole	лазейка	C1
+lucid	ясный	C1
+ludicrous	нелепый	C1
+lurk	скрываться, таиться	C1
+lush	пышный	C1
+malign	клеветать	C1
+mandate	мандат, полномочия	C1
+manifest	проявлять, очевидный	C1
+mar	портить	C1
+maverick	независимый человек	C1
+meagre	скудный	C1
+mediocre	посредственный	C1
+melancholy	меланхолия	C1
+mentor	наставник	C1
+meticulous	дотошный	C1
+mimic	подражать	C1
+minimise	сводить к минимуму	C1
+mirage	мираж	C1
+miscreant	негодяй	C1
+miserly	скупой	C1
+mitigate	смягчать	C1
+mollify	успокаивать	C1
+monetary	денежный	C1
+morale	моральный дух	C1
+mortify	унижать, мучить стыдом	C1
+municipal	муниципальный	C1
+myriad	множество	C1
+naive	наивный	C1
+nascent	зарождающийся	C1
+negate	сводить на нет	C1
+negligence	небрежность	C1
+nonchalant	беспечный	C1
+nostalgia	ностальгия	C1
+novice	новичок	C1
+nuance	нюанс	C1
+nurture	взращивать	C1
+oblique	косвенный	C1
+oblivious	не замечающий	C1
+obscure	малоизвестный, скрывать	C1
+obstruct	преграждать	C1
+obviate	устранять	C1
+ominous	зловещий	C1
+onerous	обременительный	C1
+onset	начало	C1
+opaque	непрозрачный	C1
+opportune	своевременный	C1
+optimal	оптимальный	C1
+oration	речь	C1
+ordeal	тяжёлое испытание	C1
+orthodox	ортодоксальный	C1
+ostensible	мнимый	C1
+ostracise	подвергать остракизму	C1
+outcry	возмущение	C1
+outlandish	диковинный	C1
+outlook	перспектива, взгляд	C1
+outset	начало	C1
+outskirts	окраины	C1
+overbearing	властный	C1
+overlap	совпадение, перекрываться	C1
+overthrow	свергать	C1
+pacify	успокаивать	C1
+palatable	приемлемый, вкусный	C1
+palpable	ощутимый	C1
+paradigm	парадигма	C1
+paramount	первостепенный	C1
+paraphrase	перефразировать	C1
+parity	равенство	C1
+pathetic	жалкий	C1
+paucity	скудость	C1
+peer	ровесник, коллега	C1
+pending	ожидающий решения	C1
+penitent	кающийся	C1
+perennial	постоянный, многолетний	C1
+peripheral	второстепенный, периферийный	C1
+perish	погибать	C1
+pernicious	губительный	C1
+perpetual	вечный, непрерывный	C1
+perplex	озадачивать	C1
+persevere	упорствовать	C1
+pertain	относиться	C1
+pervade	пронизывать	C1
+pervasive	всепроникающий	C1
+petty	мелочный	C1
+pinnacle	вершина	C1
+pious	набожный	C1
+placate	умиротворять	C1
+plagiarism	плагиат	C1
+plausible	правдоподобный	C1
+plethora	изобилие	C1
+plight	тяжёлое положение	C1
+poignant	трогательный	C1
+ponder	обдумывать	C1
+posterity	потомки	C1
+postulate	постулировать	C1
+practicable	осуществимый	C1
+pragmatic	прагматичный	C1
+precede	предшествовать	C1
+precept	наставление, принцип	C1
+precipitate	ускорять, стремительный	C1
+preclude	исключать	C1
+predicament	затруднительное положение	C1
+preempt	упреждать	C1
+preface	предисловие	C1
+preoccupy	занимать мысли	C1
+prerequisite	предпосылка	C1
+prestigious	престижный	C1
+pretext	предлог	C1
+prevalent	распространённый	C1
+probe	зондировать, расследование	C1
+procrastinate	откладывать на потом	C1
+procure	раздобывать	C1
+progeny	потомство	C1
+proliferate	быстро распространяться	C1
+prolific	плодовитый	C1
+prone	склонный	C1
+propensity	склонность	C1
+proponent	сторонник	C1
+proprietor	владелец	C1
+prosperity	процветание	C1
+protocol	протокол	C1
+protrude	выступать	C1
+provisional	временный	C1
+prowess	мастерство	C1
+prudent	благоразумный	C1
+prune	обрезать, сокращать	C1
+pulverise	измельчать	C1
+pungent	едкий	C1
+purge	чистка, очищать	C1
+quaint	причудливый, старомодный	C1
+quandary	затруднительное положение	C1
+quarantine	карантин	C1
+quash	аннулировать, подавлять	C1
+rampant	неистовый, безудержный	C1
+rancour	озлобленность	C1
+rapport	взаимопонимание	C1
+ratify	ратифицировать	C1
+rationale	обоснование	C1
+ravage	опустошать	C1
+reciprocal	взаимный	C1
+recount	пересказывать	C1
+recur	повторяться	C1
+refrain	воздерживаться	C1
+refute	опровергать	C1
+regress	регрессировать	C1
+reign	царствовать	C1
+reimburse	возмещать	C1
+reiterate	повторять	C1
+relentless	неослабный	C1
+relinquish	отказываться, уступать	C1
+remorse	раскаяние	C1
+renounce	отрекаться	C1
+repeal	отменять закон	C1
+repercussion	последствие	C1
+replenish	пополнять	C1
+repress	подавлять	C1
+reproach	упрёк	C1
+repudiate	отвергать	C1
+reputable	уважаемый	C1
+reservoir	резервуар	C1
+resolute	решительный	C1
+resonate	находить отклик	C1
+resurgence	возрождение	C1
+retaliate	отвечать ударом	C1
+reticent	сдержанный	C1
+retract	отказываться от слов	C1
+retrieve	извлекать, возвращать	C1
+retrospect	ретроспектива	C1
+revere	почитать	C1
+revert	возвращаться	C1
+revoke	отзывать, аннулировать	C1
+revolt	восстание	C1
+rigid	жёсткий	C1
+rampage	буйство	C1
+ripple	рябь, круги	C1
+robust	крепкий, надёжный	C1
+rudimentary	зачаточный	C1
+ruthless	безжалостный	C1
+sabotage	саботаж	C1
+sacred	священный	C1
+sagacious	мудрый, проницательный	C1
+salient	значимый, бросающийся в глаза	C1
+salvage	спасать	C1
+sanctuary	убежище, святилище	C1
+sanguine	оптимистичный	C1
+sarcasm	сарказм	C1
+saturate	насыщать	C1
+savvy	смекалка	C1
+scant	скудный	C1
+scarcity	нехватка	C1
+sceptical	скептический	C1
+scrupulous	щепетильный	C1
+scrutinise	тщательно изучать	C1
+secular	светский	C1
+sedate	спокойный, степенный	C1
+sedentary	сидячий	C1
+seethe	кипеть	C1
+segregate	разделять	C1
+seldom	редко	C1
+sentiment	настроение, чувство	C1
+sequel	продолжение	C1
+serene	безмятежный	C1
+servitude	рабство	C1
+setback	неудача	C1
+sever	разрывать, отсекать	C1
+shabby	потрёпанный	C1
+shrewd	проницательный	C1
+shun	избегать	C1
+simultaneous	одновременный	C1
+sinister	зловещий	C1
+skeptic	скептик	C1
+skirmish	стычка	C1
+slander	клевета	C1
+sloppy	небрежный	C1
+slump	спад	C1
+sluggish	вялый	C1
+smug	самодовольный	C1
+snub	пренебрежительно отвергать	C1
+sober	трезвый	C1
+sojourn	временное пребывание	C1
+solace	утешение	C1
+solemn	торжественный	C1
+solicit	просить, ходатайствовать	C1
+solidarity	солидарность	C1
+solvent	платёжеспособный	C1
+sombre	мрачный	C1
+sparse	редкий, скудный	C1
+spearhead	возглавлять	C1
+spectrum	спектр	C1
+sporadic	отрывочный, эпизодический	C1
+spur	подстёгивать, шпора	C1
+spurious	ложный	C1
+squander	расточать	C1
+stagnant	застойный	C1
+stalemate	тупик	C1
+stamina	выносливость	C1
+stance	позиция	C1
+staple	основной продукт	C1
+stark	резкий, суровый	C1
+static	неподвижный	C1
+steadfast	непоколебимый	C1
+stifle	подавлять, душить	C1
+stigma	клеймо, стигма	C1
+stimulus	стимул	C1
+stipulate	оговаривать	C1
+stoic	стоик	C1
+strenuous	напряжённый	C1
+strife	раздор	C1
+stringent	строгий	C1
+stumble	спотыкаться	C1
+stunt	задерживать рост	C1
+subdue	подавлять, укрощать	C1
+subjective	субъективный	C1
+sublime	возвышенный	C1
+submerge	погружать	C1
+subordinate	подчинённый	C1
+substantiate	подтверждать	C1
+subvert	подрывать	C1
+succinct	лаконичный	C1
+succumb	поддаваться	C1
+suffice	быть достаточным	C1
+suffrage	избирательное право	C1
+summon	вызывать, призывать	C1
+sumptuous	роскошный	C1
+superfluous	лишний	C1
+superficial	поверхностный	C1
+superimpose	накладывать	C1
+supersede	заменять, вытеснять	C1
+surmise	предполагать	C1
+surmount	преодолевать	C1
+surpass	превосходить	C1
+surreal	сюрреалистичный	C1
+surveillance	наблюдение	C1
+susceptible	восприимчивый	C1
+swarm	рой, кишеть	C1
+sway	влияние, колебаться	C1
+sweeping	всеобъемлющий	C1
+swindle	мошенничество	C1
+symmetry	симметрия	C1
+synthesis	синтез	C1
+tacit	молчаливый	C1
+tactful	тактичный	C1
+taint	пятнать, порча	C1
+tantamount	равносильный	C1
+tarnish	тускнеть, пятнать	C1
+taunt	насмешка	C1
+tedious	утомительный	C1
+temperate	умеренный	C1
+tenacious	цепкий, упорный	C1
+tenacity	упорство	C1
+tenant	арендатор	C1
+tenet	принцип	C1
+tenure	срок пребывания	C1
+tepid	тёплый, вялый	C1
+terse	лаконичный	C1
+thwart	срывать	C1
+timid	робкий	C1
+torment	мучить	C1
+torrent	поток	C1
+tout	рекламировать, навязчиво предлагать	C1
+trajectory	траектория	C1
+tranquil	спокойный	C1
+transcend	превосходить	C1
+transient	преходящий	C1
+transitional	переходный	C1
+traverse	пересекать	C1
+treacherous	коварный	C1
+trepidation	трепет	C1
+truce	перемирие	C1
+tumult	смятение	C1
+turbulent	бурный	C1
+tyranny	тирания	C1
+ubiquitous	вездесущий	C1
+ultimatum	ультиматум	C1
+unassuming	скромный	C1
+unbiased	непредвзятый	C1
+uncanny	жутковатый, сверхъестественный	C1
+underpin	лежать в основе	C1
+underscore	подчёркивать	C1
+undue	чрезмерный	C1
+unearth	раскапывать, обнаруживать	C1
+unequivocal	недвусмысленный	C1
+unfold	разворачиваться	C1
+unravel	распутывать	C1
+unscrupulous	беспринципный	C1
+unveil	раскрывать, представлять	C1
+upheaval	потрясение	C1
+upsurge	подъём, всплеск	C1
+usurp	узурпировать	C1
+utmost	величайший	C1
+utter	полный, произносить	C1
+vacillate	колебаться	C1
+vain	тщетный, тщеславный	C1
+validate	подтверждать	C1
+valour	доблесть	C1
+vanish	исчезать	C1
+vanquish	побеждать	C1
+vehement	яростный	C1
+venerate	почитать	C1
+vengeance	месть	C1
+verbatim	дословно	C1
+verge	грань	C1
+versatile	многосторонний	C1
+vestige	след, остаток	C1
+veto	вето	C1
+viable	жизнеспособный	C1
+vibrant	яркий, энергичный	C1
+vicarious	косвенный, переживаемый через других	C1
+vicinity	окрестности	C1
+vigilant	бдительный	C1
+vindicate	оправдывать	C1
+vindictive	мстительный	C1
+virulent	злобный, вирулентный	C1
+visionary	провидец	C1
+volatile	нестабильный, летучий	C1
+voracious	ненасытный	C1
+vouch	ручаться	C1
+wane	убывать	C1
+wary	осторожный	C1
+waive	отказываться от права	C1
+wayward	своенравный	C1
+whim	прихоть	C1
+wholesome	здоровый, полезный	C1
+wield	владеть, применять	C1
+wither	увядать	C1
+withhold	удерживать	C1
+witty	остроумный	C1
+woe	горе	C1
+wrath	гнев	C1
+wrench	вывернуть, рывок	C1
+wrestle	бороться	C1
+xenophobia	ксенофобия	C1
+zealous	ревностный	C1
+zenith	зенит	C1
+zest	энтузиазм, задор	C1
+abdicate	отрекаться	C1
+abhor	питать отвращение, ненавидеть	C1
+abrasive	резкий, грубый	C1
+accolade	похвала, награда	C1
+altruism	альтруизм	C1
+ambiguity	двусмысленность	C1
+antagonize	настраивать против себя	C1
+backlash	резкая реакция, отпор	C1
+befall	постигать, случаться	C1
+belittle	умалять, принижать	C1
+bewilder	озадачивать	C1
+conundrum	головоломка, загадка	C1
+culminate	завершаться, достигать пика	C1
+cumbersome	громоздкий	C1
+deceptive	обманчивый	C1
+discern	различать	C1
+endeavor	усилие, стремиться	C1
+equitable	справедливый	C1
+exemplify	служить примером	C1
+exhaustive	исчерпывающий	C1
+expedite	ускорять	C1
+gist	суть	C1
+grievance	жалоба, обида	C1
+grueling	изнурительный	C1
+harbor	таить, укрывать	C1
+hostility	враждебность	C1
+indispensable	незаменимый	C1
+knotty	запутанный	C1
+lethargy	вялость	C1
+oversight	недосмотр	C1
+pessimism	пессимизм	C1
+remnant	остаток	C1
+rigorous	строгий, тщательный	C1
+rectify	исправлять	C1
+scrutinize	тщательно изучать	C1
+staunch	стойкий, преданный	C1
+reprimand	выговор	C1
+abeyance	приостановка	C1
+accrue	накапливаться	C1
+advocacy	пропаганда, защита интересов	C1
+allegiance	верность, преданность	C1
+allude	намекать	C1
+annihilate	уничтожать	C1
+antithesis	антитезис, противоположность	C1
+arbiter	арбитр	C1
+articulation	членораздельность, формулировка	C1
+assimilate	усваивать, ассимилировать	C1
+attrition	истощение, изнашивание	C1
+averse	нерасположенный	C1
+bluntly	прямо, резко	C1
+boisterous	шумный, буйный	C1
+bountiful	щедрый, обильный	C1
+candor	откровенность	C1
+chaotic	хаотичный	C1
+compliant	послушный, соответствующий	C1
+conciliatory	примирительный	C1
+concoct	выдумывать, стряпать	C1
+convoluted	запутанный	C1
+cornerstone	краеугольный камень	C1
+crux	суть, ядро проблемы	C1
+derelict	заброшенный	C1
+dexterity	ловкость	C1
+dogmatic	догматичный	C1
+duress	принуждение	C1
+enclave	анклав	C1
+enmity	вражда	C1
+exemplary	образцовый	C1
+expound	излагать	C1
+fringe	край, периферия	C1
+grudge	обида, злопамятство	C1
+homogeneous	однородный	C1
+humility	смирение	C1
+iconic	знаковый	C1
+incumbent	обязанный, действующий	C1
+infiltrate	проникать	C1
+ingrained	укоренившийся	C1
+intangible	неосязаемый	C1
+kudos	слава, почёт	C1
+laborious	трудоёмкий	C1
+lingering	затянувшийся	C1
+livelihood	средства к существованию	C1
+longevity	долголетие	C1
+lustrous	блестящий	C1
+militant	воинствующий	C1
+misnomer	неверное название	C1
+moratorium	мораторий	C1
+morbid	болезненный	C1
+motif	мотив	C1
+multifaceted	многогранный	C1
+niche	ниша	C1
+nonetheless	тем не менее	C1
+obtrusive	навязчивый	C1
+oust	вытеснять, свергать	C1
+outspoken	откровенный	C1
+overhaul	капитальный ремонт, реформа	C1
+partake	участвовать	C1
+perpetuate	увековечивать	C1
+philanthropy	филантропия	C1
+pivotal	ключевой	C1
+potent	сильный, мощный	C1
+preposterous	нелепый	C1
+presumptuous	самонадеянный	C1
+probity	честность	C1
+prodigious	колоссальный	C1
+propriety	приличие	C1
+provocative	провокационный	C1
+quintessential	типичный, классический	C1
+quip	остроумное замечание	C1
+radiate	излучать	C1
+rancor	злоба	C1
+rash	опрометчивый	C1
+recluse	затворник	C1
+reclusive	уединённый	C1
+redeem	искупать	C1
+rehabilitate	реабилитировать	C1
+relegate	отодвигать, низводить	C1
+remedial	исправительный, лечебный	C1
+remuneration	вознаграждение	C1
+resentment	негодование	C1
+rift	раскол, трещина	C1
+scathing	уничтожающий	C1
+stupor	оцепенение	C1
+subsidize	субсидировать	C1
+sycophant	подхалим	C1
+torpor	оцепенение	C1
+tycoon	магнат	C1
+unabated	неослабевающий	C1
+upbeat	бодрый	C1
+vendetta	вендетта	C1
+virtuoso	виртуоз	C1
+wallow	барахтаться, упиваться	C1
+whereby	посредством чего	C1
+wrangle	препираться	C1
+wreak	причинять, учинять	C1
+yearning	тоска, стремление	C1
+zany	чудаковатый	C1
+facet	грань, аспект	C1
+faction	фракция	C1
+fallible	подверженный ошибкам	C1
+farce	фарс	C1
+fervor	пыл	C1
+filibuster	обструкция	C1
+fledgling	начинающий	C1
+foresight	предусмотрительность	C1
+forthright	прямой	C1
+gamut	диапазон	C1
+genesis	происхождение	C1
+gleam	блеск	C1
+gloat	злорадствовать	C1
+glut	избыток	C1
+gravitate	тяготеть	C1
+guise	облик, видимость	C1
+hasten	ускорять	C1
+imperil	ставить под угрозу	C1
+inadvertently	ненамеренно	C1
+incessantly	беспрестанно	C1
+inclination	склонность	C1
+incur	навлекать на себя	C1
+inkling	смутное представление	C1
+innocuous	безвредный	C1
+insurgent	повстанец	C1
+intrepid	бесстрашный	C1
+inundated	заваленный	C1
+jurisprudence	юриспруденция	C1
+keystone	краеугольный камень	C1
+knit	вязать, сплачивать	C1
+lackluster	тусклый	C1
+loom	маячить, вырисовываться	C1
+mellow	мягкий, спокойный	C1
+menial	чёрный (о работе)	C1
+misgiving	опасение	C1
+mobilize	мобилизовать	C1
+modicum	небольшое количество	C1
+mundanely	банально	C1
+mute	приглушённый	C1
+narrate	рассказывать	C1
+nimble	проворный	C1
+stratagem	уловка	C1
+sundry	различный	C1
+supple	гибкий	C1
+tardy	запоздалый	C1
+trove	клад, сокровищница	C1
+tweak	слегка корректировать	C1
+tedium	скука	C1
+unruly	непослушный	C1
+vagrant	бродяга	C1
+abstruse	малопонятный, тёмный	C2
+abjure	отрекаться	C2
+abnegation	самоотречение	C2
+abrogate	отменять, упразднять	C2
+abstemious	воздержанный	C2
+accretion	нарастание, приращение	C2
+acerbic	едкий, язвительный	C2
+acquiesce	молчаливо соглашаться	C2
+acrimony	злобность, желчность	C2
+adamant	непреклонный	C2
+adulation	лесть, преклонение	C2
+adversity	невзгоды	C2
+affable	приветливый	C2
+aggrandize	возвеличивать	C2
+alacrity	живость, готовность	C2
+albeit	хотя и	C2
+alchemy	алхимия	C2
+allay	успокаивать, смягчать	C2
+amalgam	смесь, сплав	C2
+ambivalence	двойственность	C2
+ameliorate	улучшать	C2
+anachronism	анахронизм	C2
+analogous	аналогичный	C2
+anathema	анафема, проклятие	C2
+animosity	вражда	C2
+annul	аннулировать	C2
+anodyne	безобидный, успокоительный	C2
+antediluvian	допотопный	C2
+antipathy	антипатия	C2
+apathy	апатия	C2
+aphorism	афоризм	C2
+apocryphal	недостоверный	C2
+apogee	апогей	C2
+apostate	отступник	C2
+apprise	уведомлять	C2
+approbation	одобрение	C2
+arcane	тайный, малопонятный	C2
+archaic	архаичный	C2
+arduous	трудный, изнурительный	C2
+artifice	уловка, хитрость	C2
+ascetic	аскетичный	C2
+asperity	резкость, суровость	C2
+astringent	вяжущий, едкий	C2
+atrophy	атрофия	C2
+attenuate	ослаблять	C2
+augment	увеличивать	C2
+austere	суровый, строгий	C2
+aver	утверждать	C2
+badinage	подтрунивание	C2
+baleful	зловещий	C2
+banal	банальный	C2
+bane	отрава, проклятие	C2
+barbarous	варварский	C2
+bashful	застенчивый	C2
+bastion	оплот, бастион	C2
+beatific	блаженный	C2
+bedraggled	растрёпанный, потрёпанный	C2
+befuddle	сбивать с толку	C2
+beguile	очаровывать, обманывать	C2
+belabour	долго и нудно обсуждать	C2
+beleaguered	осаждённый, затравленный	C2
+belie	противоречить, искажать	C2
+bellicose	воинственный	C2
+belligerent	агрессивный, воюющий	C2
+benevolent	благосклонный	C2
+berate	отчитывать	C2
+bereft	лишённый	C2
+besiege	осаждать	C2
+besotted	одурманенный	C2
+bespoke	сделанный на заказ	C2
+bevy	стайка, группа	C2
+bilious	желчный	C2
+blandishment	лесть, ласка	C2
+blasé	пресыщенный	C2
+bleak	унылый, безрадостный	C2
+blithe	беззаботный	C2
+bluster	бахвальство	C2
+bombastic	напыщенный	C2
+boorish	грубый, хамский	C2
+bourgeois	буржуазный	C2
+bowdlerize	подвергать цензуре	C2
+brazen	наглый	C2
+brusque	резкий, грубоватый	C2
+bucolic	пасторальный	C2
+bulwark	оплот	C2
+burgeon	быстро расти	C2
+burnish	полировать	C2
+buttress	подкреплять	C2
+byzantine	запутанный, византийский	C2
+cacophony	какофония	C2
+cajole	уговаривать лестью	C2
+callow	неопытный, зелёный	C2
+canny	смекалистый	C2
+cantankerous	сварливый	C2
+capacious	вместительный	C2
+capricious	капризный	C2
+captious	придирчивый	C2
+cardinal	основной, кардинальный	C2
+carnal	плотский	C2
+castigate	сурово критиковать	C2
+cataclysm	катаклизм	C2
+catalyst	катализатор	C2
+categorical	категоричный	C2
+caustic	едкий	C2
+cavalier	пренебрежительный	C2
+cavil	придираться	C2
+celerity	быстрота	C2
+chagrin	досада	C2
+chary	осторожный	C2
+chicanery	крючкотворство	C2
+chimerical	химерический	C2
+choleric	вспыльчивый	C2
+churlish	грубый, невоспитанный	C2
+circuitous	окольный	C2
+circumlocution	многословие, околичности	C2
+circumscribe	ограничивать	C2
+circumspect	осмотрительный	C2
+clandestine	тайный	C2
+clemency	милосердие	C2
+cloying	приторный	C2
+coalesce	сливаться	C2
+coddle	нежить, баловать	C2
+cogent	убедительный	C2
+cognizant	осведомлённый	C2
+cohesive	сплочённый	C2
+colloquial	разговорный	C2
+collusion	сговор	C2
+commensurate	соразмерный	C2
+commodious	просторный	C2
+compendium	компендиум, сборник	C2
+complaisant	услужливый	C2
+compunction	угрызения совести	C2
+concomitant	сопутствующий	C2
+concord	согласие	C2
+condescend	снисходить	C2
+condone	попустительствовать	C2
+conflagration	большой пожар	C2
+confluence	слияние	C2
+conjecture	догадка	C2
+connive	потворствовать	C2
+consecrate	освящать	C2
+dalliance	флирт, фривольность	C2
+debacle	крах, фиаско	C2
+debase	принижать, обесценивать	C2
+debauchery	разврат	C2
+debilitate	ослаблять	C2
+decorum	приличие	C2
+decrepit	дряхлый	C2
+decry	осуждать	C2
+deign	снисходить	C2
+deleterious	вредный	C2
+demagogue	демагог	C2
+demur	возражать	C2
+denigrate	очернять	C2
+denouement	развязка	C2
+deprecate	порицать	C2
+depravity	порочность	C2
+derision	насмешка	C2
+derivative	вторичный, производный	C2
+desiccate	иссушать	C2
+desultory	беспорядочный, вялый	C2
+detractor	хулитель, критикан	C2
+dexterous	ловкий	C2
+diaphanous	прозрачный, тонкий	C2
+diatribe	обличительная речь	C2
+dichotomy	дихотомия	C2
+diffident	робкий	C2
+dilapidated	ветхий	C2
+dilatory	медлительный	C2
+dilettante	дилетант	C2
+diminutive	крошечный	C2
+dirge	погребальная песнь	C2
+disabuse	разубеждать	C2
+disaffected	недовольный	C2
+discernible	различимый	C2
+discomfit	смущать	C2
+disconcert	приводить в замешательство	C2
+discordant	нестройный	C2
+discrepancy	расхождение	C2
+discursive	рассудочный, сбивчивый	C2
+disingenuous	неискренний	C2
+disparate	разнородный	C2
+dispassionate	беспристрастный	C2
+dissemble	притворяться	C2
+disseminate	распространять	C2
+dissipate	рассеиваться	C2
+dissolute	распутный	C2
+dissonance	диссонанс	C2
+distend	раздувать	C2
+divulge	разглашать	C2
+ebullient	кипучий, бурлящий	C2
+eclectic	эклектичный	C2
+edify	поучать, наставлять	C2
+effete	выдохшийся, изнеженный	C2
+efficacious	действенный	C2
+effrontery	наглость	C2
+effusive	экспансивный, восторженный	C2
+egregious	вопиющий	C2
+elegy	элегия	C2
+elucidate	разъяснять	C2
+emaciated	истощённый	C2
+embroil	втягивать в конфликт	C2
+eminent	выдающийся	C2
+emollient	смягчающий	C2
+emulate	подражать	C2
+enamoured	влюблённый	C2
+encomium	панегирик, похвала	C2
+endemic	эндемичный, свойственный	C2
+enervate	изнурять	C2
+enigmatic	загадочный	C2
+ennui	скука, тоска	C2
+epicure	гурман	C2
+epiphany	прозрение, озарение	C2
+equanimity	невозмутимость	C2
+equivocal	двусмысленный	C2
+erudite	эрудированный	C2
+eschew	избегать	C2
+esoteric	эзотерический, узкоспециальный	C2
+ethereal	неземной, воздушный	C2
+etiquette	этикет	C2
+eulogy	надгробная речь, хвала	C2
+evanescent	быстро исчезающий	C2
+evince	проявлять	C2
+exacerbate	усугублять	C2
+exasperate	раздражать	C2
+excoriate	разносить, ругать	C2
+exculpate	оправдывать	C2
+execrable	отвратительный	C2
+exhort	увещевать	C2
+exigent	неотложный, требовательный	C2
+exonerate	снимать обвинение	C2
+fabricate	выдумывать, изготавливать	C2
+facetious	шутливый	C2
+facile	поверхностный, лёгкий	C2
+fallacious	ложный	C2
+fallow	под паром, бездействующий	C2
+fastidious	привередливый	C2
+fawn	подлизываться	C2
+fealty	верность, преданность	C2
+fecund	плодовитый	C2
+feckless	никчёмный, безответственный	C2
+felicitous	удачный, уместный	C2
+feral	одичавший	C2
+fervid	страстный	C2
+fetid	зловонный	C2
+fetter	оковы, сковывать	C2
+fickle	непостоянный	C2
+fiduciary	доверенный	C2
+filial	сыновний	C2
+finesse	тонкость, изящество	C2
+fissure	трещина	C2
+flamboyant	броский, яркий	C2
+flippant	легкомысленный	C2
+florid	цветистый, румяный	C2
+flout	попирать, нарушать	C2
+fluster	смущать, нервировать	C2
+foible	слабость, причуда	C2
+foray	вылазка	C2
+forbearance	терпимость, выдержка	C2
+forlorn	покинутый, жалкий	C2
+forswear	отрекаться	C2
+fractious	раздражительный, строптивый	C2
+fraught	чреватый	C2
+frenetic	неистовый	C2
+froward	упрямый	C2
+frugal	бережливый	C2
+fulminate	яростно обличать	C2
+fulsome	льстивый, чрезмерный	C2
+furtive	тайный, украдкой	C2
+gainsay	отрицать, возражать	C2
+galvanize	подстёгивать	C2
+gambol	резвиться	C2
+garbled	искажённый	C2
+garish	кричащий, безвкусный	C2
+garrulous	болтливый	C2
+gaudy	пёстрый, безвкусный	C2
+gaunt	измождённый	C2
+genteel	благовоспитанный	C2
+gestation	вынашивание	C2
+gibe	насмешка	C2
+gingerly	осторожно	C2
+glib	развязный, гладкий на язык	C2
+glean	собирать по крупицам	C2
+glutinous	клейкий	C2
+gossamer	тончайшая паутина	C2
+gregarious	общительный	C2
+grandiloquent	высокопарный	C2
+grandiose	грандиозный, помпезный	C2
+grievous	тяжкий	C2
+grotesque	гротескный	C2
+guile	хитрость	C2
+gustatory	вкусовой	C2
+hackneyed	избитый	C2
+haggard	измождённый	C2
+halcyon	безмятежный	C2
+hallowed	священный	C2
+hapless	незадачливый	C2
+harangue	гневная речь	C2
+harbinger	предвестник	C2
+hardy	выносливый	C2
+harrowing	мучительный, душераздирающий	C2
+haughty	надменный	C2
+herald	предвещать	C2
+heterodox	еретический, инакомыслящий	C2
+hiatus	перерыв, пробел	C2
+hirsute	волосатый	C2
+histrionic	театральный, наигранный	C2
+hoary	седой, древний	C2
+hubris	гордыня	C2
+husbandry	хозяйство, ведение хозяйства	C2
+hyperbole	гипербола	C2
+iconoclast	иконоборец	C2
+idyllic	идиллический	C2
+ignominious	позорный	C2
+illicit	незаконный	C2
+illusory	иллюзорный	C2
+imbibe	впитывать, пить	C2
+imbroglio	путаница, неразбериха	C2
+imbue	пропитывать, наполнять	C2
+imminent	неминуемый	C2
+immutable	неизменный	C2
+impassive	бесстрастный	C2
+impecunious	безденежный	C2
+impending	надвигающийся	C2
+imperious	властный	C2
+impertinent	дерзкий	C2
+imperturbable	невозмутимый	C2
+impervious	непроницаемый	C2
+impetuous	порывистый	C2
+impinge	посягать	C2
+implacable	неумолимый	C2
+importune	докучать просьбами	C2
+imprecation	проклятие	C2
+improvident	расточительный, недальновидный	C2
+impudent	нахальный	C2
+impugn	оспаривать	C2
+impunity	безнаказанность	C2
+inadvertent	непреднамеренный	C2
+inane	пустой, глупый	C2
+inarticulate	невнятный	C2
+incandescent	раскалённый	C2
+incantation	заклинание	C2
+incendiary	зажигательный	C2
+inchoate	зачаточный	C2
+incipient	начальный, зарождающийся	C2
+incisive	острый, проницательный	C2
+incongruous	несообразный	C2
+inconsequential	несущественный	C2
+incorrigible	неисправимый	C2
+incredulous	недоверчивый	C2
+inculcate	внедрять, прививать	C2
+indefatigable	неутомимый	C2
+indigence	нищета	C2
+indigenous	коренной	C2
+indolent	ленивый	C2
+indomitable	неукротимый	C2
+ineffable	невыразимый	C2
+ineluctable	неизбежный	C2
+inept	неумелый	C2
+infallible	непогрешимый	C2
+infamy	позор	C2
+infelicitous	неудачный	C2
+jaded	пресыщенный, измотанный	C2
+jaundiced	предвзятый, желчный	C2
+jejune	пресный, наивный	C2
+jeopardize	ставить под угрозу	C2
+jettison	выбрасывать, отбрасывать	C2
+jingoism	шовинизм	C2
+jocular	шутливый	C2
+jocund	весёлый	C2
+juncture	стечение обстоятельств	C2
+juxtapose	сопоставлять	C2
+kaleidoscopic	калейдоскопический	C2
+kindle	разжигать	C2
+kinetic	кинетический	C2
+kismet	судьба, рок	C2
+knell	похоронный звон	C2
+labyrinthine	лабиринтообразный, запутанный	C2
+lachrymose	слезливый	C2
+laconic	лаконичный	C2
+lambaste	разносить, крыть	C2
+languid	вялый, томный	C2
+languish	чахнуть	C2
+largesse	щедрость	C2
+lassitude	усталость, вялость	C2
+laud	восхвалять	C2
+lavish	щедрый, расточительный	C2
+lax	нестрогий, небрежный	C2
+legerdemain	ловкость рук	C2
+levity	легкомыслие	C2
+lexicon	лексикон	C2
+licentious	распущенный	C2
+limpid	прозрачный	C2
+linchpin	ключевое звено	C2
+lissome	гибкий, грациозный	C2
+listless	вялый, апатичный	C2
+lithe	гибкий	C2
+livid	багровый, разъярённый	C2
+loath	не желающий	C2
+loquacious	разговорчивый	C2
+lugubrious	мрачный, скорбный	C2
+lurid	яркий, жуткий	C2
+luscious	сочный, пышный	C2
+lustre	блеск	C2
+macabre	жуткий, мрачный	C2
+machination	происки, козни	C2
+magnanimous	великодушный	C2
+malady	недуг	C2
+malaise	недомогание, хандра	C2
+malevolent	злобный	C2
+malfeasance	должностное преступление	C2
+malleable	податливый, ковкий	C2
+mannered	манерный	C2
+martial	военный, воинственный	C2
+masticate	жевать	C2
+maudlin	слезливо-сентиментальный	C2
+mawkish	приторно-сентиментальный	C2
+maxim	максима, изречение	C2
+meager	скудный	C2
+mellifluous	сладкозвучный	C2
+mendacious	лживый	C2
+mendicant	нищенствующий	C2
+mercenary	корыстный, наёмник	C2
+mercurial	переменчивый	C2
+meretricious	мишурный, показной	C2
+mesmerize	завораживать	C2
+metamorphosis	метаморфоза	C2
+mettle	мужество, характер	C2
+miasma	миазмы, зловонный туман	C2
+minatory	угрожающий	C2
+minuscule	крошечный	C2
+minutiae	мелочи, детали	C2
+mirth	веселье	C2
+misanthrope	человеконенавистник	C2
+mitigating	смягчающий	C2
+molt	линять	C2
+momentous	эпохальный, важнейший	C2
+monolithic	монолитный	C2
+moribund	умирающий	C2
+morose	угрюмый	C2
+mundane	будничный, приземлённый	C2
+munificent	щедрый	C2
+murky	мутный, тёмный	C2
+myopic	близорукий	C2
+nadir	низшая точка	C2
+nebulous	туманный, расплывчатый	C2
+nefarious	гнусный, злодейский	C2
+negligible	ничтожный	C2
+nemesis	заклятый враг, возмездие	C2
+neophyte	новичок, неофит	C2
+nepotism	кумовство	C2
+nettle	раздражать, досаждать	C2
+niggardly	скупой	C2
+nihilism	нигилизм	C2
+noisome	зловонный, вредный	C2
+nomadic	кочевой	C2
+nondescript	невзрачный	C2
+nonplussed	озадаченный	C2
+notorious	пресловутый, печально известный	C2
+noxious	вредный	C2
+nugatory	ничтожный	C2
+nullify	аннулировать	C2
+obdurate	упрямый, чёрствый	C2
+obeisance	почтение, поклон	C2
+obfuscate	запутывать, затемнять	C2
+obliterate	уничтожать, стирать	C2
+oblivion	забвение	C2
+obloquy	поношение, бесчестье	C2
+obnoxious	отвратительный	C2
+obsequious	подобострастный	C2
+obsolescent	устаревающий	C2
+obstinate	упрямый	C2
+obstreperous	буйный, шумный	C2
+obtuse	тупой, недогадливый	C2
+odious	ненавистный	C2
+odyssey	одиссея	C2
+officious	назойливо-услужливый	C2
+omnipotent	всемогущий	C2
+omnipresent	вездесущий	C2
+onus	бремя	C2
+opprobrium	позор, бесчестие	C2
+opulent	роскошный	C2
+oracular	пророческий	C2
+ordain	предопределять, посвящать	C2
+ornate	витиеватый	C2
+oscillate	колебаться	C2
+ostensibly	якобы, с виду	C2
+ostentatious	показной	C2
+ostracize	подвергать остракизму	C2
+overweening	самонадеянный	C2
+overwrought	взвинченный	C2
+paean	хвалебная песнь	C2
+palatial	роскошный	C2
+pall	наскучить	C2
+palliate	смягчать, облегчать	C2
+pallid	бледный	C2
+paltry	жалкий, ничтожный	C2
+panacea	панацея	C2
+pandemonium	столпотворение	C2
+panegyric	панегирик	C2
+paragon	образец	C2
+parched	иссушенный	C2
+pariah	изгой	C2
+parley	переговоры	C2
+parochial	ограниченный, узкий	C2
+parsimonious	скаредный	C2
+partisan	сторонник, пристрастный	C2
+paternalism	патернализм	C2
+pathos	пафос, трогательность	C2
+pavid	робкий	C2
+peccadillo	мелкий грешок	C2
+pecuniary	денежный	C2
+pedagogue	педагог, педант	C2
+pedantic	педантичный	C2
+pejorative	уничижительный	C2
+pellucid	прозрачный, ясный	C2
+penchant	склонность	C2
+penurious	нищенский, скупой	C2
+perfidious	вероломный	C2
+perfunctory	формальный, небрежный	C2
+perspicacious	проницательный	C2
+pertinacious	упорный	C2
+pertinent	уместный	C2
+perturb	тревожить	C2
+peruse	внимательно читать	C2
+petulant	раздражительный, капризный	C2
+phlegmatic	флегматичный	C2
+picaresque	плутовской	C2
+piety	набожность	C2
+pillory	выставлять к позорному столбу	C2
+piquant	пикантный	C2
+pique	досада, задевать	C2
+pithy	ёмкий, сжатый	C2
+placid	безмятежный	C2
+plaintive	жалобный	C2
+plangent	звучный, печальный	C2
+platitude	банальность	C2
+plebeian	плебейский	C2
+plenary	пленарный	C2
+quagmire	трясина	C2
+qualm	сомнение, угрызение совести	C2
+quasi	квази, мнимый	C2
+quell	подавлять	C2
+querulous	ворчливый	C2
+quibble	придирка, придираться	C2
+quiescent	неподвижный, спокойный	C2
+quixotic	донкихотский	C2
+quotidian	повседневный	C2
+rabid	бешеный, неистовый	C2
+raconteur	рассказчик	C2
+rancid	прогорклый	C2
+rapacious	хищный, алчный	C2
+rapture	восторг	C2
+rarefied	разреженный, возвышенный	C2
+raucous	резкий, хриплый	C2
+ravenous	прожорливый	C2
+raze	сровнять с землёй	C2
+rebuff	отпор	C2
+recalcitrant	непокорный	C2
+recant	отрекаться	C2
+recondite	малоизвестный, тёмный	C2
+recourse	прибежище	C2
+rectitude	прямота, честность	C2
+redolent	благоухающий, напоминающий	C2
+redoubtable	грозный	C2
+redress	возмещение, исправлять	C2
+refractory	строптивый	C2
+remonstrate	протестовать	C2
+remunerate	вознаграждать	C2
+renege	не сдержать слово	C2
+repartee	остроумный ответ	C2
+repast	трапеза	C2
+repine	роптать	C2
+replete	наполненный	C2
+reprehensible	предосудительный	C2
+reprieve	отсрочка, помилование	C2
+reprisal	ответная мера	C2
+reprobate	негодяй	C2
+repugnant	отвратительный	C2
+requisite	необходимый	C2
+rescind	отменять	C2
+resilient	жизнестойкий	C2
+resplendent	блистательный	C2
+restive	беспокойный, норовистый	C2
+retinue	свита	C2
+retort	парировать	C2
+retrench	урезывать расходы	C2
+revel	наслаждаться	C2
+reverent	благоговейный	C2
+rhetoric	риторика	C2
+ribald	непристойный	C2
+rife	распространённый	C2
+risible	смехотворный	C2
+ruminate	размышлять	C2
+ruse	уловка	C2
+sacrilege	святотатство	C2
+sacrosanct	священный, неприкосновенный	C2
+salubrious	целебный	C2
+salutary	благотворный	C2
+sanctimonious	ханжеский	C2
+sardonic	сардонический	C2
+satiate	пресыщать	C2
+saturnine	угрюмый	C2
+saunter	прогуливаться	C2
+savant	учёный	C2
+scabrous	непристойный, щекотливый	C2
+scintilla	искра, капля	C2
+scurrilous	оскорбительный	C2
+sedulous	прилежный	C2
+seditious	мятежный	C2
+sentient	чувствующий	C2
+sepulchral	гробовой, мрачный	C2
+sequester	изолировать	C2
+serendipity	счастливая случайность	C2
+servile	рабский, угодливый	C2
+sinecure	синекура	C2
+sinuous	извилистый	C2
+skulduggery	тёмные дела	C2
+slovenly	неряшливый	C2
+sobriety	трезвость	C2
+solicitous	заботливый	C2
+solipsism	солипсизм	C2
+somnolent	сонный	C2
+sonorous	звучный	C2
+sophistry	софистика	C2
+soporific	снотворный	C2
+sordid	грязный, низкий	C2
+spartan	спартанский	C2
+specious	благовидный, ложный	C2
+squalid	убогий, грязный	C2
+staid	степенный	C2
+stalwart	стойкий, верный	C2
+stolid	флегматичный	C2
+strident	резкий, пронзительный	C2
+stultify	тупить, обессмысливать	C2
+stupefy	ошеломлять	C2
+subjugate	подчинять	C2
+sullen	угрюмый	C2
+supercilious	высокомерный	C2
+supplant	вытеснять	C2
+taciturn	молчаливый	C2
+tangential	косвенный, касательный	C2
+tawdry	безвкусный, мишурный	C2
+temerity	дерзость	C2
+temperance	умеренность	C2
+tempestuous	бурный	C2
+tenable	обоснованный	C2
+tenuous	слабый, тонкий	C2
+timorous	робкий	C2
+tirade	тирада	C2
+titan	титан	C2
+toady	подхалим	C2
+tome	толстый том	C2
+torpid	вялый	C2
+tortuous	извилистый	C2
+tractable	покладистый	C2
+transgress	нарушать	C2
+transitory	мимолётный	C2
+trenchant	острый, резкий	C2
+tribulation	бедствие, испытание	C2
+trite	банальный	C2
+truculent	свирепый, агрессивный	C2
+truncate	усекать	C2
+tumultuous	бурный	C2
+turbid	мутный	C2
+turgid	напыщенный, вздутый	C2
+turpitude	низость	C2
+tyro	новичок	C2
+umbrage	обида	C2
+unabashed	не смущённый	C2
+unctuous	елейный	C2
+undulate	волнообразно двигаться	C2
+unfathomable	непостижимый	C2
+unflappable	невозмутимый	C2
+ungainly	неуклюжий	C2
+unkempt	растрёпанный	C2
+unmitigated	полный, абсолютный	C2
+unobtrusive	ненавязчивый	C2
+untenable	несостоятельный	C2
+unwieldy	громоздкий	C2
+unwitting	неосознанный	C2
+upbraid	упрекать	C2
+urbane	светский, учтивый	C2
+usury	ростовщичество	C2
+utilitarian	утилитарный	C2
+utopian	утопический	C2
+vacuous	пустой, бессодержательный	C2
+vagary	причуда	C2
+vainglorious	тщеславный	C2
+valediction	прощание	C2
+valorous	доблестный	C2
+vapid	пресный, пустой	C2
+variegated	пёстрый	C2
+venal	продажный	C2
+venerable	почтенный	C2
+veracity	правдивость	C2
+verbose	многословный	C2
+verdant	зелёный, цветущий	C2
+vex	досаждать	C2
+vicissitude	превратности	C2
+vilify	поносить, чернить	C2
+visceral	нутряной, инстинктивный	C2
+viscous	вязкий	C2
+vitriolic	язвительный	C2
+vituperate	бранить	C2
+vivacious	живой, оживлённый	C2
+vociferous	громогласный	C2
+voluble	словоохотливый	C2
+vouchsafe	удостаивать	C2
+vulpine	лисий, хитрый	C2
+wanton	беспричинный, распутный	C2
+wax	прибывать, становиться	C2
+waylay	подстерегать	C2
+wheedle	выманивать лестью	C2
+whimsical	причудливый	C2
+wily	хитрый	C2
+winsome	привлекательный	C2
+wistful	тоскливый	C2
+witticism	острота	C2
+wizened	сморщенный	C2
+wrought	обработанный	C2
+wry	кривой, иронический	C2
+xenial	гостеприимный	C2
+yoke	ярмо, иго	C2
+zealot	фанатик	C2
+zephyr	зефир, лёгкий ветерок	C2
+bamboozle	надувать	C2
+banter	подшучивание	C2
+beguiling	чарующий	C2
+behemoth	исполин	C2
+benediction	благословение	C2
+besmirch	порочить	C2
+bonhomie	добродушие	C2
+bravado	бравада	C2
+brood	мрачно размышлять	C2
+buoyant	жизнерадостный, плавучий	C2
+fathom	постигать	C2
+flaunt	выставлять напоказ	C2
+flounder	барахтаться	C2
+forgo	отказываться	C2
+forestall	предупреждать	C2
+fortitude	стойкость	C2
+fracas	потасовка	C2
+frail	хрупкий	C2
+gall	наглость, раздражать	C2
+gambit	ход, уловка	C2
+gilded	позолоченный	C2
+glower	сердито смотреть	C2
+gnarled	узловатый	C2
+goad	подстрекать	C2
+grapple	бороться	C2
+guffaw	хохот	C2
+hanker	страстно желать	C2
+haven	убежище	C2
+hector	запугивать	C2
+hoodwink	одурачивать	C2
+hone	оттачивать	C2
+hurtle	нестись	C2
+jilt	бросить	C2
+jovial	жизнерадостный	C2
+knack	сноровка	C2
+lampoon	пасквиль	C2
+larceny	кража	C2
+leery	настороженный	C2
+liaison	связь	C2
+lull	затишье	C2
+malleability	податливость	C2
+mantle	покров, мантия	C2
+marauder	мародёр	C2
+meander	петлять	C2
+mince	семенить	C2
+minion	прислужник	C2
+mire	топь	C2
+monotony	монотонность	C2
+morass	болото, трясина	C2
+mulct	штрафовать, выманивать	C2
+muster	собирать	C2
+nonentity	ничтожество	C2
+nook	укромный уголок	C2
+nuptial	свадебный	C2
+oaf	олух	C2
+oath	клятва	C2
+offshoot	отпрыск, ответвление	C2
+overt	явный	C2
+quaff	пить большими глотками	C2
+ramshackle	полуразвалившийся	C2
+throes	муки	C2
+thrall	раб, рабство	C2
+trepid	тревожный	C2
+tryst	тайное свидание	C2
+tussle	потасовка	C2
+twinge	укол боли	C2
+unwavering	непоколебимый	C2
+addle	путать, портить	C2
+adjure	заклинать, настоятельно просить	C2
+admixture	примесь	C2
+adroit	ловкий, искусный	C2
+affront	оскорбление	C2
+agog	в нетерпении	C2
+allegory	аллегория	C2
+amass	накапливать	C2
+ambrosia	амброзия	C2
+amicable	дружелюбный	C2
+amiss	неправильный, не так	C2
+animus	враждебность	C2
+anoint	помазывать	C2
+antecedent	предшествующий	C2
+aplomb	апломб, самообладание	C2
+appraise	оценивать	C2
+archetype	прообраз, архетип	C2
+askance	искоса	C2
+augur	предвещать	C2
+awry	криво, наперекосяк	C2
+balk	упираться, артачиться	C2
+beleaguer	осаждать, донимать	C2
+bemoan	оплакивать	C2
+bode	предвещать	C2
+cadence	ритм, каденция	C2
+cajolery	задабривание	C2
+camaraderie	товарищество	C2
+caprice	каприз, прихоть	C2
+catharsis	катарсис, очищение	C2
+charlatan	шарлатан	C2
+chastise	наказывать, бранить	C2
+chide	упрекать	C2
+clamor	шум, требовать	C2
+commendable	похвальный	C2
+complicity	соучастие	C2
+comport	вести себя	C2
+conciliate	примирять	C2
+consternation	смятение	C2
+contemptuous	презрительный	C2
+contrite	кающийся	C2
+convivial	радушный, весёлый	C2
+copse	рощица	C2
+countenance	лицо, выражение лица	C2
+covet	жаждать, пожелать чужого	C2
+craven	трусливый	C2
+crescendo	крещендо	C2
+crestfallen	удручённый, поникший	C2
+culpable	виновный	C2
+cursory	беглый, поверхностный	C2
+decadent	упадочный	C2
+decipher	расшифровывать	C2
+defile	осквернять	C2
+deft	ловкий, умелый	C2
+defunct	несуществующий, прекративший работу	C2
+delectable	восхитительный, вкусный	C2
+demure	скромный, сдержанный	C2
+deranged	безумный	C2
+desecrate	осквернять	C2
+despot	деспот	C2
+diabolical	дьявольский	C2
+didactic	назидательный	C2
+disgruntled	недовольный	C2
+disquiet	беспокойство	C2
+dissuade	отговаривать	C2
+distraught	обезумевший от горя	C2
+dote	обожать, души не чаять	C2
+dour	угрюмый, суровый	C2
+draconian	драконовский, жестокий	C2
+droll	забавный, чудаковатый	C2
+dupe	одурачивать	C2
+duplicity	двуличие	C2
+ebb	отлив, спад	C2
+effervescent	искрящийся, жизнерадостный	C2
+elate	окрылять, радовать	C2
+emissary	посланник	C2
+enamored	влюблённый, очарованный	C2
+entreat	умолять	C2
+estranged	отчуждённый	C2
+exhilarate	воодушевлять	C2
+expunge	вычёркивать, стирать	C2
+farcical	нелепый, фарсовый	C2
+felicity	счастье, удачное выражение	C2
+ferocity	свирепость	C2
+fester	гнить, нагнаиваться	C2
+filch	стащить	C2
+flagging	слабеющий	C2
+foreboding	предчувствие	C2
+fretful	раздражительный, капризный	C2
+gait	походка	C2
+gauntlet	перчатка, испытание	C2
+gluttony	чревоугодие	C2
+grovel	раболепствовать	C2
+grudging	неохотный	C2
+hoard	копить, запас	C2
+humdrum	скучный, банальный	C2
+imprudent	неблагоразумный	C2
+incarnate	воплощённый	C2
+incense	приводить в ярость, благовония	C2
+inclement	суровый, ненастный	C2
+inebriated	пьяный	C2
+infirmity	немощь	C2
+ingenuous	простодушный	C2
+ingratiate	снискивать расположение	C2
+iniquity	несправедливость, порок	C2
+insipid	пресный, безвкусный	C2
+insurmountable	непреодолимый	C2
+intransigent	непримиримый	C2
+inure	приучать, закалять	C2
+invective	брань, поношение	C2
+inveigh	обрушиваться с критикой	C2
+inveterate	закоренелый	C2
+irascible	вспыльчивый	C2
+irk	раздражать	C2
+largess	щедрость, дары	C2
+lascivious	похотливый	C2
+laudable	похвальный	C2
+legion	легион, множество	C2
+lore	предания, знания	C2
+maelstrom	водоворот	C2
+milieu	среда, окружение	C2
+motley	пёстрый	C2
+nonchalance	беззаботность	C2
+onslaught	натиск	C2
+oracle	оракул	C2
+pastiche	пастиш, подражание	C2
+patronize	относиться свысока	C2
+peerless	несравненный	C2
+pensive	задумчивый	C2
+pittance	жалкие гроши	C2
+ponderous	тяжеловесный	C2
+portent	знамение, предвестие	C2
+precocious	раннеразвитый	C2
+pretense	притворство	C2
+prevaricate	увиливать, лукавить	C2
+prodigal	расточительный	C2
+profane	светский, оскорблять святыню	C2
+profligate	расточительный, распутный	C2
+prolix	многословный	C2
+promulgate	обнародовать	C2
+propitious	благоприятный	C2
+protract	затягивать	C2
+provincial	провинциальный	C2
+puerile	ребяческий	C2
+pugnacious	драчливый, воинственный	C2
+purport	смысл, претендовать	C2
+putative	предполагаемый	C2
+rejuvenate	омолаживать	C2
+respite	передышка	C2
+reverie	грёзы, мечтание	C2
+revile	поносить	C2
+sallow	землистый, болезненный	C2
+savor	смаковать	C2
+scoff	насмехаться	C2
+scourge	бич, мучение	C2
+skulk	красться, прятаться	C2
+solitude	одиночество, уединение	C2
+somber	мрачный	C2
+spurn	с презрением отвергать	C2
+stoicism	стоицизм	C2
+suave	обходительный, учтивый	C2
+sully	пятнать, марать	C2
+supplicate	молить	C2
+surreptitious	тайный, украдкой	C2
+swathe	обёртывать	C2
+travesty	пародия, искажение	C2
+tremulous	дрожащий	C2
+ubiquity	вездесущность	C2
+utopia	утопия	C2
+abnegate	отрекаться, отказываться	Advanced
+adumbrate	намечать, предвещать	Advanced
+adventitious	случайный, привнесённый	Advanced
+agglomerate	скапливать, собирать в кучу	Advanced
+alembic	перегонный куб, горнило	Advanced
+animadversion	порицание, критика	Advanced
+apostasy	отступничество	Advanced
+apotheosis	апофеоз, обожествление	Advanced
+appellation	наименование, название	Advanced
+apposite	уместный, подходящий	Advanced
+arrogate	присваивать, узурпировать	Advanced
+asperse	клеветать, порочить	Advanced
+atavism	атавизм	Advanced
+avuncular	дядюшкин, покровительственный	Advanced
+axiomatic	аксиоматичный, самоочевидный	Advanced
+bathos	бафос, внезапное падение стиля	Advanced
+bauble	безделушка	Advanced
+bedizen	безвкусно наряжать	Advanced
+belabor	долго мусолить, избивать	Advanced
+benighted	невежественный, тёмный	Advanced
+benison	благословение	Advanced
+blasphemy	богохульство	Advanced
+bloviate	пустословить	Advanced
+bombast	напыщенность, высокопарность	Advanced
+bromide	банальность, избитая фраза	Advanced
+cabal	кабала, клика	Advanced
+cadaverous	трупный, мертвенно-бледный	Advanced
+canard	газетная утка, ложный слух	Advanced
+carapace	панцирь	Advanced
+cloister	монастырь, затворничество	Advanced
+cogitate	размышлять, обдумывать	Advanced
+cognomen	прозвище, фамилия	Advanced
+colloquy	беседа	Advanced
+concatenation	цепь, сцепление	Advanced
+concupiscence	похоть, вожделение	Advanced
+condign	заслуженный, соразмерный	Advanced
+connoisseur	знаток, ценитель	Advanced
+consanguinity	кровное родство	Advanced
+consummate	совершенный, завершать	Advanced
+contemn	презирать	Advanced
+contiguous	смежный, соседний	Advanced
+contumacious	упрямый, непокорный	Advanced
+contumely	надменная грубость, оскорбление	Advanced
+coruscate	сверкать, искриться	Advanced
+cosset	нежить, баловать	Advanced
+cozen	обманывать, надувать	Advanced
+crepuscular	сумеречный	Advanced
+curmudgeon	ворчун, брюзга	Advanced
+cynosure	центр внимания, путеводная звезда	Advanced
+debauch	развращать, разврат	Advanced
+decorous	приличный, благопристойный	Advanced
+defenestrate	выбрасывать из окна	Advanced
+depredation	грабёж, разорение	Advanced
+deracinate	вырывать с корнем	Advanced
+descry	разглядеть, различить	Advanced
+desuetude	неупотребление, забвение	Advanced
+detritus	детрит, обломки	Advanced
+disconsolate	безутешный	Advanced
+doctrinaire	доктринёр, догматичный	Advanced
+dolorous	скорбный, горестный	Advanced
+dotage	старческое слабоумие	Advanced
+dulcet	сладкозвучный	Advanced
+dyspeptic	раздражительный, страдающий несварением	Advanced
+effulgent	сияющий, лучезарный	Advanced
+elegiac	элегический, печальный	Advanced
+embezzle	растрачивать, присваивать	Advanced
+empyrean	эмпирей, небесная высь	Advanced
+epigram	эпиграмма	Advanced
+equivocate	говорить уклончиво	Advanced
+estimable	достойный уважения	Advanced
+exegesis	экзегеза, толкование	Advanced
+exiguous	скудный, ничтожный	Advanced
+expatiate	распространяться, пространно говорить	Advanced
+expiate	искупать	Advanced
+explicate	объяснять, разбирать	Advanced
+expostulate	увещевать, возражать	Advanced
+expurgate	очищать от непристойностей	Advanced
+extemporaneous	импровизированный	Advanced
+extirpate	искоренять, истреблять	Advanced
+extricate	высвобождать, вызволять	Advanced
+factious	раскольнический, мятежный	Advanced
+factitious	искусственный, неестественный	Advanced
+flaccid	дряблый, вялый	Advanced
+flagitious	нечестивый, преступный	Advanced
+flotsam	плавающие обломки, пустяки	Advanced
+flummox	сбивать с толку	Advanced
+fustian	напыщенная речь, высокопарный	Advanced
+gauche	неловкий, бестактный	Advanced
+genuflect	преклонять колени	Advanced
+gestalt	гештальт, целостная структура	Advanced
+guileless	простодушный	Advanced
+hauteur	надменность, высокомерие	Advanced
+hebetude	тупость, вялость ума	Advanced
+hedonist	гедонист	Advanced
+hermetic	герметичный, непроницаемый	Advanced
+idolatry	идолопоклонство	Advanced
+ignoble	неблагородный, низкий	Advanced
+ignominy	бесчестье, позор	Advanced
+impalpable	неощутимый, неуловимый	Advanced
+incontrovertible	неопровержимый	Advanced
+indigent	нищий, неимущий	Advanced
+inebriate	опьянять	Advanced
+ingrate	неблагодарный человек	Advanced
+inimical	враждебный, пагубный	Advanced
+inimitable	неподражаемый	Advanced
+inscrutable	непостижимый, загадочный	Advanced
+insouciant	беззаботный, беспечный	Advanced
+insular	замкнутый, ограниченный	Advanced
+interdict	запрет, запрещать	Advanced
+interlocutor	собеседник	Advanced
+interminable	бесконечный, нескончаемый	Advanced
+internecine	междоусобный, истребительный	Advanced
+intractable	неподатливый, упрямый	Advanced
+inveigle	завлекать, заманивать	Advanced
+invidious	вызывающий зависть, несправедливый	Advanced
+irenic	миротворческий	Advanced
+irresolute	нерешительный	Advanced
+itinerant	странствующий, бродячий	Advanced
+jeremiad	иеремиада, жалобы	Advanced
+jocose	шутливый, весёлый	Advanced
+kowtow	раболепствовать, низко кланяться	Advanced
+lackadaisical	вялый, апатичный	Advanced
+lacuna	пробел, лакуна	Advanced
+lambent	мерцающий, играющий	Advanced
+libertine	распутник, вольнодумец	Advanced
+lucubration	ночные труды, кропотливое сочинение	Advanced
+malapropism	неуместное словоупотребление	Advanced
+malediction	проклятие	Advanced
+malefactor	злодей, преступник	Advanced
+malinger	притворяться больным, симулировать	Advanced
+mandarin	мандарин, чиновник	Advanced
+mien	вид, облик	Advanced
+mnemonic	мнемонический, мнемоника	Advanced
+mordant	едкий, колкий	Advanced
+nescient	несведущий, неосведомлённый	Advanced
+nexus	связь, узел	Advanced
+nonpareil	несравненный, не имеющий равных	Advanced
+nostrum	панацея, шарлатанское средство	Advanced
+obtrude	навязывать, выпячивать	Advanced
+ossify	костенеть, окостеневать	Advanced
+panoply	полный набор, великолепное убранство	Advanced
+parlous	опасный, рискованный	Advanced
+penury	нищета, бедность	Advanced
+peremptory	категоричный, безапелляционный	Advanced
+perfidy	вероломство, предательство	Advanced
+perspicuity	ясность, понятность	Advanced
+pilfer	воровать по мелочам	Advanced
+polemic	полемика, спор	Advanced
+pontificate	вещать, держаться догматично	Advanced
+portentous	зловещий, судьбоносный	Advanced
+precipitous	крутой, обрывистый	Advanced
+predilection	пристрастие, склонность	Advanced
+preeminent	выдающийся, превосходящий	Advanced
+prescient	предвидящий, прозорливый	Advanced
+pretentious	претенциозный, напыщенный	Advanced
+preternatural	сверхъестественный	Advanced
+proclivity	склонность, наклонность	Advanced
+progenitor	предок, прародитель	Advanced
+propinquity	близость, родство	Advanced
+propitiate	умилостивлять, задабривать	Advanced
+prosaic	прозаичный, будничный	Advanced
+proscribe	запрещать, объявлять вне закона	Advanced
+proselytize	вербовать сторонников, обращать в веру	Advanced
+protean	многообразный, изменчивый	Advanced
+pulchritude	красота	Advanced
+punctilious	щепетильный, педантичный	Advanced
+pundit	знаток, авторитетный комментатор	Advanced
+purlieu	окраина, окрестность	Advanced
+purloin	красть, похищать	Advanced
+pusillanimous	малодушный, трусливый	Advanced
+pyrrhic	пиррова, дорогой ценой	Advanced
+quintessence	квинтэссенция, суть	Advanced
+recreant	трус, предатель	Advanced
+recrimination	взаимные обвинения	Advanced
+refulgent	сияющий, лучезарный	Advanced
+reprise	повторение, возобновление	Advanced
+retrograde	ретроградный, отступающий	Advanced
+rococo	рококо, вычурный	Advanced
+rubric	рубрика, заглавие	Advanced
+salacious	непристойный, похотливый	Advanced
+scintillate	искриться, блистать	Advanced
+semblance	видимость, подобие	Advanced
+senescent	стареющий	Advanced
+sententious	нравоучительный, сентенциозный	Advanced
+sobriquet	прозвище	Advanced
+sodden	пропитанный влагой, отупевший	Advanced
+solecism	солецизм, нарушение норм	Advanced
+sophomoric	незрелый, поверхностный	Advanced
+splenetic	желчный, раздражительный	Advanced
+stentorian	громовой, зычный	Advanced
+stygian	адский, мрачный	Advanced
+subterfuge	уловка, увёртка	Advanced
+succor	помощь, выручка	Advanced
+supine	лежащий навзничь, безвольный	Advanced
+surfeit	пресыщение, избыток	Advanced
+surly	грубый, хмурый	Advanced
+sybarite	сибарит, любитель роскоши	Advanced
+syllogism	силлогизм	Advanced
+synecdoche	синекдоха	Advanced
+tendentious	тенденциозный, предвзятый	Advanced
+tenebrous	тёмный, мрачный	Advanced
+truism	трюизм, банальная истина	Advanced
+tumid	вздутый, напыщенный	Advanced
+unfetter	освобождать от оков	Advanced
+untoward	неблагоприятный, непослушный	Advanced
+unwonted	необычный, непривычный	Advanced
+uxorious	чрезмерно любящий жену	Advanced
+valetudinarian	ипохондрик, болезненный человек	Advanced
+venial	простительный	Advanced
+verisimilitude	правдоподобие	Advanced
+viand	яство, провизия	Advanced
+viscid	вязкий, липкий	Advanced
+vitiate	портить, делать недействительным	Advanced
+voluptuous	чувственный, сладострастный	Advanced
+waggish	шутливый, озорной	Advanced
+wastrel	мот, расточитель	Advanced
+abscond	скрыться, бежать	Advanced
+accoutrement	снаряжение, принадлежности	Advanced
+aegis	эгида, покровительство	Advanced
+alluvial	наносный, аллювиальный	Advanced
+amorphous	бесформенный	Advanced
+apoplectic	апоплексический, багровый от гнева	Advanced
+apothegm	афоризм, изречение	Advanced
+aquiline	орлиный	Advanced
+arboreal	древесный, обитающий на деревьях	Advanced
+armamentarium	арсенал, оснащение	Advanced
+arrant	отъявленный, законченный	Advanced
+asseverate	торжественно заверять	Advanced
+avaricious	алчный, скупой	Advanced
+bacchanalian	вакхический, разгульный	Advanced
+bellwether	вожак, индикатор тенденции	Advanced
+bibulous	пьющий, склонный к выпивке	Advanced
+bovine	бычий, тупой	Advanced
+brackish	солоноватый	Advanced
+brigand	разбойник	Advanced
+bumptious	самодовольный, чванливый	Advanced
+catechism	катехизис	Advanced
+caveat	предостережение, оговорка	Advanced
+chaff	мякина, плевелы	Advanced
+chauvinism	шовинизм	Advanced
+clerisy	учёное сословие, интеллектуальная элита	Advanced
+cognate	родственный, однокоренной	Advanced
+cohort	когорта, соратник	Advanced
+commiserate	сочувствовать	Advanced
+consort	супруг, сожительствовать	Advanced
+contravene	нарушать, противоречить	Advanced
+cornucopia	рог изобилия	Advanced
+cortege	кортеж, траурная процессия	Advanced
+crass	грубый, тупой	Advanced
+credence	вера, доверие	Advanced
+dapper	щеголеватый, опрятный	Advanced
+dauntless	неустрашимый	Advanced
+dastardly	подлый, трусливый	Advanced
+denizen	обитатель, житель	Advanced
+disinterested	беспристрастный, бескорыстный	Advanced
+disquisition	пространное рассуждение, трактат	Advanced
+doggerel	дурные стихи, вирши	Advanced
+doleful	печальный, скорбный	Advanced
+egalitarian	эгалитарный, уравнительный	Advanced
+egress	выход, выезд	Advanced
+encumber	обременять, стеснять	Advanced
+enfeeble	ослаблять, обессиливать	Advanced
+ensconce	устроиться удобно, укрывать	Advanced
+ensnare	уловить, поймать в сети	Advanced
+enunciate	чётко произносить, формулировать	Advanced
+ersatz	эрзац, суррогат	Advanced
+eventide	вечер, закат	Advanced
+exhume	эксгумировать, выкапывать	Advanced
+exigency	острая необходимость	Advanced
+fanfare	фанфары, шумиха	Advanced
+farrago	мешанина, смесь	Advanced
+fiat	приказ, декрет	Advanced
+fulcrum	точка опоры	Advanced
+gadfly	овод, надоедливый критик	Advanced
+gaffe	оплошность, бестактность	Advanced
+galleon	галеон	Advanced
+gnomic	афористичный, сентенциозный	Advanced
+grisly	жуткий, ужасный	Advanced
+gumption	находчивость, смекалка	Advanced
+hirsutism	гирсутизм, чрезмерная волосатость	Advanced
+homily	проповедь, назидание	Advanced
+hortatory	увещевательный	Advanced
+iambic	ямбический	Advanced
+ichor	ихор, кровь богов	Advanced
+idyll	идиллия	Advanced
+impassioned	страстный, пламенный	Advanced
+impious	нечестивый, непочтительный	Advanced
+imponderable	невесомый, не поддающийся оценке	Advanced
+inamorata	возлюбленная	Advanced
+inexplicable	необъяснимый	Advanced
+infinitesimal	бесконечно малый	Advanced
+intemperate	невоздержанный, несдержанный	Advanced
+irreverent	непочтительный	Advanced
+lacerate	рвать, наносить рваные раны	Advanced
+lapidary	лапидарный, гранильщик	Advanced
+libation	возлияние	Advanced
+lilliputian	крошечный, лилипутский	Advanced
+litigious	сутяжнический, склонный к тяжбам	Advanced
+logorrhea	словесный понос, многословие	Advanced
+lucre	барыш, нажива	Advanced
+luminary	светило, выдающаяся личность	Advanced
+natation	плавание	Advanced
+nebbish	недотёпа, тюфяк	Advanced
+necromancy	некромантия, чёрная магия	Advanced
+neologism	неологизм	Advanced
+nocturne	ноктюрн	Advanced
+oligarchy	олигархия	Advanced
+opine	высказывать мнение	Advanced
+oubliette	каменный мешок, подземная темница	Advanced
+paladin	паладин, рыцарь	Advanced
+paroxysm	пароксизм, приступ	Advanced
+patrician	патриций, аристократ	Advanced
+peregrination	странствие	Advanced
+perdition	погибель, адские муки	Advanced
+pestilence	мор, эпидемия	Advanced
+philistine	обыватель, филистер	Advanced
+plutocrat	плутократ	Advanced
+prurient	похотливый, сладострастный	Advanced
+psalter	псалтирь	Advanced
+quail	трепетать, дрогнуть	Advanced
+quiddity	суть, существо дела	Advanced
+rail	яростно поносить	Advanced
+rakish	повесничающий, лихой	Advanced
+ramify	разветвляться	Advanced
+recidivist	рецидивист	Advanced
+rhapsodize	восторженно говорить	Advanced
+sacerdotal	жреческий, священнический	Advanced
+sartorial	портновский, относящийся к одежде	Advanced
+sedition	мятеж, подстрекательство	Advanced
+sibilant	шипящий, свистящий	Advanced
+simulacrum	подобие, видимость	Advanced
+sluggard	лентяй	Advanced
+tacky	безвкусный, дешёвый	Advanced
+tantalize	дразнить, мучить искушением	Advanced
+tarry	медлить, задерживаться	Advanced
+tocsin	набат, тревожный сигнал	Advanced
+umbra	тень, полутень	Advanced
+unassailable	неприступный, неоспоримый	Advanced
+unconscionable	бессовестный, непомерный	Advanced
+vagabond	бродяга	Advanced
+vassal	вассал	Advanced
+vertiginous	головокружительный	Advanced
+vexation	досада, раздражение	Advanced
+vigilante	самозваный блюститель порядка	Advanced
+vim	энергия, живость	Advanced
+virago	сварливая женщина	Advanced
+wanderlust	страсть к путешествиям	Advanced
+wassail	пирушка, праздничное пиво	Advanced
+whet	точить, возбуждать	Advanced
+wile	хитрость, уловка	Advanced
+woebegone	удручённый, убитый горем	Advanced
+wont	привычка, обыкновение	Advanced
+xenophile	любитель всего иностранного	Advanced
+yore	давнее время, старина	Advanced
+yokel	деревенщина, простофиля	Advanced
+zeitgeist	дух времени	Advanced
+run out of	закончиться, истощить запас	Native
+hang out	проводить время, тусоваться	Native
+figure out	разобраться, понять	Native
+chill out	расслабиться, остыть	Native
+give up	сдаться, бросить	Native
+look up	искать (в справочнике)	Native
+look after	присматривать за	Native
+look forward to	с нетерпением ждать	Native
+look into	изучить, разобраться	Native
+look out	быть осторожным	Native
+look down on	смотреть свысока	Native
+look up to	уважать, равняться на	Native
+turn up	появиться, объявиться	Native
+turn down	отклонить, убавить	Native
+turn out	оказаться	Native
+turn into	превратиться в	Native
+turn off	выключить	Native
+turn on	включить	Native
+turn around	развернуться	Native
+turn in	лечь спать, сдать	Native
+put off	откладывать	Native
+put up with	мириться с	Native
+put on	надеть, поставить	Native
+put away	убрать	Native
+put out	потушить	Native
+put down	опустить, записать, унизить	Native
+put together	собрать	Native
+put forward	выдвинуть, предложить	Native
+come up with	придумать	Native
+come across	наткнуться, случайно встретить	Native
+come over	зайти в гости	Native
+come along	пойти с кем-то, продвигаться	Native
+come back	вернуться	Native
+come down with	заболеть чем-то	Native
+come through	выручить, справиться	Native
+come up	возникнуть, всплыть	Native
+come apart	развалиться	Native
+come by	зайти ненадолго, раздобыть	Native
+come out	выйти, выясниться	Native
+come around	прийти в себя, зайти	Native
+go on	продолжаться	Native
+go over	просмотреть, повторить	Native
+go through	пройти через, перебрать	Native
+go ahead	давай, продолжай	Native
+go along with	согласиться с	Native
+go after	гнаться за, добиваться	Native
+go away	уйти	Native
+go back	вернуться	Native
+go down	снизиться, упасть	Native
+go up	вырасти	Native
+go off	взорваться, зазвонить, испортиться	Native
+go out	выходить, погаснуть	Native
+go for	выбрать, стремиться к	Native
+go without	обходиться без	Native
+go around	ходить кругом, хватать на всех	Native
+go by	проходить (о времени)	Native
+go along	идти вместе	Native
+get along	ладить	Native
+get over	пережить, оправиться	Native
+get away	убежать, улизнуть	Native
+get by	перебиваться, справляться	Native
+get back	вернуться, вернуть	Native
+get on	садиться, ладить	Native
+get off	слезать, выходить	Native
+get in	войти, сесть (в машину)	Native
+get out	выйти, вылезти	Native
+get through	пережить, дозвониться	Native
+get around	обойти, передвигаться	Native
+get away with	сойти с рук	Native
+get back to	ответить позже	Native
+get together	собраться вместе	Native
+get ahead	преуспеть, опередить	Native
+get across	донести мысль	Native
+get at	намекать	Native
+get down to	взяться за	Native
+get into	увлечься, попасть в	Native
+get rid of	избавиться от	Native
+get used to	привыкнуть к	Native
+get the hang of	освоиться с	Native
+get carried away	увлечься, зайти слишком далеко	Native
+take off	взлететь, снять	Native
+take on	взяться за, нанять	Native
+take over	взять на себя, захватить	Native
+take out	вынуть, вывести (куда-то)	Native
+take up	начать заниматься	Native
+take after	быть похожим на	Native
+take apart	разобрать	Native
+take back	взять назад	Native
+take in	впитать, обмануть	Native
+take care of	позаботиться о	Native
+take part in	участвовать в	Native
+take for granted	принимать как должное	Native
+take it easy	не напрягаться	Native
+take a break	сделать перерыв	Native
+take advantage of	воспользоваться	Native
+take place	происходить	Native
+take turns	делать по очереди	Native
+take responsibility	взять ответственность	Native
+take a look	взглянуть	Native
+take notes	делать заметки	Native
+bring up	воспитывать, поднять тему	Native
+bring about	вызвать, привести к	Native
+bring back	вернуть, напомнить	Native
+bring down	свергнуть, снизить	Native
+bring in	привлечь, заработать	Native
+bring out	выпустить, проявить	Native
+bring along	взять с собой	Native
+bring over	привезти, принести	Native
+break down	сломаться, расплакаться	Native
+break up	расстаться, разойтись	Native
+break out	вспыхнуть, сбежать	Native
+break in	вломиться, разнашивать	Native
+break into	проникнуть в	Native
+break through	прорваться	Native
+break off	прекратить, оборвать	Native
+break even	выйти в ноль	Native
+call off	отменить	Native
+call back	перезвонить	Native
+call in	вызвать	Native
+call out	обличить, позвать	Native
+call on	навестить, обратиться к	Native
+call up	позвонить	Native
+call it a day	закончить на сегодня	Native
+call the shots	заправлять, командовать	Native
+carry on	продолжать	Native
+carry out	выполнить	Native
+carry over	перенести	Native
+carry off	справиться	Native
+check in	зарегистрироваться	Native
+check out	проверить, выписаться	Native
+check up on	проверить, навести справки	Native
+check over	тщательно осмотреть	Native
+cheer up	взбодриться	Native
+clean up	убрать, привести в порядок	Native
+clear up	прояснить, прояснеть	Native
+cut back	сократить расходы	Native
+cut down on	сократить потребление	Native
+cut off	отрезать, отключить	Native
+cut out	вырезать, прекратить	Native
+cut in	влезть, перебить	Native
+cut up	нарезать	Native
+deal with	иметь дело с	Native
+do over	переделать	Native
+do without	обойтись без	Native
+do up	застегнуть, отремонтировать	Native
+drop by	заглянуть	Native
+drop in	заскочить в гости	Native
+drop off	подбросить, задремать	Native
+drop out	бросить учёбу	Native
+dress up	нарядиться	Native
+end up	оказаться в итоге	Native
+fall apart	разваливаться	Native
+fall behind	отстать	Native
+fall for	влюбиться, попасться на	Native
+fall out	поссориться	Native
+fall through	сорваться, провалиться	Native
+fall off	упасть, уменьшиться	Native
+fall asleep	заснуть	Native
+fill in	заполнить, заменить	Native
+fill out	заполнить (анкету)	Native
+fill up	заправиться, наполнить	Native
+find out	выяснить	Native
+fit in	вписаться	Native
+fix up	починить, устроить	Native
+follow up	довести до конца, уточнить	Native
+freak out	запаниковать, психануть	Native
+give away	раздать, выдать	Native
+give back	вернуть	Native
+give in	уступить	Native
+give out	раздавать, выдохнуться	Native
+give off	излучать	Native
+give or take	плюс-минус	Native
+hand in	сдать	Native
+hand out	раздавать	Native
+hand over	передать	Native
+hang on	подожди, держись	Native
+hang up	повесить трубку	Native
+hang in there	держись, не сдавайся	Native
+hold on	подожди, держаться	Native
+hold back	сдерживать	Native
+hold up	задержать, ограбить	Native
+hold off	отложить, воздержаться	Native
+hold out	держаться, протянуть	Native
+keep on	продолжать	Native
+keep up	не отставать	Native
+keep up with	идти в ногу с	Native
+keep away	держаться подальше	Native
+keep off	не подходить к	Native
+keep out	не пускать	Native
+keep down	сдерживать	Native
+keep in touch	поддерживать связь	Native
+kick off	начать	Native
+kick back	расслабиться	Native
+knock out	вырубить, потрясти	Native
+knock off	закончить работу, сбросить цену	Native
+knock down	снести, сбить	Native
+lay off	уволить (по сокращению)	Native
+lay out	разложить, изложить	Native
+leave out	пропустить, исключить	Native
+let down	подвести	Native
+let go	отпустить	Native
+let in	впустить	Native
+let out	выпустить	Native
+let on	проболтаться	Native
+let up	ослабевать	Native
+line up	выстроиться	Native
+log in	войти в систему	Native
+log out	выйти из системы	Native
+make up	помириться, выдумать	Native
+make out	разглядеть, разобрать	Native
+make up for	компенсировать	Native
+make off with	удрать с (чем-то)	Native
+make it	успеть, добиться успеха	Native
+mess up	напортачить	Native
+mess around	валять дурака	Native
+mix up	перепутать	Native
+move on	двигаться дальше	Native
+move out	съехать	Native
+move in	въехать	Native
+open up	раскрыться, открыться	Native
+pass out	потерять сознание	Native
+pass away	скончаться	Native
+pass on	передать, отказаться	Native
+pay back	вернуть долг	Native
+pay off	окупиться, расплатиться	Native
+pick up	подобрать, подхватить, забрать	Native
+pick on	придираться	Native
+pick out	выбрать	Native
+point out	указать на	Native
+pull off	провернуть, справиться	Native
+pull over	прижаться к обочине	Native
+pull through	выкарабкаться	Native
+pull up	подъехать	Native
+pull together	сплотиться	Native
+push on	двигаться вперёд	Native
+reach out	обратиться за помощью	Native
+rip off	обмануть, надуть	Native
+rule out	исключить	Native
+run away	убежать	Native
+run into	столкнуться, случайно встретить	Native
+run over	переехать, пробежаться	Native
+run down	износиться, принизить	Native
+run across	случайно наткнуться	Native
+run through	быстро повторить	Native
+run up	накопить (долги)	Native
+sell out	распродать, предать	Native
+set off	отправиться, вызвать	Native
+set up	организовать, настроить	Native
+set aside	отложить	Native
+set out	отправиться, приступить	Native
+show off	выпендриваться	Native
+show up	появиться	Native
+shut up	замолчать	Native
+shut down	закрыть, отключить	Native
+sign up	записаться	Native
+sign in	войти	Native
+sit down	сесть	Native
+sleep in	поспать подольше	Native
+slow down	замедлиться	Native
+sort out	уладить, разобраться	Native
+speak up	говорить громче, высказаться	Native
+stand by	поддерживать, быть наготове	Native
+stand for	означать, терпеть	Native
+stand out	выделяться	Native
+stand up for	заступиться за	Native
+stand up	вставать, продинамить	Native
+start over	начать заново	Native
+stay up	не ложиться спать	Native
+stick to	придерживаться	Native
+stick around	остаться, задержаться	Native
+stick up for	заступиться	Native
+sum up	подвести итог	Native
+switch off	выключить	Native
+switch on	включить	Native
+take it out on	срывать злость на	Native
+talk into	уговорить	Native
+talk out of	отговорить	Native
+tell off	отчитать	Native
+think over	обдумать	Native
+think through	продумать	Native
+throw away	выбросить	Native
+throw up	вырвать, стошнить	Native
+throw out	выкинуть	Native
+try out	опробовать	Native
+tune in	настроиться	Native
+use up	израсходовать	Native
+warm up	разогреться	Native
+watch out	берегись	Native
+wear out	износить, вымотать	Native
+wind down	успокоиться, сворачивать	Native
+wind up	оказаться, закончить	Native
+work out	тренироваться, получиться	Native
+work on	работать над	Native
+wrap up	завершить, закутаться	Native
+write down	записать	Native
+zone out	отключиться, задуматься	Native
+piece of cake	проще простого	Native
+bite the bullet	стиснуть зубы и сделать	Native
+on the fence	не определиться, колебаться	Native
+cut corners	халтурить, экономить на качестве	Native
+out of the blue	как гром среди ясного неба	Native
+give it a shot	попробовать	Native
+break the ice	разрядить обстановку	Native
+hit the nail on the head	попасть в точку	Native
+once in a blue moon	очень редко	Native
+under the weather	нездоровится	Native
+spill the beans	проболтаться	Native
+let the cat out of the bag	выдать секрет	Native
+cost an arm and a leg	стоить целое состояние	Native
+beat around the bush	ходить вокруг да около	Native
+call it a night	закончить на сегодня вечером	Native
+the ball is in your court	теперь твой ход	Native
+a blessing in disguise	нет худа без добра	Native
+better late than never	лучше поздно, чем никогда	Native
+bite off more than you can chew	взяться за непосильное	Native
+burn the midnight oil	работать допоздна	Native
+by the skin of your teeth	едва-едва, чудом	Native
+cross that bridge when you come to it	решать проблемы по мере поступления	Native
+curiosity killed the cat	любопытство до добра не доведёт	Native
+cut to the chase	перейти к делу	Native
+don't count your chickens	цыплят по осени считают	Native
+every cloud has a silver lining	нет худа без добра	Native
+get out of hand	выйти из-под контроля	Native
+get cold feet	струсить в последний момент	Native
+give someone the cold shoulder	демонстративно игнорировать	Native
+go the extra mile	сделать больше нормы	Native
+hit the books	засесть за учёбу	Native
+hit the sack	завалиться спать	Native
+hit the road	отправиться в путь	Native
+in the nick of time	в самый последний момент	Native
+it's not rocket science	это не сложно	Native
+kill two birds with one stone	убить двух зайцев	Native
+last straw	последняя капля	Native
+let sleeping dogs lie	не буди лихо	Native
+make a long story short	короче говоря	Native
+miss the boat	упустить шанс	Native
+on cloud nine	на седьмом небе	Native
+pull someone's leg	разыгрывать кого-то	Native
+rain on someone's parade	портить кому-то радость	Native
+read between the lines	читать между строк	Native
+rule of thumb	эмпирическое правило	Native
+saved by the bell	спасён в последний момент	Native
+sit on the fence	занимать нейтральную позицию	Native
+speak of the devil	лёгок на помине	Native
+steal the show	затмить всех	Native
+take it with a grain of salt	относиться скептически	Native
+the best of both worlds	совместить выгоды обоих вариантов	Native
+the elephant in the room	очевидная проблема, о которой молчат	Native
+throw in the towel	сдаться	Native
+time flies	время летит	Native
+to add insult to injury	в довершение всего	Native
+to be on the ball	быть на высоте, соображать	Native
+to be in the same boat	быть в одной лодке	Native
+to get the ball rolling	начать дело	Native
+to go back to square one	начать всё с нуля	Native
+to go down in flames	с треском провалиться	Native
+to hit rock bottom	опуститься на дно	Native
+to jump the gun	поспешить, начать раньше времени	Native
+to keep an eye on	присматривать за	Native
+to lose your touch	утратить сноровку	Native
+to make ends meet	сводить концы с концами	Native
+to play it by ear	действовать по обстановке	Native
+to pull strings	использовать связи	Native
+to put your foot in your mouth	сказать бестактность	Native
+to rock the boat	раскачивать лодку	Native
+to sleep on it	утро вечера мудренее	Native
+to stab someone in the back	ударить в спину	Native
+to turn a blind eye	закрывать глаза на	Native
+to wrap your head around	уложить в голове	Native
+a drop in the ocean	капля в море	Native
+a piece of the pie	своя доля пирога	Native
+a taste of your own medicine	то же самое на себе	Native
+actions speak louder than words	дела говорят громче слов	Native
+all ears	весь внимание	Native
+at the end of the day	в конечном счёте	Native
+back to the drawing board	начинать с чистого листа	Native
+barking up the wrong tree	не по адресу, не туда	Native
+beat a dead horse	толочь воду в ступе	Native
+behind the scenes	за кулисами	Native
+bend over backwards	из кожи вон лезть	Native
+between a rock and a hard place	между молотом и наковальней	Native
+bite your tongue	прикусить язык	Native
+blow off steam	выпустить пар	Native
+break a leg	ни пуха ни пера	Native
+bring home the bacon	зарабатывать на жизнь	Native
+burn bridges	сжечь мосты	Native
+by the book	строго по правилам	Native
+catch someone red-handed	поймать с поличным	Native
+caught between two stools	между двух стульев	Native
+clear as mud	ничего не понятно	Native
+close but no cigar	почти, но не совсем	Native
+cold turkey	резко и без постепенности	Native
+come rain or shine	в любую погоду, что бы ни случилось	Native
+cry over spilled milk	горевать о случившемся	Native
+cry wolf	поднимать ложную тревогу	Native
+cut someone some slack	войти в положение	Native
+dead as a doornail	мёртв окончательно	Native
+devil's advocate	адвокат дьявола	Native
+dig your own grave	копать себе могилу	Native
+do the trick	сработать	Native
+don't give up your day job	не бросай основную работу	Native
+down to earth	приземлённый	Native
+draw the line	провести черту	Native
+drive someone up the wall	довести до белого каления	Native
+drop the ball	подвести, упустить	Native
+easier said than done	легче сказать, чем сделать	Native
+eat your words	взять свои слова назад	Native
+fall on deaf ears	остаться без внимания	Native
+feel like a million bucks	чувствовать себя великолепно	Native
+fish out of water	как рыба без воды	Native
+fit as a fiddle	в отличной форме	Native
+flash in the pan	вспышка без продолжения	Native
+get a taste of your own medicine	получить по заслугам	Native
+get the green light	получить добро	Native
+get your act together	взять себя в руки	Native
+give someone a hand	помочь	Native
+go bananas	слететь с катушек	Native
+go cold turkey	резко бросить	Native
+go with the flow	плыть по течению	Native
+good things come to those who wait	кто ждёт, тот дождётся	Native
+grasp at straws	хвататься за соломинку	Native
+hand in hand	рука об руку	Native
+hang by a thread	висеть на волоске	Native
+have a chip on your shoulder	быть обиженным на весь мир	Native
+have your hands full	быть по горло занятым	Native
+head over heels	по уши (влюблён)	Native
+hit the jackpot	сорвать куш	Native
+hold your horses	не горячись	Native
+in a nutshell	в двух словах	Native
+in hot water	в неприятностях	Native
+in over your head	увязнуть по горло	Native
+it takes two to tango	один в поле не воин	Native
+it's a small world	мир тесен	Native
+jump on the bandwagon	присоединиться к модной волне	Native
+keep your chin up	не вешай нос	Native
+keep your fingers crossed	держать кулаки	Native
+kick the bucket	сыграть в ящик	Native
+leave no stone unturned	перепробовать всё	Native
+let your hair down	расслабиться, повеселиться	Native
+light at the end of the tunnel	свет в конце тоннеля	Native
+like riding a bike	не разучишься	Native
+look before you leap	семь раз отмерь	Native
+lose your marbles	сойти с ума	Native
+make a mountain out of a molehill	делать из мухи слона	Native
+make waves	вызывать волнение	Native
+method to the madness	в безумии есть система	Native
+mind your own business	не лезь не в своё дело	Native
+money doesn't grow on trees	деньги на деревьях не растут	Native
+neck and neck	ноздря в ноздрю	Native
+no pain no gain	без труда не вытянешь рыбку	Native
+not my cup of tea	не моё	Native
+off the top of my head	навскидку	Native
+on the same page	на одной волне	Native
+on thin ice	ходить по тонкому льду	Native
+once bitten twice shy	пуганая ворона куста боится	Native
+out of sight out of mind	с глаз долой, из сердца вон	Native
+over the moon	вне себя от радости	Native
+pain in the neck	головная боль, зануда	Native
+play it safe	перестраховаться	Native
+pull your weight	вносить свой вклад	Native
+pull the plug	свернуть, прекратить	Native
+put all your eggs in one basket	поставить всё на одну карту	Native
+put your best foot forward	показать себя с лучшей стороны	Native
+raise the bar	поднять планку	Native
+rack your brain	ломать голову	Native
+read the room	уловить настроение	Native
+reinvent the wheel	изобретать велосипед	Native
+ring a bell	что-то напоминать	Native
+rub salt in the wound	сыпать соль на рану	Native
+run like clockwork	идти как по маслу	Native
+see eye to eye	быть согласным	Native
+shoot yourself in the foot	навредить самому себе	Native
+sink or swim	пан или пропал	Native
+skeleton in the closet	скелет в шкафу	Native
+smell a rat	почуять неладное	Native
+snowed under	заваленный делами	Native
+spread yourself too thin	разбрасываться	Native
+stand your ground	стоять на своём	Native
+swallow your pride	поступиться гордостью	Native
+take the plunge	решиться на шаг	Native
+the tip of the iceberg	верхушка айсберга	Native
+the whole nine yards	на полную катушку	Native
+through thick and thin	и в горе и в радости	Native
+tie the knot	пожениться	Native
+to cut it close	оставить мало времени в запасе	Native
+to be in the dark	быть в неведении	Native
+to be a long shot	быть маловероятным	Native
+to be at a loss	быть в замешательстве	Native
+to be on thin ice	ходить по краю	Native
+to be up in the air	быть неопределённым	Native
+to be out of your depth	не по зубам	Native
+to beat the clock	успеть вовремя	Native
+to bend the rules	слегка нарушить правила	Native
+to come clean	признаться	Native
+to cut your losses	вовремя остановиться	Native
+to drop a hint	намекнуть	Native
+to face the music	ответить за поступки	Native
+to fly off the handle	вспылить	Native
+to get a grip	взять себя в руки	Native
+to get the picture	понять суть	Native
+to give someone the benefit of the doubt	поверить на слово	Native
+to go all out	выложиться полностью	Native
+to go the distance	дойти до конца	Native
+to hold the fort	подменять, приглядеть за делами	Native
+to learn the ropes	освоиться на новом месте	Native
+to lose track of time	потерять счёт времени	Native
+to make a scene	устроить сцену	Native
+to pay through the nose	переплатить	Native
+to pick someone's brain	воспользоваться чьим-то опытом	Native
+to play hardball	вести жёсткую игру	Native
+to run in the family	быть семейной чертой	Native
+to save face	сохранить лицо	Native
+to see the light	прозреть	Native
+to set the record straight	восстановить истину	Native
+to stand a chance	иметь шанс	Native
+to take a rain check	перенести на потом	Native
+to talk shop	говорить о работе	Native
+to tough it out	перетерпеть	Native
+to wear many hats	выполнять много ролей	Native
+to weather the storm	пережить трудности	Native
+to wing it	импровизировать	Native
+two peas in a pod	как две капли воды	Native
+up in arms	в ярости, возмущены	Native
+walk on eggshells	ходить на цыпочках	Native
+water under the bridge	дело прошлое	Native
+when pigs fly	когда рак свистнет	Native
+whole new ballgame	совсем другое дело	Native
+wild goose chase	погоня за призраком	Native
+you can't judge a book by its cover	внешность обманчива	Native
+you reap what you sow	что посеешь, то и пожнёшь	Native
+zero in on	сосредоточиться на	Native
+the early bird catches the worm	кто рано встаёт, тому бог подаёт	Native
+a dime a dozen	пруд пруди	Native
+add fuel to the fire	подлить масла в огонь	Native
+all in the same boat	все в одной лодке	Native
+an open book	открытая книга	Native
+as the crow flies	по прямой	Native
+at the drop of a hat	в мгновение ока	Native
+back against the wall	загнанный в угол	Native
+ballpark figure	примерная цифра	Native
+bark is worse than bite	лает, но не кусает	Native
+beggars can't be choosers	не до жиру	Native
+birds of a feather	два сапога пара	Native
+blessing in disguise	нет худа без добра	Native
+blow your own trumpet	хвастаться	Native
+break the bank	разориться	Native
+bread and butter	основной заработок	Native
+bury the hatchet	помириться	Native
+by and large	в целом	Native
+can't make heads or tails	ничего не понять	Native
+catch some z's	вздремнуть	Native
+change of heart	перемена мнения	Native
+chip off the old block	весь в отца	Native
+cold shoulder	холодный приём	Native
+come hell or high water	несмотря ни на что	Native
+cool as a cucumber	невозмутим	Native
+costs a pretty penny	стоит недёшево	Native
+cut the mustard	соответствовать требованиям	Native
+dark horse	тёмная лошадка	Native
+dead end	тупик	Native
+die-hard fan	заядлый фанат	Native
+dollars to doughnuts	готов поспорить	Native
+down in the dumps	в унынии	Native
+dry run	пробный прогон	Native
+ace up your sleeve	козырь в рукаве	Native
+eleventh hour	в последний момент	Native
+every dog has its day	и на моей улице будет праздник	Native
+fall flat	потерпеть неудачу	Native
+fair and square	честно и открыто	Native
+fly by the seat of your pants	действовать наобум	Native
+foot the bill	оплатить счёт	Native
+for the time being	пока что	Native
+from scratch	с нуля	Native
+get off on the wrong foot	начать неудачно	Native
+give the green light	дать зелёный свет	Native
+go haywire	выйти из строя	Native
+go to pieces	расклеиться	Native
+green with envy	позеленеть от зависти	Native
+the grass is always greener	везде хорошо, где нас нет	Native
+hit below the belt	ударить ниже пояса	Native
+hot potato	острая тема	Native
+in a pickle	в передряге	Native
+in the long run	в конечном итоге	Native
+jump through hoops	выкручиваться ради чего-то	Native
+keep it under your hat	держать в секрете	Native
+know the ropes	разбираться в деле	Native
+leap of faith	шаг в неизвестность	Native
+lend a hand	протянуть руку помощи	Native
+no big deal	ничего страшного	Native
+no worries	не переживай	Native
+no way	ни за что, не может быть	Native
+no kidding	серьёзно?, не шутишь	Native
+no hard feelings	без обид	Native
+no offense	без обид	Native
+no problem	без проблем	Native
+no biggie	пустяки	Native
+no strings attached	без обязательств	Native
+no brainer	очевидное решение	Native
+what's up	как дела	Native
+what's going on	что происходит	Native
+what's the deal	в чём дело	Native
+what's the catch	в чём подвох	Native
+how come	почему так	Native
+how's it going	как жизнь	Native
+long time no see	сто лет не виделись	Native
+take care	береги себя	Native
+see you around	увидимся	Native
+catch you later	до скорого	Native
+talk to you later	поговорим позже	Native
+I'm good	мне хорошо, не надо	Native
+I'm on it	я займусь этим	Native
+I'm down	я за	Native
+I'm in	я участвую	Native
+I'm out	я пас	Native
+I guess	пожалуй, наверное	Native
+I bet	держу пари, ещё бы	Native
+I mean	то есть, я имею в виду	Native
+you know what	знаешь что	Native
+you got it	договорились, конечно	Native
+you bet	конечно, ещё бы	Native
+you're kidding	ты шутишь	Native
+you're telling me	и не говори	Native
+you said it	точно подмечено	Native
+you name it	что угодно	Native
+you never know	никогда не знаешь	Native
+that's fair	справедливо	Native
+that makes sense	это логично	Native
+that's the thing	вот в этом и дело	Native
+that's a bummer	вот обидно	Native
+that sucks	как неприятно	Native
+that rings true	это похоже на правду	Native
+that's cool	классно	Native
+that's awesome	здорово	Native
+that's nuts	это безумие	Native
+that's wild	вот это да	Native
+that's a stretch	это притянуто за уши	Native
+that's a wrap	на этом всё	Native
+that's the spirit	вот это настрой	Native
+that's life	такова жизнь	Native
+that's about it	вот и всё	Native
+that's more like it	так-то лучше	Native
+that'll do	сойдёт	Native
+that did it	этого хватило	Native
+sounds good	звучит хорошо	Native
+sounds like a plan	отличный план	Native
+works for me	меня устраивает	Native
+fair enough	справедливо, ладно	Native
+good call	хорошее решение	Native
+good for you	молодец, рад за тебя	Native
+good riddance	скатертью дорога	Native
+good luck with that	ну-ну, удачи	Native
+just kidding	шучу	Native
+just saying	просто говорю	Native
+just in case	на всякий случай	Native
+just a sec	секундочку	Native
+just checking	просто проверяю	Native
+hang on a sec	подожди секунду	Native
+hold that thought	погоди, не теряй мысль	Native
+hear me out	выслушай меня	Native
+bear with me	потерпи немного	Native
+cut it out	прекрати	Native
+knock it off	хватит	Native
+back off	отстань	Native
+get lost	проваливай	Native
+give me a break	да ладно	Native
+come on	да ладно, давай же	Native
+oh come on	ну да ладно	Native
+get real	будь реалистом	Native
+get a life	займись делом	Native
+get over it	смирись	Native
+grow up	повзрослей	Native
+lighten up	не будь таким серьёзным	Native
+calm down	успокойся	Native
+settle down	угомонись	Native
+relax	расслабься	Native
+take it or leave it	хочешь бери, хочешь нет	Native
+suit yourself	как хочешь	Native
+whatever works	что подойдёт	Native
+works like a charm	работает отлично	Native
+as if	как бы не так	Native
+as usual	как обычно	Native
+as far as I know	насколько я знаю	Native
+as it turns out	как выясняется	Native
+as a matter of fact	вообще-то	Native
+by the way	кстати	Native
+by all means	разумеется	Native
+by any chance	случайно	Native
+by far	намного	Native
+by heart	наизусть	Native
+by mistake	по ошибке	Native
+by accident	случайно	Native
+by hand	вручную	Native
+by yourself	сам, самостоятельно	Native
+at least	по крайней мере	Native
+at most	самое большее	Native
+at first	сначала	Native
+at once	немедленно	Native
+at all costs	любой ценой	Native
+at any rate	во всяком случае	Native
+at the moment	в данный момент	Native
+at random	наугад	Native
+at stake	на кону	Native
+at ease	непринуждённо	Native
+at odds	в разладе	Native
+in a row	подряд	Native
+in a hurry	в спешке	Native
+in a rush	торопясь	Native
+in a way	в некотором смысле	Native
+in charge	главный, ответственный	Native
+in common	общий	Native
+in advance	заранее	Native
+in case	на случай, если	Native
+in fact	на самом деле	Native
+in general	в целом	Native
+in person	лично	Native
+in public	прилюдно	Native
+in private	наедине	Native
+in shape	в форме	Native
+in style	модный	Native
+in time	вовремя	Native
+in touch	на связи	Native
+in trouble	в беде	Native
+in the meantime	тем временем	Native
+in the end	в конце концов	Native
+in the mood	в настроении	Native
+in the way	мешать, на пути	Native
+on purpose	нарочно	Native
+on time	вовремя	Native
+on sale	по скидке	Native
+on duty	на дежурстве	Native
+on hold	в режиме ожидания	Native
+on the go	в движении, на бегу	Native
+on the spot	на месте, сразу	Native
+on the whole	в целом	Native
+on top of that	вдобавок	Native
+on my way	я уже в пути	Native
+on second thought	подумав, я решил	Native
+on the phone	по телефону	Native
+on the other hand	с другой стороны	Native
+off the record	неофициально	Native
+off the hook	вне подозрений	Native
+off the wall	странный, нелепый	Native
+out of order	не работает	Native
+out of place	не к месту	Native
+out of date	устаревший	Native
+out of shape	не в форме	Native
+out of touch	оторванный от жизни	Native
+out of stock	нет в наличии	Native
+out of control	вышедший из-под контроля	Native
+out of the question	исключено	Native
+out of luck	не повезло	Native
+out of breath	запыхавшийся	Native
+out of nowhere	из ниоткуда	Native
+over and over	снова и снова	Native
+over the top	чересчур	Native
+up to you	на твоё усмотрение	Native
+up to date	современный, в курсе	Native
+up and running	запущен и работает	Native
+up for grabs	свободно, доступно	Native
+up in the air	ещё не решено	Native
+all of a sudden	вдруг	Native
+all set	всё готово	Native
+all right	хорошо, ладно	Native
+all in all	в общем	Native
+all day long	весь день напролёт	Native
+all the time	постоянно	Native
+all over the place	повсюду, в беспорядке	Native
+a bit	немного	Native
+a lot	много	Native
+a couple of	пара	Native
+a few	несколько	Native
+a little	чуть-чуть	Native
+a ton of	куча	Native
+a bunch of	куча, несколько	Native
+loads of	масса	Native
+tons of	тонны, масса	Native
+heaps of	уйма	Native
+plenty of	предостаточно	Native
+kind of	вроде, как бы	Native
+sort of	что-то вроде	Native
+more or less	более или менее	Native
+or so	примерно	Native
+and so on	и так далее	Native
+and stuff	и всё такое	Native
+or something	или что-то в этом роде	Native
+you know	знаешь ли	Native
+I mean it	я серьёзно	Native
+not really	не совсем	Native
+not exactly	не совсем так	Native
+not at all	вовсе нет	Native
+not bad	неплохо	Native
+not yet	ещё нет	Native
+not quite	не вполне	Native
+not a chance	ни за что	Native
+not a clue	понятия не имею	Native
+no idea	без понятия	Native
+no doubt	без сомнения	Native
+no matter	неважно	Native
+no wonder	неудивительно	Native
+no longer	больше не	Native
+no use	бесполезно	Native
+for sure	точно	Native
+for real	по-настоящему	Native
+for good	навсегда	Native
+for now	пока	Native
+for ages	целую вечность	Native
+for free	бесплатно	Native
+for example	например	Native
+for the record	для протокола	Native
+for what it's worth	как бы то ни было	Native
+to be honest	честно говоря	Native
+to tell the truth	по правде говоря	Native
+to be fair	если честно	Native
+to be safe	для надёжности	Native
+to be continued	продолжение следует	Native
+to the point	по делу	Native
+to some extent	в какой-то мере	Native
+sooner or later	рано или поздно	Native
+step by step	шаг за шагом	Native
+side by side	бок о бок	Native
+back and forth	туда-сюда	Native
+now and then	время от времени	Native
+every now and then	время от времени	Native
+here and there	то тут, то там	Native
+more and more	всё больше	Native
+again and again	снова и снова	Native
+little by little	понемногу	Native
+day by day	день за днём	Native
+one by one	по одному	Native
+first of all	прежде всего	Native
+above all	прежде всего	Native
+after all	в конце концов	Native
+once and for all	раз и навсегда	Native
+once in a while	изредка	Native
+twice as much	вдвое больше	Native
+make sure	убедиться	Native
+make sense	иметь смысл	Native
+make a difference	иметь значение	Native
+make a living	зарабатывать на жизнь	Native
+make fun of	высмеивать	Native
+make friends	заводить друзей	Native
+make an effort	постараться	Native
+make a deal	заключить сделку	Native
+make a mistake	ошибиться	Native
+make a decision	принять решение	Native
+make progress	добиться прогресса	Native
+make a point	подчеркнуть мысль	Native
+make time	найти время	Native
+make do	обходиться тем, что есть	Native
+do your best	сделать всё возможное	Native
+do the dishes	мыть посуду	Native
+do the laundry	стирать бельё	Native
+do someone a favor	оказать услугу	Native
+do the math	посчитать	Native
+do homework	делать уроки	Native
+have a go	попробовать	Native
+have a look	взглянуть	Native
+have a seat	присаживайтесь	Native
+have a blast	отлично провести время	Native
+have a clue	иметь представление	Native
+have a say	иметь право голоса	Native
+have a nap	вздремнуть	Native
+have fun	веселиться	Native
+have a crush on	быть влюблённым в	Native
+have mixed feelings	испытывать смешанные чувства	Native
+have second thoughts	сомневаться	Native
+have words with	поговорить начистоту	Native
+have a ball	прекрасно проводить время	Native
+have your say	высказаться	Native
+have a word	переговорить	Native
+have a hunch	иметь предчувствие	Native
+keep in mind	иметь в виду	Native
+keep calm	сохранять спокойствие	Native
+keep quiet	молчать	Native
+keep a secret	хранить тайну	Native
+keep your word	держать слово	Native
+keep track of	отслеживать	Native
+keep it up	так держать	Native
+keep it real	оставаться собой	Native
+keep me posted	держи меня в курсе	Native
+keep the change	сдачи не надо	Native
+keep a straight face	сохранять серьёзное лицо	Native
+keep your cool	сохранять хладнокровие	Native
+keep your shirt on	не кипятись	Native
+let me know	дай мне знать	Native
+let's face it	давайте признаем	Native
+let's see	посмотрим	Native
+let it go	отпусти ситуацию	Native
+let alone	не говоря уже о	Native
+let's get started	давайте начнём	Native
+let's roll	поехали	Native
+let's call it a day	на сегодня хватит	Native
+take a seat	присаживайтесь	Native
+take your time	не торопись	Native
+take a hike	убирайся	Native
+take a guess	угадай	Native
+take a chance	рискнуть	Native
+take a stand	занять позицию	Native
+take the lead	взять инициативу	Native
+take the blame	взять вину на себя	Native
+take the credit	присвоить заслугу	Native
+take it from me	поверь мне	Native
+give it a try	попробовать	Native
+give it a rest	оставь это	Native
+give me a call	позвони мне	Native
+give me a ring	набери меня	Native
+give a damn	заботиться, переживать	Native
+give someone a lift	подвезти	Native
+give someone a heads-up	предупредить заранее	Native
+give credit	отдать должное	Native
+give birth	родить	Native
+get a grip on yourself	возьми себя в руки	Native
+get the point	уловить смысл	Native
+get the message	понять намёк	Native
+get the idea	понять суть	Native
+get lucky	повезти	Native
+get ready	приготовиться	Native
+get started	начать	Native
+get going	приступить, тронуться	Native
+get cracking	живо приниматься за дело	Native
+get to the point	перейти к сути	Native
+get your hopes up	размечтаться	Native
+get on someone's nerves	действовать на нервы	Native
+get a move on	поторопиться	Native
+get a hold of	связаться, достать	Native
+get the wrong end of the stick	понять неправильно	Native
+get a kick out of	получать удовольствие от	Native
+get a load of	только посмотри на	Native
+dude	чувак	Native
+bro	братан	Native
+buddy	приятель	Native
+pal	кореш	Native
+guys	ребята	Native
+folks	народ	Native
+awesome	потрясающе	Native
+epic	эпично, грандиозно	Native
+legit	настоящий, нормальный	Native
+sketchy	подозрительный	Native
+shady	мутный	Native
+cheesy	банальный, слащавый	Native
+cringe	испанский стыд	Native
+lame	отстойный, скучный	Native
+cranky	капризный, раздражённый	Native
+grumpy	ворчливый	Native
+wasted	пьяный в стельку	Native
+hammered	в стельку пьяный	Native
+tipsy	навеселе	Native
+hangover	похмелье	Native
+buzzed	слегка выпивший	Native
+broke	без гроша	Native
+loaded	при деньгах, богатый	Native
+buck	доллар	Native
+quid	фунт (брит.)	Native
+bucks	баксы	Native
+a grand	тысяча	Native
+a fortune	целое состояние	Native
+rip-off	грабёж, обдираловка	Native
+splurge	потратиться на роскошь	Native
+chip in	скинуться	Native
+split the bill	поделить счёт	Native
+my treat	я угощаю	Native
+on the house	за счёт заведения	Native
+dutch treat	каждый платит за себя	Native
+grab a bite	перекусить	Native
+grab a coffee	выпить кофе	Native
+grab a drink	пропустить по стаканчику	Native
+munchies	тяга к перекусу	Native
+foodie	гурман	Native
+hangry	злой от голода	Native
+stuffed	объевшийся	Native
+starving	умираю с голоду	Native
+hit the spot	как раз то, что надо	Native
+nap	короткий сон	Native
+pull an all-nighter	не спать всю ночь	Native
+night owl	сова	Native
+early bird	жаворонок	Native
+couch potato	лежебока	Native
+workaholic	трудоголик	Native
+bookworm	книжный червь	Native
+slacker	лентяй	Native
+overachiever	перфекционист-отличник	Native
+people person	коммуникабельный человек	Native
+control freak	помешанный на контроле	Native
+know-it-all	всезнайка	Native
+show-off	выскочка	Native
+goody-two-shoes	паинька	Native
+drama queen	любитель драмы	Native
+party pooper	портить веселье	Native
+wet blanket	зануда, всё портящий	Native
+cheapskate	скряга	Native
+scaredy-cat	трусишка	Native
+smart aleck	умник	Native
