@@ -8,6 +8,8 @@ public partial class App : Application
 {
     public static AppSettings Settings;
     public static WordStore Store;
+    /// <summary>Пользовательские словари («свои слова»).</summary>
+    public static List<WordStore> Customs = new();
     CardWindow _card;
     ManagerWindow _manager;
     Forms.NotifyIcon _tray;
@@ -25,6 +27,8 @@ public partial class App : Application
         Store = new WordStore();
         Store.Load();
         Store.Changed += RebuildActive;
+        Customs = WordStore.LoadCustoms();
+        foreach (var c in Customs) c.Changed += RebuildActive;
 
         _card = new CardWindow();
         _card.Show();
@@ -35,7 +39,7 @@ public partial class App : Application
 
         BuildTray();
         Next();
-        if (Store.Words.Count == 0 || ActiveCount == 0 || e.Args.Contains("--settings")) ShowManager();
+        if (ActiveCount == 0 || e.Args.Contains("--settings")) ShowManager();
     }
 
     public void ApplySettings()
@@ -52,8 +56,18 @@ public partial class App : Application
     /// <summary>Пересобирает список слов выбранных уровней.</summary>
     public void RebuildActive()
     {
-        var set = Settings.ActiveLevels.ToHashSet();
-        _active = Store.Words.Where(w => set.Contains(w.Level)).ToList();
+        var list = new List<WordItem>();
+        if (Settings.UseBuiltIn)
+        {
+            var set = Settings.ActiveLevels.ToHashSet();
+            list.AddRange(Store.Words.Where(w => set.Contains(w.Level)));
+        }
+        if (Settings.UseCustom)
+        {
+            var names = Settings.ActiveCustom.ToHashSet(StringComparer.OrdinalIgnoreCase);
+            foreach (var d in Customs.Where(d => names.Contains(d.Name))) list.AddRange(d.Words);
+        }
+        _active = list;
         if (Settings.Index >= _active.Count) Settings.Index = 0;
     }
 

@@ -34,6 +34,12 @@ public class AppSettings
     /// <summary>Какие уровни сейчас показываются ("" = слова без уровня).</summary>
     public List<string> ActiveLevels { get; set; } = new(Levels.All.Append(Levels.None));
     public string NewWordLevel { get; set; } = "";
+    /// <summary>Показывать основной (встроенный) словарь по уровням.</summary>
+    public bool UseBuiltIn { get; set; } = true;
+    /// <summary>Главная галочка «Свои слова».</summary>
+    public bool UseCustom { get; set; } = false;
+    /// <summary>Имена отмеченных пользовательских словарей.</summary>
+    public List<string> ActiveCustom { get; set; } = new();
 
     static string Dir => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "WordCards");
@@ -62,9 +68,60 @@ public class WordStore
     public List<WordItem> Words { get; private set; } = new();
     public event Action Changed;
 
-    static string Dir => Path.Combine(
+    public static string Dir => Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "WordCards");
-    public static string FilePath => Path.Combine(Dir, "words.txt");
+    public static string CustomDir => Path.Combine(Dir, "custom");
+
+    /// <summary>Имя словаря (для основного — пустое).</summary>
+    public string Name { get; }
+    public string FilePath { get; }
+    readonly bool _isMain;
+
+    /// <summary>Основной словарь.</summary>
+    public WordStore() : this("", Path.Combine(Dir, "words.txt"), true) { }
+
+    /// <summary>Пользовательский словарь с именем и своим файлом.</summary>
+    public WordStore(string name, string filePath, bool isMain = false)
+    {
+        Name = name; FilePath = filePath; _isMain = isMain;
+    }
+
+    /// <summary>Недопустимые в имени словаря символы (имя = имя файла).</summary>
+    public static bool IsValidName(string name)
+        => !string.IsNullOrWhiteSpace(name) && name.Length <= 40
+           && name.IndexOfAny(Path.GetInvalidFileNameChars()) < 0
+           && !name.EndsWith('.') && name == name.Trim();
+
+    public static List<WordStore> LoadCustoms()
+    {
+        var list = new List<WordStore>();
+        try
+        {
+            if (Directory.Exists(CustomDir))
+                foreach (var f in Directory.GetFiles(CustomDir, "*.txt").OrderBy(f => f, StringComparer.OrdinalIgnoreCase))
+                {
+                    var s = new WordStore(Path.GetFileNameWithoutExtension(f), f);
+                    s.Load();
+                    list.Add(s);
+                }
+        }
+        catch { }
+        return list;
+    }
+
+    /// <summary>Создаёт пустой пользовательский словарь (файл создаётся сразу).</summary>
+    public static WordStore CreateCustom(string name)
+    {
+        Directory.CreateDirectory(CustomDir);
+        var path = Path.Combine(CustomDir, name + ".txt");
+        File.WriteAllText(path, "");
+        return new WordStore(name, path);
+    }
+
+    public void DeleteFile()
+    {
+        try { File.Delete(FilePath); } catch { }
+    }
 
     HashSet<string> _keys = new(StringComparer.OrdinalIgnoreCase);
 
@@ -72,7 +129,7 @@ public class WordStore
     {
         Words.Clear();
         _keys.Clear();
-        if (!File.Exists(FilePath))
+        if (_isMain && !File.Exists(FilePath))
         {
             // Первый запуск: кладём встроенный словарь (7000+ слов по уровням).
             var seed = Path.Combine(AppContext.BaseDirectory, "words.default.txt");
@@ -92,7 +149,7 @@ public class WordStore
 
     public void Save()
     {
-        Directory.CreateDirectory(Dir);
+        Directory.CreateDirectory(Path.GetDirectoryName(FilePath)!);
         File.WriteAllLines(FilePath, Words.Select(w => w.English + "\t" + w.Translation + "\t" + w.Level));
     }
 

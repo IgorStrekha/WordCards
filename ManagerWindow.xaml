@@ -13,24 +13,28 @@
         <Grid Grid.Column="0" Margin="0,0,12,0">
             <Grid.RowDefinitions>
                 <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
                 <RowDefinition Height="*"/>
                 <RowDefinition Height="Auto"/>
             </Grid.RowDefinitions>
-            <DockPanel Margin="0,0,0,8">
+            <TextBlock x:Name="ViewTitle" FontWeight="SemiBold" Margin="0,0,0,6" TextTrimming="CharacterEllipsis"/>
+            <DockPanel Grid.Row="1" Margin="0,0,0,8">
                 <TextBlock Text="Поиск:" VerticalAlignment="Center" Margin="0,0,6,0"/>
                 <TextBox x:Name="SearchBox" TextChanged="SearchBox_TextChanged" Padding="3"/>
             </DockPanel>
-            <DataGrid x:Name="Grid" Grid.Row="1" AutoGenerateColumns="False" IsReadOnly="True"
+            <DataGrid x:Name="Grid" Grid.Row="2" AutoGenerateColumns="False" IsReadOnly="True"
                       SelectionMode="Extended" EnableRowVirtualization="True" HeadersVisibility="Column"
                       GridLinesVisibility="Horizontal" CanUserAddRows="False">
                 <DataGrid.Columns>
-                    <DataGridTextColumn Header="Уровень" Binding="{Binding LevelText}" Width="70"/>
+                    <DataGridTextColumn x:Name="LevelCol" Header="Уровень" Binding="{Binding LevelText}" Width="70"/>
                     <DataGridTextColumn Header="English" Binding="{Binding English}" Width="*"/>
                     <DataGridTextColumn Header="Перевод" Binding="{Binding Translation}" Width="*"/>
                 </DataGrid.Columns>
             </DataGrid>
-            <DockPanel Grid.Row="2" Margin="0,8,0,0">
+            <DockPanel Grid.Row="3" Margin="0,8,0,0">
                 <Button Content="Удалить выбранные" DockPanel.Dock="Right" Padding="10,4" Click="Delete_Click"/>
+                <Button x:Name="DeleteDictBtn" Content="Удалить словарь" DockPanel.Dock="Right" Padding="10,4" Margin="0,0,6,0"
+                        Click="DeleteDict_Click" Visibility="Collapsed"/>
                 <TextBlock x:Name="CountText" VerticalAlignment="Center"/>
             </DockPanel>
         </Grid>
@@ -38,20 +42,50 @@
         <!-- Правая панель -->
         <ScrollViewer Grid.Column="1" VerticalScrollBarVisibility="Auto">
             <StackPanel>
-                <GroupBox Header="Какие уровни показывать" Padding="8">
+                <!-- Блок 1: основной словарь -->
+                <GroupBox Padding="8">
+                    <GroupBox.Header>
+                        <CheckBox x:Name="BuiltInChk" Content="Основной словарь (по уровням)" FontWeight="SemiBold"
+                                  Click="BuiltIn_Click"/>
+                    </GroupBox.Header>
                     <StackPanel>
-                        <WrapPanel x:Name="LevelsPanel"/>
-                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
-                            <Button Content="Все" Padding="10,2" Click="LevelsAll_Click"/>
-                            <Button Content="Снять все" Padding="10,2" Margin="6,0,0,0" Click="LevelsNone_Click"/>
+                        <StackPanel IsEnabled="{Binding IsChecked, ElementName=BuiltInChk}">
+                            <WrapPanel x:Name="LevelsPanel"/>
+                            <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                                <Button Content="Все" Padding="10,2" Click="LevelsAll_Click"/>
+                                <Button Content="Снять все" Padding="10,2" Margin="6,0,0,0" Click="LevelsNone_Click"/>
+                            </StackPanel>
                         </StackPanel>
-                        <TextBlock x:Name="ActiveText" Margin="0,6,0,0" Foreground="Gray" TextWrapping="Wrap"/>
+                        <Button Content="Открыть список слов" HorizontalAlignment="Left" Padding="10,2" Margin="0,8,0,0"
+                                Click="OpenMain_Click"/>
                     </StackPanel>
                 </GroupBox>
 
-                <GroupBox Header="Добавить слово" Padding="8" Margin="0,8,0,0">
+                <!-- Блок 2: свои словари -->
+                <GroupBox Padding="8" Margin="0,8,0,0">
+                    <GroupBox.Header>
+                        <CheckBox x:Name="CustomChk" Content="Свои слова" FontWeight="SemiBold" Click="CustomMaster_Click"/>
+                    </GroupBox.Header>
                     <StackPanel>
-                        <DockPanel Margin="0,0,0,6">
+                        <TextBlock x:Name="NoCustomText" Foreground="Gray" TextWrapping="Wrap" Margin="0,0,0,4"/>
+                        <StackPanel x:Name="CustomPanel"/>
+                        <StackPanel Orientation="Horizontal" Margin="0,6,0,0">
+                            <Button x:Name="NewDictBtn" Content="＋ Новый" Padding="10,2" Margin="0,0,6,0"
+                                    Click="NewDict_Click" Visibility="Collapsed"/>
+                            <StackPanel x:Name="CustomButtons" Orientation="Horizontal">
+                                <Button Content="Все" Padding="10,2" Click="CustomAll_Click"/>
+                                <Button Content="Снять все" Padding="10,2" Margin="6,0,0,0" Click="CustomNone_Click"/>
+                            </StackPanel>
+                        </StackPanel>
+                    </StackPanel>
+                </GroupBox>
+
+                <TextBlock x:Name="ActiveText" Margin="2,6,0,0" Foreground="Gray" TextWrapping="Wrap"/>
+
+                <GroupBox x:Name="AddOneBox" Header="Добавить слово" Padding="8" Margin="0,8,0,0">
+                    <StackPanel>
+                        <TextBlock x:Name="AddTargetText" Foreground="Gray" Margin="0,0,0,6" TextWrapping="Wrap"/>
+                        <DockPanel x:Name="NewLevelPanel" Margin="0,0,0,6">
                             <TextBlock Text="Уровень новых слов:" VerticalAlignment="Center" Margin="0,0,6,0"/>
                             <ComboBox x:Name="NewLevelBox"/>
                         </DockPanel>
